@@ -9,9 +9,9 @@
 {{- $base := .Params.seoTitle | default .Title -}}
 {{- $title := "" -}}
 {{- if .IsHome -}}
-  {{- $title = printf "%s – %s" site.Title site.Params.tagline -}}
+  {{- $title = site.Params.homeTitle | default (printf "%s – %s" site.Title site.Params.tagline) -}}
 {{- else if eq .Kind "term" -}}
-  {{- $title = printf "%s: %s" (cond (eq .Data.Plural "categories") "Categoria" "Tag") .Title -}}
+  {{- $title = cond (eq .Data.Plural "categories") (printf "%s: artigos da categoria" (strings.FirstUpper .Title)) (printf "%s: artigos e notícias" (strings.FirstUpper .Title)) -}}
 {{- else -}}
   {{- $title = $base -}}
 {{- end -}}
@@ -21,8 +21,8 @@
 {{- /* Descrição: a do conteúdo, senão o resumo; listagens têm texto próprio. */ -}}
 {{- $desc := .Description -}}
 {{- if not $desc -}}
-  {{- if .IsHome -}}{{ $desc = site.Params.description -}}
-  {{- else if eq .Kind "term" -}}{{ $desc = printf "Posts do Tecnocracia sobre %s: %d artigos publicados desde %s." .Title (len .Pages) ((index .Pages.ByDate 0).Date.Format "2006") -}}
+  {{- if .IsHome -}}{{ $desc = site.Params.homeDescription | default site.Params.description -}}
+  {{- else if eq .Kind "term" -}}{{ $desc = printf "Leia os %d artigos do Tecnocracia sobre %s, publicados desde %s. Do mais recente ao mais antigo, com dicas, análises e alertas." (len .Pages) .Title ((index .Pages.ByDate 0).Date.Format "2006") -}}
   {{- else -}}{{ $desc = .Summary | plainify | htmlUnescape -}}
   {{- end -}}
 {{- end -}}

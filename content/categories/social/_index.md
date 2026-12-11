@@ -1,5 +1,5 @@
 ---
 title: "Social"
 slug: "social"
-description: "Responsabilidade social, saúde, meio ambiente e afins"
+description: "Tecnologia e sociedade: responsabilidade social, meio ambiente, reciclagem, saúde e trabalho."
 ---

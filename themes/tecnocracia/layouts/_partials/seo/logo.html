@@ -1,0 +1,8 @@
+{{- /* Logo quadrado (600x600) para o schema Organization, gerado no build como a imagem padrão de compartilhamento. */ -}}
+{{- $bg := resources.Get "images/header-bg.jpg" -}}
+{{- $font := resources.Get "fonts/playfair-display-400.ttf" -}}
+{{- $img := $bg.Fill "600x600 Center q90" -}}
+{{- $img = $img.Filter
+  (images.Text (upper site.Title) (dict "font" $font "size" 76 "color" "#111111" "x" 300 "y" 250 "alignx" "center"))
+  (images.Text (printf "desde %d" site.Params.since) (dict "font" $font "size" 34 "color" "#333333" "x" 300 "y" 360 "alignx" "center")) -}}
+{{- return ($img | resources.Copy "images/tecnocracia-logo.jpg") -}}

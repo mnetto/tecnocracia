@@ -1,5 +1,5 @@
 ---
 title: "Eventos"
 slug: "eventos"
-description: "Agenda e cobertura do que acontece"
+description: "Cobertura e agenda de eventos de tecnologia, internet e blogs no Brasil, como BlogCamp, Campus Party e lançamentos."
 ---

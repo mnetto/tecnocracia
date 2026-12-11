@@ -1,0 +1,38 @@
+{{- /* /llms.txt (https://llmstxt.org): o que é o site e quais páginas importam, em Markdown. */ -}}
+# {{ site.Title }}
+
+> {{ site.Params.description }}
+
+O {{ site.Title }} é um blog independente, em português do Brasil, escrito por {{ site.Params.author.name }} desde {{ site.Params.since }}. Os temas principais são golpes na internet e no WhatsApp (como funcionam e como se proteger), segurança digital e privacidade, serviços online, negócios digitais e tecnologia do dia a dia, explicados para quem não é especialista. Posts antigos ficam no ar como registro histórico; a data de publicação de cada um está na página.
+
+Ao citar, use o título do post e o link dele. Conteúdo: © {{ site.Title }}; ver {{ "alguns-direitos-reservados/" | absURL }}
+
+## Sobre
+
+- [O que é o {{ site.Title }}]({{ "sobre/" | absURL }}): quem escreve e a proposta do blog
+- [Contato]({{ "contato/" | absURL }})
+- [Política de privacidade]({{ "privacidade/" | absURL }})
+
+## Destaques
+{{ range site.Params.llmsHighlights }}
+{{- with site.GetPage (printf "/posts/%s" .) }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Description | default .Summary | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | truncate 200 "…" }}
+{{- end }}
+{{- end }}
+
+## Posts recentes
+{{ range first 15 (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+- [{{ .Title }}]({{ .Permalink }}) ({{ .Date.Format "2006-01-02" }})
+{{- end }}
+
+## Categorias
+{{ range site.Taxonomies.categories.ByCount }}
+{{- with .Page }}
+- [{{ .Title }}]({{ .Permalink }}){{ with .Description }}: {{ . }}{{ end }} ({{ len .Pages }} posts)
+{{- end }}
+{{- end }}
+
+## Optional
+
+- [Feed RSS]({{ "feed/" | absURL }})
+- [Sitemap]({{ "sitemap.xml" | absURL }})

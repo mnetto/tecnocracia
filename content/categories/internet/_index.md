@@ -1,5 +1,5 @@
 ---
 title: "Internet"
 slug: "internet"
-description: "A grande rede mundial"
+description: "Tudo sobre a internet: redes sociais, serviços online, golpes, privacidade e o comportamento das pessoas na rede."
 ---

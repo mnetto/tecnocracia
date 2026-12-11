@@ -1,5 +1,5 @@
 ---
 title: "Negócios"
 slug: "negocios"
-description: "Business, mercado, marketing, publicidade, etc"
+description: "Negócios digitais, marketing, publicidade online, e-commerce e o mercado de tecnologia no Brasil."
 ---

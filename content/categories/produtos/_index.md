@@ -1,5 +1,5 @@
 ---
 title: "Produtos"
 slug: "produtos"
-description: "Equipamentos, gadgets, objetos de desejo"
+description: "Análises, reviews e dicas de compra de gadgets, eletrônicos, notebooks, celulares e serviços de tecnologia."
 ---

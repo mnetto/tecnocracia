@@ -1,5 +1,5 @@
 ---
 title: "Exclusivo"
 slug: "exclusivo"
-description: "Apenas para leitores dos feeds"
+description: "Posts escritos originalmente só para os assinantes do feed do Tecnocracia."
 ---

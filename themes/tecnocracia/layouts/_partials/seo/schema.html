@@ -1,26 +1,42 @@
-{{- /* Dados estruturados (JSON-LD): WebSite + Organization/Person em toda página,
+{{- /* Dados estruturados (JSON-LD): WebSite + Organization + Person (autor) em toda página,
        BlogPosting nos posts, CollectionPage nas listagens e BreadcrumbList fora da home. */ -}}
 {{- $p := .page }}{{ $seo := .seo -}}
 {{- $siteURL := site.Home.Permalink -}}
-{{- $person := dict "@type" "Person" "@id" (print $siteURL "#autor") "name" site.Params.author.name "url" site.Params.author.url -}}
+{{- $a := site.Params.author -}}
+{{- $person := dict "@type" "Person" "@id" (print $siteURL "#autor") "name" $a.name "url" ($a.page | absURL)
+  "image" ((resources.Get "images/manoel-netto.jpg").Permalink)
+  "sameAs" (slice $a.url | append ($a.sameAs | default slice)) -}}
+{{- with $a.jobTitle }}{{ $person = merge $person (dict "jobTitle" .) }}{{ end -}}
+{{- with $a.description }}{{ $person = merge $person (dict "description" .) }}{{ end -}}
+{{- $logo := partial "seo/logo.html" . -}}
+{{- $org := dict "@type" "Organization" "@id" (print $siteURL "#organizacao") "name" site.Title "url" $siteURL
+  "description" site.Params.description "foundingDate" (string site.Params.since)
+  "logo" (dict "@type" "ImageObject" "@id" (print $siteURL "#logo") "url" $logo.Permalink "width" $logo.Width "height" $logo.Height "caption" site.Title)
+  "image" (dict "@id" (print $siteURL "#logo"))
+  "founder" (dict "@id" (print $siteURL "#autor"))
+  "contactPoint" (dict "@type" "ContactPoint" "contactType" "editorial" "url" ("/contato/" | absURL) "availableLanguage" "pt-BR") -}}
+{{- with site.Params.sameAs }}{{ $org = merge $org (dict "sameAs" .) }}{{ end -}}
 {{- $website := dict
   "@type" "WebSite" "@id" (print $siteURL "#website") "url" $siteURL "name" site.Title
-  "description" site.Params.description "inLanguage" "pt-BR" "publisher" (dict "@id" (print $siteURL "#autor"))
+  "alternateName" (printf "%s – %s" site.Title site.Params.tagline)
+  "description" site.Params.description "inLanguage" "pt-BR" "publisher" (dict "@id" (print $siteURL "#organizacao"))
   "potentialAction" (dict "@type" "SearchAction"
     "target" (dict "@type" "EntryPoint" "urlTemplate" (print $siteURL "busca/?q={search_term_string}"))
     "query-input" "required name=search_term_string") -}}
-{{- $graph := slice $website $person -}}
+{{- $graph := slice $website $org $person -}}
 
 {{- if $seo.isPost -}}
   {{- $post := dict
     "@type" "BlogPosting" "@id" (print $seo.canonical "#post")
     "mainEntityOfPage" $seo.canonical "url" $seo.canonical
     "headline" ($p.Title | truncate 110 "…") "description" $seo.description
-    "image" (dict "@type" "ImageObject" "url" $seo.image.url)
+    "image" (cond (and $seo.image.width $seo.image.height)
+      (dict "@type" "ImageObject" "url" $seo.image.url "width" $seo.image.width "height" $seo.image.height)
+      (dict "@type" "ImageObject" "url" $seo.image.url))
     "datePublished" ($p.Date.Format "2006-01-02T15:04:05-07:00")
     "dateModified" ($p.Lastmod.Format "2006-01-02T15:04:05-07:00")
     "author" (dict "@id" (print $siteURL "#autor"))
-    "publisher" (dict "@id" (print $siteURL "#autor"))
+    "publisher" (dict "@id" (print $siteURL "#organizacao"))
     "isPartOf" (dict "@id" (print $siteURL "#website"))
     "inLanguage" "pt-BR" "wordCount" $p.WordCount -}}
   {{- with $p.GetTerms "categories" }}{{ $post = merge $post (dict "articleSection" (index . 0).Title) }}{{ end -}}
@@ -34,6 +50,7 @@
   {{- $graph = $graph | append (dict "@type" (cond (eq $p.RelPermalink "/sobre/") "AboutPage" (cond (eq $p.RelPermalink "/contato/") "ContactPage" "WebPage"))
       "@id" $seo.canonical "url" $seo.canonical "name" $p.Title
       "isPartOf" (dict "@id" (print $siteURL "#website")) "inLanguage" "pt-BR") -}}
+  {{- if in (slice "/sobre/" "/contato/") $p.RelPermalink }}{{ $graph = $graph | append (dict "@id" (print $siteURL "#organizacao") "mainEntityOfPage" $seo.canonical) }}{{ end -}}
 {{- end -}}
 
 {{- $items := partial "breadcrumb-items.html" $p -}}

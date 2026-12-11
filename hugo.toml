@@ -50,8 +50,15 @@ enableRobotsTXT = true
 [outputFormats.rss]
   baseName = "feed"   # /feed.xml; o .htaccess serve /feed/ a partir dele
 
+[outputFormats.llms]
+  # /llms.txt: resumo do site para IAs (https://llmstxt.org). Modelo: layouts/home.llms.txt
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
-  home = ["html", "rss"]
+  home = ["html", "rss", "llms"]
   page = ["html"]
   section = ["html"]
   term = ["html", "rss"]
@@ -64,12 +71,31 @@ enableRobotsTXT = true
   priority = -1
 
 [params]
+  # Título e descrição da home (o <title> das outras páginas é "Título – Tecnocracia").
+  homeTitle = "Tecnocracia: tecnologia, segurança digital e golpes na internet"
+  homeDescription = "Aprenda a reconhecer golpes na internet, proteger seus dados e usar a tecnologia no dia a dia. Blog de tecnologia para todas as pessoas, desde 2006."
   description = "Tecnocracia é um blog de tecnologia para todas as pessoas: segurança, golpes na internet, negócios digitais e tecnologia do dia a dia, desde 2006."
   tagline = "Tecnologia para todos"
   since = 2006
   defaultImage = "/banners/fb-share-tecnocracia.jpg"
   # Tags com menos posts que isto recebem noindex,follow e saem do sitemap.
-  tagIndexMin = 2
+  # 5 = só tags com conteúdo suficiente para ser uma página útil (antes: 2; ver work/otimizacao/achados-seo.md).
+  tagIndexMin = 5
+  # Perfis oficiais do Tecnocracia (schema Organization.sameAs). Confirmar antes de incluir:
+  # ex.: "https://www.facebook.com/tecnocracia" (citado em posts antigos).
+  sameAs = []
+  # Posts em destaque no /llms.txt (nome do arquivo em content/posts, sem extensão).
+  llmsHighlights = [
+    "o-golpe-mais-antigo-da-internet-e-pelo-visto-imortal",
+    "insta-money-e-golpe-funciona",
+    "sua-lista-de-contatos-publica",
+    "canetas-emagrecedoras-tirzepatida-e-retatrutida",
+    "esquema-de-pagar-boleto",
+    "reboleto-comunicado-sobre-golpes",
+    "o-que-e-nuvem",
+    "todo-app-agora-tem-ia",
+    "carteira-de-trabalho-digital-como-tirar-assinar-e-outras-duvidas",
+  ]
   # Giscus só em posts com comments: true E data igual ou posterior a esta (dia da virada).
   commentsSince = "2026-12-11"
 
@@ -77,6 +103,10 @@ enableRobotsTXT = true
     name = "Manoel Netto"
     url = "https://manoelnetto.com/"
     page = "/sobre/"
+    jobTitle = "Editor do Tecnocracia, desenvolvedor e consultor web"
+    description = "Manoel Netto trabalha com web desde 1998, com foco em e-commerce, e escreve o Tecnocracia desde 2006 sobre tecnologia, segurança digital e golpes na internet."
+    # Perfis do autor (schema Person.sameAs), além de author.url.
+    sameAs = ["https://linkedin.com/in/manoelnetto", "https://instagram.com/manoelnetto.design"]
 
   [params.google]
     analytics = "G-40EFT93GEW"
