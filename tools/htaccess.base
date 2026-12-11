@@ -122,6 +122,8 @@ ErrorDocument 410 /404.html
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
   # Só recursos que o site não usa; nada de restringir o que o AdSense usa (attribution-reporting etc.).
   Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), usb=()"
+  # CSP aplicada só com diretivas que não afetam AdSense/GA (combinado com a frente de anúncios).
+  Header always set Content-Security-Policy "object-src 'none'; base-uri 'self'; frame-ancestors 'self'; form-action 'self'; upgrade-insecure-requests"
   # CSP só em modo de relatório (nada é bloqueado): aponta no console http:// misturado em posts
   # antigos, <object>/<embed> e <base>. AdSense, Analytics, Giscus e Pagefind passam (https:, inline, wasm).
   Header always set Content-Security-Policy-Report-Only "default-src 'self' https: data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'self' 'unsafe-inline' https:; img-src 'self' https: data: blob:; font-src 'self' https: data:; connect-src 'self' https:; frame-src https:; media-src 'self' https: data: blob:; object-src 'none'; base-uri 'self'; form-action 'self' https:; frame-ancestors 'self'"
