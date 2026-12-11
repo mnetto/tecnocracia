@@ -5,6 +5,9 @@ Valida a lista-mestra de URLs contra um servidor (Apache local, homologação ou
 Uso:
     python3 -I tools/check-urls.py <base-url> <lista.tsv> [relatorio.tsv]
 
+Num servidor de verdade, limite o ritmo com CHECK_RPS (requisições por segundo, somando
+todas as threads), ex.: CHECK_RPS=2 python3 -I tools/check-urls.py https://hml.exemplo ...
+
 Ex.: python3 -I tools/check-urls.py http://127.0.0.1:8099 tools/generated/url-checks.tsv
 
 Segue até 3 redirects. Regras:
@@ -15,6 +18,7 @@ Segue até 3 redirects. Regras:
 """
 import concurrent.futures as cf
 import http.client
+import os
 import sys
 import threading
 import time
@@ -22,6 +26,21 @@ from urllib.parse import quote, urljoin, urlsplit
 
 
 _local = threading.local()
+RPS = float(os.environ.get('CHECK_RPS') or 0)
+_pace_lock = threading.Lock()
+_next_slot = [0.0]
+_done = [0]
+
+
+def pace():
+    """Limita o total de requisições por segundo (todas as threads juntas)."""
+    if not RPS:
+        return
+    with _pace_lock:
+        now = time.monotonic()
+        slot = max(now, _next_slot[0])
+        _next_slot[0] = slot + 1 / RPS
+    time.sleep(max(0, slot - now))
 
 
 def request(u, target):
@@ -36,6 +55,7 @@ def request(u, target):
             cls = http.client.HTTPSConnection if u.scheme == 'https' else http.client.HTTPConnection
             conn = conns[key] = cls(u.netloc, timeout=20)
         try:
+            pace()
             conn.request('HEAD', target, headers={'User-Agent': 'tecnocracia-url-check'})
             r = conn.getresponse()
             r.read()
@@ -83,10 +103,13 @@ def verdict(exp, chain):
 def main(base, listfile, report=None):
     rows = [l.rstrip('\n').split('\t') for l in open(listfile, encoding='utf-8') if l.strip()]
     bad = []
-    with cf.ThreadPoolExecutor(8) as ex:
+    with cf.ThreadPoolExecutor(min(8, max(2, int(RPS))) if RPS else 8) as ex:
         futs = {ex.submit(fetch, base, r[0]): r for r in rows}
         for f in cf.as_completed(futs):
             path, exp, origin = futs[f]
+            _done[0] += 1
+            if RPS and _done[0] % 500 == 0:
+                print(f'  … {_done[0]}/{len(rows)} ({len(bad)} falhas até agora)', flush=True)
             try:
                 chain = f.result()
             except Exception as err:      # noqa: BLE001

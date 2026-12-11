@@ -21,8 +21,9 @@ ErrorDocument 410 /404.html
   RewriteRule \.(env|ini|log|bak|sql|conf|php)$ - [G,L,NC]
 
   # --- Loja: mudou para garimpamos.com.br ---
-  # Enquanto shopping/ existir, o .htaccess de lá responde (ele tem precedência).
-  RewriteRule ^shopping/shopping/(.*)$ /shopping/$1 [R=301,L]
+  # Mesma estrutura de URLs, sem o /shopping (produto, busca, categoria, paginação; a query vai junto).
+  # Enquanto a pasta shopping/ existir no servidor, o .htaccess de lá responde (ele tem precedência).
+  RewriteRule ^shopping/shopping(/.*)?$ https://garimpamos.com.br$1 [R=301,L,NE]
   RewriteRule ^shopping(/.*)?$ https://garimpamos.com.br$1 [R=301,L,NE]
 
   # --- Busca do WordPress (?s=) → busca estática ---
