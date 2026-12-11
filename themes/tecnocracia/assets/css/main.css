@@ -202,7 +202,7 @@ button, input { font: inherit; }
 .resumo ul { margin: 0; padding-left: 18px; font-size: 16px; line-height: 1.5; display: flex; flex-direction: column; gap: 6px; }
 
 /* Texto do post (inclui o HTML herdado do WordPress) */
-.post-content { margin-top: 22px; font-size: 19px; line-height: 1.65; overflow-wrap: break-word; }
+.post-content { margin-top: 22px; font-size: 19px; line-height: 1.65; overflow-wrap: anywhere; }
 .post-content > * { max-width: 680px; }
 .post-content p { margin: 0 0 1.25em; }
 .post-content a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .15em; }
@@ -273,7 +273,7 @@ button, input { font: inherit; }
 .related-date { font-size: 13px; color: var(--muted); }
 
 /* Comentários */
-.entry-comments { margin-top: 32px; padding: 16px; background: var(--white); border: 1px solid var(--line); }
+.entry-comments { overflow-wrap: anywhere; margin-top: 32px; padding: 16px; background: var(--white); border: 1px solid var(--line); }
 .comment-title { margin: 0 0 8px; font-size: 21px; }
 .comment-list, .comment-list .children, .mentions { list-style: none; margin: 0; padding: 0; }
 .comment-list .children { padding-left: 20px; border-left: 2px solid var(--line); }
