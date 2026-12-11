@@ -1,0 +1,25 @@
+{{- /* Um bloco de anúncio manual. Uso: partial "ads/slot.html" (dict "page" . "name" "artigo-fim")
+       Configuração em hugo.toml, [params.ads.slots.<name>]:
+         enabled  liga/desliga o bloco
+         id       data-ad-slot da unidade criada no painel do AdSense (vazio = bloco não sai em produção)
+         format   data-ad-format (auto, horizontal, rectangle, vertical, fluid...)
+         height   altura reservada em px no celular (evita CLS); heightdesktop a partir de 980px
+         desktop  true = só em telas de 980px ou mais (ex.: barra lateral)
+         sticky   true = fica fixo ao rolar (só na barra lateral, no desktop)
+       Posts com menos de params.ads.minwords palavras não recebem blocos manuais (Auto ads decide sozinho). */ -}}
+{{- $p := .page -}}
+{{- $name := .name -}}
+{{- $cfg := site.Params.ads -}}
+{{- $mode := partial "ads/mode.html" $p -}}
+{{- $s := index ($cfg.slots | default dict) $name -}}
+{{- $thin := and $p.IsPage (lt $p.WordCount ($cfg.minwords | default 0)) -}}
+{{- if and $mode $s $s.enabled (not $thin) (or (eq $mode "preview") $s.id) -}}
+<div class="ad-slot ad-{{ $name }}{{ if $s.desktop }} ad-desktop{{ end }}{{ if $s.sticky }} ad-sticky{{ end }}" data-pagefind-ignore>
+  <span class="ad-label">Publicidade</span>
+  {{- if eq $mode "live" }}
+  <ins class="ad-unit" data-ad-client="{{ site.Params.google.adsense }}" data-ad-slot="{{ $s.id }}" data-ad-format="{{ $s.format | default "auto" }}"{{ if $s.layoutkey }} data-ad-layout-key="{{ $s.layoutkey }}"{{ end }}{{ if not $s.desktop }} data-full-width-responsive="true"{{ end }}></ins>
+  {{- else }}
+  <div class="ad-preview"><span>slot <b>{{ $name }}</b> · {{ $s.format | default "auto" }} · reserva {{ $s.height | default 280 }}px{{ with $s.heightdesktop }} / {{ . }}px desktop{{ end }}{{ if not $s.id }} · <em>sem data-ad-slot</em>{{ end }}</span></div>
+  {{- end }}
+</div>
+{{- end -}}

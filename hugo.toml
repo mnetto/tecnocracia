@@ -93,9 +93,54 @@ enableRobotsTXT = true
     tagCloudSize = 45
     [params.sidebar.ad]
       title = "Publicidade"
-      url = "http://mon.net.br/2i239y"
+      url = "https://mon.net.br/2i239y"
       image = "images/banner-sidebar.png"   # em themes/tecnocracia/assets/
       alt = "Viver de home office"
+
+  # Anúncios (AdSense). O ID do publisher fica em params.google.adsense; o ads.txt está em static/.
+  # Produção: script adiado (Auto ads + blocos manuais com id). Ambientes em "preview" mostram
+  # caixas marcadas no lugar dos blocos. Homologação: nada. Página sem anúncio: "ads: false" no front matter.
+  # Blocos só saem em produção depois de receber o "id" (data-ad-slot) criado no painel do AdSense.
+  [params.ads]
+    enabled = true
+    preview = ["development"]
+    loadDelay = 3500          # ms após o load para baixar o AdSense sem interação (-1 = só com interação)
+    lazyMargin = "400px"      # bloco manual é pedido quando chega a esta distância da tela
+    minWords = 300            # posts mais curtos não recebem blocos manuais
+    excludeLayouts = ["busca"]
+    [params.ads.slots.artigo-topo]    # depois do 2º parágrafo do post
+      enabled = true
+      id = ""                         # PENDENTE: criar unidade "display responsivo" no painel
+      format = "auto"
+      after = 2
+      minParagraphs = 5
+      height = 280
+    [params.ads.slots.artigo-meio]    # perto da metade dos posts longos
+      enabled = true
+      id = ""
+      format = "auto"
+      minWords = 900
+      minParagraphs = 10
+      gap = 4                         # parágrafos de distância mínima do artigo-topo
+      height = 280
+    [params.ads.slots.artigo-fim]     # depois do post (e dos botões de compartilhar), antes dos relacionados
+      enabled = true
+      id = ""
+      format = "auto"
+      height = 280
+    [params.ads.slots.lateral]        # fim da barra lateral, fixo ao rolar; só desktop
+      enabled = true
+      id = ""
+      format = "vertical"
+      desktop = true
+      sticky = true
+      height = 600
+    [params.ads.slots.lista]          # entre os posts da home e das categorias/tags
+      enabled = true
+      id = ""
+      format = "auto"
+      after = 3                       # depois do 3º post da página
+      height = 280
 
 [security]
   # Posts migrados do WordPress ficam em .html (HTML preservado). O Hugo bloqueia

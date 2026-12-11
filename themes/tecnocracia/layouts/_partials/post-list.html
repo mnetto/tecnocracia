@@ -19,6 +19,7 @@
     </div>
     <p class="read-more"><a href="{{ $p.RelPermalink }}">Leia mais<span class="screen-reader-text"> sobre {{ $p.Title }}</span></a></p>
   </article>
+  {{- if eq (add $i 1) (int (site.Params.ads.slots.lista.after | default 3)) }}{{ partial "ads/slot.html" (dict "page" $.page "name" "lista") }}{{ end }}
 {{- end }}
 </div>
 {{ partial "pagination.html" $pag }}

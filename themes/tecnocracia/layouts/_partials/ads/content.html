@@ -1,0 +1,56 @@
+{{- /* Devolve o conteúdo do post com os blocos "artigo-topo" e "artigo-meio" inseridos entre parágrafos.
+       Uso em page.html: {{ partial "ads/content.html" . }} no lugar de {{ .Content }}.
+       Só insere entre parágrafos de primeiro nível: nunca dentro de lista, citação, tabela, figura ou bloco
+       (<div>) do WordPress, e nunca logo antes do fim do texto.
+         artigo-topo: depois do parágrafo "after" (padrão 2), se o post tiver ao menos "minparagraphs".
+         artigo-meio: perto da metade, se o post tiver "minwords" palavras e ficar a "gap" parágrafos do topo. */ -}}
+{{- $p := . -}}
+{{- $content := $p.Content -}}
+{{- $cfg := site.Params.ads -}}
+{{- $mode := cond (and $p.IsPage (eq $p.Section "posts")) (partial "ads/mode.html" $p) "" -}}
+{{- if not $mode }}{{ return $content }}{{ end -}}
+
+{{- $chunks := split (string $content) "</p>" -}}
+{{- $last := sub (len $chunks) 1 -}}
+{{- /* Pontos de corte possíveis: fim de um parágrafo fora de qualquer contêiner, com mais conteúdo depois. */ -}}
+{{- $open := `<(?i:blockquote|ul|ol|table|li|figure|div|details|aside|section)[\s>]` -}}
+{{- $close := `</(?i:blockquote|ul|ol|table|li|figure|div|details|aside|section)>` -}}
+{{- $depth := 0 -}}
+{{- $breaks := slice -}}
+{{- range $i, $c := $chunks -}}
+  {{- $depth = add $depth (sub (len (findRE $open $c)) (len (findRE $close $c))) -}}
+  {{- if and (lt $i $last) (le $depth 0) (strings.Contains $c "<p") -}}
+    {{- $breaks = $breaks | append $i -}}
+  {{- end -}}
+{{- end -}}
+{{- $n := len $breaks -}}
+
+{{- $at := dict -}}
+{{- $top := index ($cfg.slots | default dict) "artigo-topo" -}}
+{{- $topPos := -100 -}}
+{{- with $top -}}
+  {{- $after := int (.after | default 2) -}}
+  {{- /* Precisa sobrar texto depois do bloco: "after" + 2 parágrafos no mínimo. */ -}}
+  {{- if and .enabled (ge $n (int (.minparagraphs | default 5))) (gt $n (add $after 1)) -}}
+    {{- $topPos = sub $after 1 -}}
+    {{- $at = merge $at (dict (string (index $breaks $topPos)) "artigo-topo") -}}
+  {{- end -}}
+{{- end -}}
+{{- with index ($cfg.slots | default dict) "artigo-meio" -}}
+  {{- $gap := int (.gap | default 4) -}}
+  {{- $mid := div $n 2 -}}
+  {{- if and .enabled (ge $p.WordCount (int (.minwords | default 900))) (ge $n (int (.minparagraphs | default 10))) (ge (sub $mid $topPos) $gap) (ge (sub $n $mid) 3) -}}
+    {{- $at = merge $at (dict (string (index $breaks $mid)) "artigo-meio") -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $at }}{{ return $content }}{{ end -}}
+
+{{- $out := "" -}}
+{{- range $i, $c := $chunks -}}
+  {{- $out = printf "%s%s" $out $c -}}
+  {{- if lt $i $last }}{{ $out = printf "%s</p>" $out }}{{ end -}}
+  {{- with index $at (string $i) -}}
+    {{- $out = printf "%s\n%s\n" $out (partial "ads/slot.html" (dict "page" $p "name" .)) -}}
+  {{- end -}}
+{{- end -}}
+{{- return ($out | safeHTML) -}}

@@ -35,4 +35,7 @@
     <a href="{{ .url }}" rel="sponsored noopener" target="_blank"><img src="{{ $img.RelPermalink }}" alt="{{ .alt }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async"></a>
   </section>
   {{- end }}
+
+  {{- /* Por último: no desktop fica fixo ao rolar (ads/slot.html, "sticky"). */}}
+  {{ partial "ads/slot.html" (dict "page" . "name" "lateral") }}
 </aside>
