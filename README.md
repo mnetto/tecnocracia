@@ -12,6 +12,8 @@ Código e conteúdo do [tecnocracia.com.br](https://tecnocracia.com.br), gerado 
 | `data/comments/<wpId>.json` | Comentários arquivados do WordPress (2006 a 2016), sem e-mail nem IP. |
 | `static/wp-content/uploads/` | Mídia antiga, no mesmo caminho do WordPress. |
 | `static/.htaccess` | Redirects e cache. **Gerado** a partir de `tools/htaccess.base`. |
+| `themes/tecnocracia/` | Tema: visual do antigo Savona Lite, HTML reescrito para SEO (JSON-LD, Open Graph, canonical, breadcrumb), sem jQuery nem fontes externas. |
+| `static/admin/` | Painel do [Sveltia CMS](https://sveltiacms.app) em `/admin/`. |
 | `tools/` | Migração e validação (ver abaixo). |
 
 ## Migração do WordPress (Fase 1)
@@ -34,7 +36,21 @@ python3 -I tools/internal-links.py public links.tsv && python3 -I tools/check-ur
 
 A mídia veio de `wp-content/uploads/` do WordPress, sem as pastas `wpdiscuz`, `elementor`, `wpallimport*` e `wpcf7_uploads`. **Também ficou fora** `2007/12/wordpress2007-12-11xml`, um export antigo do WordPress com dados pessoais de comentaristas, bloqueado no `.gitignore`.
 
-`layouts/` ainda é provisório; o tema (cópia visual do savona-lite) entra na Fase 2.
+## Build local
+
+```bash
+hugo --gc --minify            # gera public/
+npx pagefind@1.6.0 --site public   # índice da busca (/busca/)
+hugo server                   # pré-visualização (sem Analytics/AdSense)
+```
+
+## Painel (Sveltia CMS)
+
+Em `/admin/`, entre com **Sign In with Token**: um token *fine-grained* do GitHub, só para este repositório, com permissão *Contents: Read and write*. Posts novos são `.md`; os migrados (`.html`) aparecem em “Posts antigos” para correções. A versão do Sveltia está fixada com hash de integridade em `static/admin/index.html`; para atualizar, troque a versão e recalcule o hash (`openssl dgst -sha384 -binary sveltia-cms.js | openssl base64 -A`).
+
+## Comentários
+
+Os antigos ficam em `data/comments/` e são exibidos estaticamente. Posts novos (`comments: true` e data a partir de `params.commentsSince` no `hugo.toml`) usam o [Giscus](https://giscus.app), com as Discussions do repositório; preencha `params.giscus.repoId`/`categoryId` depois de instalar o app.
 
 ## Licença
 

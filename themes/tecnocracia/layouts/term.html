@@ -1,0 +1,11 @@
+{{ define "main" }}
+{{- $pag := partial "list-pages.html" . }}
+{{- $label := cond (eq .Data.Plural "categories") "Categoria" "Tag" }}
+<header class="archive-header">
+  {{ partial "breadcrumb.html" . }}
+  <h1 class="archive-title"><span class="archive-label">{{ $label }}:</span> {{ .Title }}</h1>
+  {{- if gt $pag.PageNumber 1 }}<p class="archive-page">Página {{ $pag.PageNumber }} de {{ $pag.TotalPages }}</p>{{ end }}
+  {{- with .Description }}{{ if eq $pag.PageNumber 1 }}<p class="archive-description">{{ . }}</p>{{ end }}{{ end }}
+</header>
+{{ partial "post-list.html" (dict "pag" $pag "page" .) }}
+{{ end }}

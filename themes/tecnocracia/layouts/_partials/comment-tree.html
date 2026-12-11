@@ -1,0 +1,23 @@
+{{- /* Um nível da árvore de comentários (recursivo). Parâmetros: all, parent, depth.
+       A partir do 5º nível as respostas ficam no mesmo recuo, como no WordPress. */ -}}
+{{- $all := .all -}}{{ $depth := .depth -}}
+{{- $kids := where $all "parent" .parent -}}
+{{- with $kids }}
+<ol class="{{ if eq $depth 0 }}comment-list{{ else }}children{{ end }}">
+  {{- range . }}
+  <li id="comment-{{ .id }}" class="comment{{ if eq .source "facebook" }} comment-facebook{{ end }}">
+    <article class="comment-body">
+      <header class="comment-meta">
+        <span class="comment-author">
+          {{- if .url }}<a href="{{ .url }}" rel="nofollow ugc noopener">{{ .author }}</a>{{ else }}{{ .author }}{{ end -}}
+        </span>
+        <a class="comment-date" href="#comment-{{ .id }}"><time datetime="{{ .date }}">{{ time.AsTime .date | time.Format ":date_medium" }}</time></a>
+        {{- if eq .source "facebook" }}<span class="comment-source">via Facebook</span>{{ end }}
+      </header>
+      <div class="comment-content">{{ .html | safeHTML }}</div>
+    </article>
+    {{- partial "comment-tree.html" (dict "all" $all "parent" .id "depth" (add $depth 1)) }}
+  </li>
+  {{- end }}
+</ol>
+{{- end }}

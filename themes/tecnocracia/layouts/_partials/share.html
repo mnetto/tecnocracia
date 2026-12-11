@@ -1,0 +1,11 @@
+{{- /* Compartilhamento com links simples: sem scripts nem contadores de terceiros. */ -}}
+{{- $url := .Permalink | urlquery -}}
+{{- $title := .Title | urlquery -}}
+<div class="post-share">
+  <span class="share-label">Compartilhe:</span>
+  <a href="https://wa.me/?text={{ $title }}%20{{ $url }}" rel="noopener nofollow" target="_blank">WhatsApp</a>
+  <a href="https://www.facebook.com/sharer/sharer.php?u={{ $url }}" rel="noopener nofollow" target="_blank">Facebook</a>
+  <a href="https://x.com/intent/post?url={{ $url }}&amp;text={{ $title }}" rel="noopener nofollow" target="_blank">X</a>
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ $url }}" rel="noopener nofollow" target="_blank">LinkedIn</a>
+  <a href="mailto:?subject={{ $title }}&amp;body={{ $url }}" rel="nofollow">E-mail</a>
+</div>

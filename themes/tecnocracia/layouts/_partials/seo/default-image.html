@@ -1,0 +1,8 @@
+{{- /* Imagem padrão de compartilhamento (1200x630), gerada no build a partir do fundo do cabeçalho. */ -}}
+{{- $bg := resources.Get "images/header-bg.jpg" -}}
+{{- $font := resources.Get "fonts/playfair-display-400.ttf" -}}
+{{- $img := $bg.Fill "1200x630 Center q85" -}}
+{{- $img = $img.Filter
+  (images.Text (upper site.Title) (dict "font" $font "size" 120 "color" "#111111" "x" 600 "y" 220 "alignx" "center"))
+  (images.Text (upper site.Params.tagline) (dict "font" $font "size" 40 "color" "#333333" "x" 600 "y" 380 "alignx" "center")) -}}
+{{- return ($img | resources.Copy "images/tecnocracia-og.jpg") -}}

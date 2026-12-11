@@ -1,0 +1,5 @@
+{{- /* Coleção paginada de cada listagem. Usado no <head> (canonical, título) e no corpo:
+       precisa ser a mesma chamada a .Paginate, porque o Hugo guarda o primeiro paginador. */ -}}
+{{- $pages := .Pages -}}
+{{- if .IsHome }}{{ $pages = where site.RegularPages "Section" "posts" }}{{ end -}}
+{{- return .Paginate $pages.ByDate.Reverse -}}

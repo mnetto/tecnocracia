@@ -33,7 +33,7 @@
    "url": "http://tecnocracia.com.br",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>Alexandre,</p>\n<p>Após implementar no Tecnocracia, eu tive essa dúvida e testei. Em agregadores offline a imagem aparece normalmente pois não há referer (linha 3 do htaccess acima), já nos online você deve inserir os domí­nios da mesma forma que a linha 4. Eu verifiquei as estatí­sticas do FeedBurner e adicionei 6 agregadores, sendo que mais de 90% dos meus usuários usam os primeiros 3.</p>\n<p>Abraço</p>"
+   "html": "<p>Alexandre,</p>\n<p>Após implementar no Tecnocracia, eu tive essa dúvida e testei. Em agregadores offline a imagem aparece normalmente pois não há referer (linha 3 do htaccess acima), já nos online você deve inserir os domínios da mesma forma que a linha 4. Eu verifiquei as estatísticas do FeedBurner e adicionei 6 agregadores, sendo que mais de 90% dos meus usuários usam os primeiros 3.</p>\n<p>Abraço</p>"
   },
   {
    "id": 336,
@@ -64,7 +64,7 @@
   },
   {
    "id": 694,
-   "author": "Viní­cius",
+   "author": "Vinícius",
    "date": "2007-04-28T16:04:36-03:00",
    "url": "http://www.leituradiaria.com.br",
    "parent": 0,

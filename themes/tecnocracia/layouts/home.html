@@ -1,0 +1,9 @@
+{{ define "main" }}
+{{- $pag := partial "list-pages.html" . }}
+{{- if gt $pag.PageNumber 1 }}
+<header class="archive-header">
+  <h2 class="archive-title">Posts mais antigos &ndash; página {{ $pag.PageNumber }}</h2>
+</header>
+{{- end }}
+{{ partial "post-list.html" (dict "pag" $pag "page" .) }}
+{{ end }}

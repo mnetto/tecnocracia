@@ -142,7 +142,7 @@
    "url": "http://www.rodrigoghedin.com.br/",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>Sugestão: possibilitar que atributos sejam incluí­dos na taga &lt;p&gt;, dentro do painel. Por exemplo, quero fazer uma chamada assim:</p>\n<p>&lt;p class=&#8221;ad-buscape&#8221;&gt; &#8230; &lt;/p&gt;</p>\n<p>Mas não dá&#8230; Quando coloco um atributo, dá um erro medonho.</p>\n<p>Parabéns pelo plugin :). Tirando este detalhe, é ótimo!</p>\n<p>[]&#8217;s!</p>"
+   "html": "<p>Sugestão: possibilitar que atributos sejam incluídos na taga &lt;p&gt;, dentro do painel. Por exemplo, quero fazer uma chamada assim:</p>\n<p>&lt;p class=&#8221;ad-buscape&#8221;&gt; &#8230; &lt;/p&gt;</p>\n<p>Mas não dá&#8230; Quando coloco um atributo, dá um erro medonho.</p>\n<p>Parabéns pelo plugin :). Tirando este detalhe, é ótimo!</p>\n<p>[]&#8217;s!</p>"
   },
   {
    "id": 500,
@@ -178,7 +178,7 @@
    "url": "http://tecnoblog.net/",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>Seguinte Manoel, excelente esse plugin, mas tem um bugzinho.</p>\n<p>Adicionei a classe &#8220;buscape&#8221; na área de administração, mas quando ele imprimi o div na página, sai assim:</p>\n<p>class=&#8221;buscape&#8221;</p>\n<p>Acho que esse deve ser o mesmo problema do pessoal aí­ em cima ;)</p>\n<p>Um abraço!</p>"
+   "html": "<p>Seguinte Manoel, excelente esse plugin, mas tem um bugzinho.</p>\n<p>Adicionei a classe &#8220;buscape&#8221; na área de administração, mas quando ele imprimi o div na página, sai assim:</p>\n<p>class=&#8221;buscape&#8221;</p>\n<p>Acho que esse deve ser o mesmo problema do pessoal aí em cima ;)</p>\n<p>Um abraço!</p>"
   },
   {
    "id": 1196,
@@ -214,7 +214,7 @@
    "url": "http://tecnocracia.com.br",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>Pessoal, desculpem tanto atraso na atualização do Buscapé EW. Depois que migrei para o JaCotei minhas atenções se voltaram para ele.</p>\n<p>Vim aqui dizer que está para sair a nova versão da Famí­lia EveryWhere com uma série de funcionalidades, e o melhor de tudo: com todos os programas integrados em um só plugin. Até o momento a versão alfa interna só tem o Buscapé e JaCotei, mas estou inserindo EmConta e em breve o UOL Shopping.</p>\n<p>Assim que tiver uma versão beta (próximos dias) convocarei uma equipe de testes.</p>\n<p>Abraço</p>"
+   "html": "<p>Pessoal, desculpem tanto atraso na atualização do Buscapé EW. Depois que migrei para o JaCotei minhas atenções se voltaram para ele.</p>\n<p>Vim aqui dizer que está para sair a nova versão da Família EveryWhere com uma série de funcionalidades, e o melhor de tudo: com todos os programas integrados em um só plugin. Até o momento a versão alfa interna só tem o Buscapé e JaCotei, mas estou inserindo EmConta e em breve o UOL Shopping.</p>\n<p>Assim que tiver uma versão beta (próximos dias) convocarei uma equipe de testes.</p>\n<p>Abraço</p>"
   },
   {
    "id": 1768,
@@ -286,7 +286,7 @@
    "url": "http://www.open2tech.com",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>Olá, amigo!</p>\n<p>Gostaria de fazer uma pergunta, por gentileza: seu plugin insere automaticamente os links no final de cada artigo?</p>\n<p>Se sim, somente nos artigos inseridos a partir da instalação e iní­cio de utilização do plugin, correto?</p>\n<p>Grato. Abraços! :)</p>"
+   "html": "<p>Olá, amigo!</p>\n<p>Gostaria de fazer uma pergunta, por gentileza: seu plugin insere automaticamente os links no final de cada artigo?</p>\n<p>Se sim, somente nos artigos inseridos a partir da instalação e início de utilização do plugin, correto?</p>\n<p>Grato. Abraços! :)</p>"
   },
   {
    "id": 9079,
@@ -366,7 +366,7 @@
    "url": "http://www.opersi.com",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>excelente plugin, ajuda e muito! vlw aí­!</p>"
+   "html": "<p>excelente plugin, ajuda e muito! vlw aí!</p>"
   },
   {
    "id": 15761,
@@ -499,7 +499,7 @@
   },
   {
    "id": 12653,
-   "author": "Plugins da Famí­lia Everywhere entram na versão 2.0 » Tecnocracia : Estado Tecnológico",
+   "author": "Plugins da Família Everywhere entram na versão 2.0 » Tecnocracia : Estado Tecnológico",
    "date": "2008-11-22T20:57:25-03:00",
    "url": "http://tecnocracia.com.br/arquivos/plugins-da-familia-everywhere-entram-na-versao-20"
   },
@@ -535,7 +535,7 @@
   },
   {
    "id": 26195,
-   "author": "Plugins de Publicidade para Wordpress | Livedll - Notí­cias - Entretenimento - Esportes - Tecnologia - Cultura - Concursos e Outros",
+   "author": "Plugins de Publicidade para Wordpress | Livedll - Notícias - Entretenimento - Esportes - Tecnologia - Cultura - Concursos e Outros",
    "date": "2010-05-07T11:25:51-03:00",
    "url": "http://www.livedll.com/plugins-de-publicidade-para-wordpress"
   },

@@ -1,0 +1,63 @@
+{{- /* Dados de SEO de qualquer página, calculados num lugar só (head, OG e JSON-LD usam o mesmo). */ -}}
+{{- $p := . -}}
+{{- $isPost := and .IsPage (eq .Section "posts") -}}
+{{- $isList := or .IsHome (eq .Kind "term") -}}
+{{- $pag := false }}{{ $num := 1 -}}
+{{- if $isList }}{{ $pag = partial "list-pages.html" . }}{{ $num = $pag.PageNumber }}{{ end -}}
+
+{{- /* Título */ -}}
+{{- $base := .Params.seoTitle | default .Title -}}
+{{- $title := "" -}}
+{{- if .IsHome -}}
+  {{- $title = printf "%s – %s" site.Title site.Params.tagline -}}
+{{- else if eq .Kind "term" -}}
+  {{- $title = printf "%s: %s" (cond (eq .Data.Plural "categories") "Categoria" "Tag") .Title -}}
+{{- else -}}
+  {{- $title = $base -}}
+{{- end -}}
+{{- if gt $num 1 }}{{ $title = printf "%s – página %d" $title $num }}{{ end -}}
+{{- if not .IsHome }}{{ $title = printf "%s – %s" $title site.Title }}{{ end -}}
+
+{{- /* Descrição: a do conteúdo, senão o resumo; listagens têm texto próprio. */ -}}
+{{- $desc := .Description -}}
+{{- if not $desc -}}
+  {{- if .IsHome -}}{{ $desc = site.Params.description -}}
+  {{- else if eq .Kind "term" -}}{{ $desc = printf "Posts do Tecnocracia sobre %s: %d artigos publicados desde %s." .Title (len .Pages) ((index .Pages.ByDate 0).Date.Format "2006") -}}
+  {{- else -}}{{ $desc = .Summary | plainify | htmlUnescape -}}
+  {{- end -}}
+{{- end -}}
+{{- $desc = $desc | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- if gt $num 1 }}{{ $desc = printf "Página %d. %s" $num $desc }}{{ end -}}
+{{- $desc = $desc | truncate 160 "…" -}}
+
+{{- /* Canonical: autorreferente, inclusive nas páginas da paginação. */ -}}
+{{- $canonical := .Permalink -}}
+{{- $prev := "" }}{{ $next := "" -}}
+{{- with $pag -}}
+  {{- $canonical = .URL | absURL -}}
+  {{- with .Prev }}{{ $prev = .URL | absURL }}{{ end -}}
+  {{- with .Next }}{{ $next = .URL | absURL }}{{ end -}}
+{{- end -}}
+
+{{- /* Robots: noindex,follow em tags pequenas e em páginas marcadas. */ -}}
+{{- $robots := .Params.robots | default "" -}}
+{{- if and (eq .Kind "term") (eq .Data.Plural "tags") (lt (len .Pages) site.Params.tagIndexMin) }}{{ $robots = "noindex,follow" }}{{ end -}}
+
+{{- /* Imagem de compartilhamento: a destacada; senão a primeira do texto; senão a padrão gerada. */ -}}
+{{- $img := dict -}}
+{{- with .Params.image -}}
+  {{- $img = dict "url" (. | absURL) "width" $p.Params.imageWidth "height" $p.Params.imageHeight "alt" ($p.Params.imageAlt | default $p.Title) -}}
+{{- else -}}
+  {{- if .IsPage }}{{ with findRESubmatch `<img[^>]+src="(/wp-content/uploads/[^"]+\.(?:jpe?g|png|webp|gif))"` .RawContent 1 -}}
+    {{- $img = dict "url" (index (index . 0) 1 | absURL) "alt" $p.Title -}}
+  {{- end }}{{ end -}}
+{{- end -}}
+{{- if not $img.url -}}
+  {{- $def := partial "seo/default-image.html" . -}}
+  {{- $img = dict "url" $def.Permalink "width" $def.Width "height" $def.Height "alt" (printf "%s – %s" site.Title site.Params.tagline) -}}
+{{- end -}}
+
+{{- return dict
+  "title" $title "ogTitle" (cond .IsHome site.Title $base) "description" $desc
+  "canonical" $canonical "prev" $prev "next" $next "robots" $robots
+  "image" $img "isPost" $isPost "pageNumber" $num -}}

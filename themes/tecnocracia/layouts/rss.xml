@@ -1,0 +1,25 @@
+{{- $pages := where site.RegularPages "Section" "posts" -}}
+{{- if eq .Kind "term" }}{{ $pages = .Pages }}{{ end -}}
+{{- $pages = first site.Config.Services.RSS.Limit $pages.ByDate.Reverse -}}
+{{- printf "<?xml version=\"1.0\" encoding=\"utf-8\" standalone=\"yes\"?>" | safeHTML }}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} – {{ site.Title }}{{ end }}</title>
+    <link>{{ .Permalink }}</link>
+    <description>{{ site.Params.description }}</description>
+    <language>pt-BR</language>
+    {{- with $pages }}<lastBuildDate>{{ (index . 0).Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</lastBuildDate>{{ end }}
+    <atom:link href="{{ if .IsHome }}{{ "feed/" | absURL }}{{ else }}{{ (.OutputFormats.Get "rss").Permalink }}{{ end }}" rel="self" type="application/rss+xml"/>
+    {{- range $pages }}
+    <item>
+      <title>{{ .Title }}</title>
+      <link>{{ .Permalink }}</link>
+      <guid isPermaLink="false">{{ with .Params.wpId }}{{ site.BaseURL }}?p={{ . }}{{ else }}{{ $.Permalink }}{{ end }}</guid>
+      <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+      <dc:creator>{{ site.Params.author.name }}</dc:creator>
+      {{- range .GetTerms "categories" }}<category>{{ .Title }}</category>{{ end }}
+      <description>{{ .Content | transform.XMLEscape | safeHTML }}</description>
+    </item>
+    {{- end }}
+  </channel>
+</rss>

@@ -49,7 +49,7 @@ def iso(local, gmt):
 
 
 def plain(html, limit=None):
-    txt = re.sub(r'<[^>]+>', ' ', html)
+    txt = re.sub(r'<[^>]+>', ' ', html.replace('\u00ad', ''))
     txt = re.sub(r'\[[^\]]*\]', ' ', txt)
     txt = (txt.replace('&nbsp;', ' ').replace('&#8220;', '“').replace('&#8221;', '”')
               .replace('&#8216;', '‘').replace('&#8217;', '’').replace('&#8211;', '–')
@@ -73,7 +73,7 @@ def mask_emails(html):
 
 def tag_name(raw):
     """Nome de tag limpo: corrige o NBSP com mojibake ("Â\xa0") e espaços sobrando."""
-    n = raw.replace('\u00c2\u00a0', ' ').replace('\u00a0', ' ')
+    n = raw.replace('\u00c2\u00a0', ' ').replace('\u00a0', ' ').replace('\u00ad', '')
     n = re.sub(r'\s+', ' ', n).strip(' -')
     return n
 
@@ -181,6 +181,8 @@ class Converter:
         return re.sub(HOST_RX + r'(/[^"\'\t\n\r ,<>]*)?', repl, tag)
 
     def clean_html(self, html):
+        # Hífen invisível (U+00AD) herdado de conversões antigas ("disponí\u00advel").
+        html = html.replace('\u00ad', '').replace('&shy;', '')
         # Shortcode [tags]…[/tags] do plugin antigo: as tags já estão na taxonomia.
         html = re.sub(r'<p>\s*\[tags\].*?\[/tags\]\s*</p>\s*', '', html, flags=re.S)
         html = re.sub(r'\[tags\].*?\[/tags\]', '', html, flags=re.S)
@@ -226,8 +228,14 @@ class Converter:
             if p['thumbnail'] and p['thumbnail']['url']:
                 img = re.sub(r'^' + HOST_RX, '', p['thumbnail']['url'])
                 fm.append(f'image: {q(img)}')
-                if p['thumbnail']['alt']:
-                    fm.append(f'imageAlt: {q(p["thumbnail"]["alt"])}')
+                th = p['thumbnail']
+                if th.get('width') and th.get('height'):
+                    fm.append(f'imageWidth: {th["width"]}')
+                    fm.append(f'imageHeight: {th["height"]}')
+                if th.get('srcset'):
+                    fm.append(f'imageSrcset: {q(re.sub(HOST_RX, "", th["srcset"]))}')
+                if th.get('alt'):
+                    fm.append(f'imageAlt: {q(th["alt"])}')
             fm.append(f'wpId: {p["id"]}')
             fm.append('comments: false')
             fm.append('---')
@@ -319,6 +327,7 @@ class Converter:
             comments, mentions = [], []
             for c in items:
                 author = c['author'] if not EMAIL_RX.search(c['author']) else c['author'].split('@')[0]
+                author = author.replace('\u00ad', '')
                 d = {'id': c['id'], 'author': author, 'date': iso(c['date'], c['date_gmt'])}
                 if c['url'] and not EMAIL_RX.search(c['url']) and 'mailto:' not in c['url']:
                     d['url'] = c['url']

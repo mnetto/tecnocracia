@@ -1,0 +1,5 @@
+{{- with .GetTerms "categories" }}
+<p class="post-categories">
+  {{- range $i, $c := . }}{{ if $i }}, {{ end }}<a href="{{ $c.RelPermalink }}">{{ $c.Title }}</a>{{ end -}}
+</p>
+{{- end }}

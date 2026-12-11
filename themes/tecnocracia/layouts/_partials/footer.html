@@ -1,0 +1,17 @@
+<footer id="page-footer">
+  <div class="page-footer-inner boxed-wrapper">
+    <p class="copyright-info">
+      &copy; {{ site.Title }} é um blog de tecnologia para todas as pessoas &ndash; todos os direitos reservados {{ site.Params.since }}&ndash;{{ now.Year }}.
+      <a href="/alguns-direitos-reservados/">Alguns direitos reservados</a> &middot;
+      <a href="/privacidade/">Privacidade</a> &middot;
+      <a href="/contato/">Contato</a>
+    </p>
+    <a class="signature" href="{{ site.Params.author.url }}" rel="author noopener">
+      <img src="/wp-content/uploads/2024/07/manoelnetto-bk.png" alt="{{ site.Params.author.name }}" width="169" height="32" loading="lazy" decoding="async">
+    </a>
+  </div>
+  <a class="scrolltop" href="#top-bar" aria-label="Voltar ao topo">
+    <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><path fill="currentColor" d="M7.4 15.4 12 10.8l4.6 4.6L18 14l-6-6-6 6z"/></svg>
+  </a>
+</footer>
+{{- partial "scripts.html" . }}

@@ -1,0 +1,50 @@
+{{ define "main" }}
+{{- $isPost := eq .Section "posts" }}
+<article class="blog-post single-post" data-pagefind-body>
+  <header class="post-header">
+    {{ partial "breadcrumb.html" . }}
+    {{- if $isPost }}<div data-pagefind-ignore>{{ partial "post-categories.html" . }}</div>{{ end }}
+    <h1 class="post-title" data-pagefind-meta="title">{{ .Title }}</h1>
+    {{- if $isPost }}
+    <p class="post-meta" data-pagefind-ignore>
+      <a class="post-author" href="{{ site.Params.author.page }}" rel="author">
+        {{- with resources.Get "images/manoel-netto.jpg" }}{{ with .Resize "64x64 webp q80" }}<img src="{{ .RelPermalink }}" alt="" width="32" height="32" loading="lazy" decoding="async">{{ end }}{{ end -}}
+        {{ site.Params.author.name }}</a>
+      <time class="post-date" datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date | time.Format ":date_long" }}</time>
+      {{- if gt (.Lastmod.Sub .Date).Hours 720 }}
+      <span class="post-updated">atualizado em <time datetime="{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}">{{ .Lastmod | time.Format ":date_long" }}</time></span>
+      {{- end }}
+      {{- with hugo.Data.comments }}{{ with index . (string $.Params.wpId) }}{{ with .comments }}
+      <a class="post-comments" href="#comentarios">{{ len . }} {{ cond (eq (len .) 1) "comentário" "comentários" }}</a>
+      {{- end }}{{ end }}{{ end }}
+    </p>
+    {{- end }}
+  </header>
+
+  {{- if and $isPost .Params.image }}
+  <figure class="post-media">
+    {{ partial "image.html" (dict "page" . "eager" true "sizes" "(max-width: 900px) 100vw, 800px") }}
+  </figure>
+  {{- end }}
+
+  <div class="post-content">
+    {{ .Content }}
+  </div>
+
+  {{- if $isPost }}
+  <footer class="post-footer" data-pagefind-ignore>
+    {{- with .GetTerms "tags" }}
+    <p class="post-tags"><span class="screen-reader-text">Tags:</span>
+      {{- range . }}<a href="{{ .RelPermalink }}" rel="tag">{{ .Title }}</a>{{ end -}}
+    </p>
+    {{- end }}
+    {{ partial "share.html" . }}
+  </footer>
+  {{- end }}
+</article>
+
+{{- if $isPost }}
+{{ partial "related.html" . }}
+{{ partial "comments.html" . }}
+{{- end }}
+{{ end }}

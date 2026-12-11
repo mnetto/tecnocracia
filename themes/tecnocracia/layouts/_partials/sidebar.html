@@ -1,0 +1,38 @@
+{{- $p := site.Params.sidebar -}}
+<aside class="sidebar-right" aria-label="Barra lateral">
+  <section class="savona-widget widget_search">
+    <h2 class="widget-title">Buscar no site</h2>
+    <form role="search" method="get" action="/busca/" class="search-form">
+      <label class="screen-reader-text" for="s-sidebar">Buscar por</label>
+      <input type="search" id="s-sidebar" name="q" placeholder="Buscar…">
+      <button type="submit" aria-label="Buscar">
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.4-1.42 1.4-5.39-5.38A8 8 0 1 1 10 2m0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12"/></svg>
+      </button>
+    </form>
+  </section>
+
+  {{- /* Nuvem de tags: as N mais usadas, em ordem alfabética, tamanho proporcional ao uso. */}}
+  {{- with site.Taxonomies.tags }}
+  {{- $top := first $p.tagCloudSize .ByCount }}
+  {{- $max := 1 }}{{ $min := 1000000 }}
+  {{- range $top }}{{ $max = math.Max $max .Count }}{{ $min = math.Min $min .Count }}{{ end }}
+  <section class="savona-widget widget_tag_cloud">
+    <h2 class="widget-title widget-title-serif">Principais Assuntos</h2>
+    <div class="tagcloud">
+      {{- range sort $top ".Page.Title" }}
+      {{- $w := 0.0 }}{{ if gt $max $min }}{{ $w = div (float (sub .Count $min)) (float (sub $max $min)) }}{{ end }}
+      <a href="{{ .Page.RelPermalink }}" style="font-size:{{ printf "%.2f" (add 0.7 (mul $w 0.9)) }}rem">{{ .Page.Title }}</a>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
+  {{- with $p.ad }}
+  <section class="savona-widget widget_ad">
+    <h2 class="widget-title">{{ .title }}</h2>
+    {{- $img := resources.Get .image }}
+    {{- $img = $img.Resize "600x webp q80" }}
+    <a href="{{ .url }}" rel="sponsored noopener" target="_blank"><img src="{{ $img.RelPermalink }}" alt="{{ .alt }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async"></a>
+  </section>
+  {{- end }}
+</aside>

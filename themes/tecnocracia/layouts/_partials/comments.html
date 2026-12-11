@@ -1,0 +1,42 @@
+{{- /* Comentários: o arquivo do WordPress (estático, em data/comments/<wpId>.json)
+       e, para posts novos (comments: true e data >= params.commentsSince), o Giscus. */ -}}
+{{- $data := dict -}}
+{{- with .Params.wpId }}{{ with index hugo.Data.comments (string .) }}{{ $data = . }}{{ end }}{{ end -}}
+{{- $list := $data.comments | default slice -}}
+{{- $mentions := $data.mentions | default slice -}}
+{{- $giscus := and (ne .Params.comments false) (ge (.Date.Format "2006-01-02") site.Params.commentsSince) site.Params.giscus.repoId -}}
+
+{{- if or $list $mentions $giscus }}
+<section id="comentarios" class="entry-comments" data-pagefind-ignore>
+  {{- with $list }}
+  <h2 class="comment-title">{{ len . }} {{ cond (eq (len .) 1) "comentário" "comentários" }}</h2>
+  {{- partial "comment-tree.html" (dict "all" . "parent" 0 "depth" 0) }}
+  {{- if not $giscus }}<p class="comments-closed">Os comentários deste post estão fechados.</p>{{ end }}
+  {{- end }}
+
+  {{- with $mentions }}
+  <h2 class="comment-title">Mencionado em</h2>
+  <ul class="mentions">
+    {{- range . }}
+    <li id="comment-{{ .id }}">
+      {{- if .url }}<a href="{{ .url }}" rel="nofollow ugc noopener">{{ .author }}</a>{{ else }}{{ .author }}{{ end }}
+      <time datetime="{{ .date }}">{{ time.AsTime .date | time.Format ":date_medium" }}</time>
+    </li>
+    {{- end }}
+  </ul>
+  {{- end }}
+
+  {{- if $giscus }}
+  {{- with site.Params.giscus }}
+  <h2 class="comment-title">Deixe seu comentário</h2>
+  <div class="giscus"></div>
+  <script src="https://giscus.app/client.js"
+    data-repo="{{ .repo }}" data-repo-id="{{ .repoId }}"
+    data-category="{{ .category }}" data-category-id="{{ .categoryId }}"
+    data-mapping="pathname" data-strict="1" data-reactions-enabled="1"
+    data-emit-metadata="0" data-input-position="top" data-theme="light"
+    data-lang="pt" data-loading="lazy" crossorigin="anonymous" async></script>
+  {{- end }}
+  {{- end }}
+</section>
+{{- end }}

@@ -1,0 +1,9 @@
+{{- /* Imagem destacada com dimensões explícitas (sem CLS) e srcset dos tamanhos já gerados pelo WP.
+       Parâmetros: page, eager (bool), sizes. */ -}}
+{{- $p := .page -}}
+{{- $alt := $p.Params.imageAlt | default $p.Title -}}
+<img src="{{ $p.Params.image }}" alt="{{ $alt }}"
+  {{- with $p.Params.imageWidth }} width="{{ . }}"{{ end }}
+  {{- with $p.Params.imageHeight }} height="{{ . }}"{{ end }}
+  {{- with $p.Params.imageSrcset }} srcset="{{ . }}" sizes="{{ $.sizes }}"{{ end }}
+  {{- if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">

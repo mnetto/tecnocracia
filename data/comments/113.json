@@ -25,7 +25,7 @@
    "url": "http://tecnocracia.com.br",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>No meu caso especí­fico, está. Alguns colegas blogueiros que migraram estão satisfeitos, outros ainda estão esperando a coisa andar, mas acredito que seja mais vantagem justamente por conta dos &#8220;cliques de baixa qualidade&#8221;.</p>"
+   "html": "<p>No meu caso específico, está. Alguns colegas blogueiros que migraram estão satisfeitos, outros ainda estão esperando a coisa andar, mas acredito que seja mais vantagem justamente por conta dos &#8220;cliques de baixa qualidade&#8221;.</p>"
   },
   {
    "id": 1085,
@@ -34,7 +34,7 @@
    "url": "http://anokz.info",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>Olá manoel&#8230;</p>\n<p>Eu arrumei um bug, que já foi dito ai em cima&#8230;</p>\n<p>dá ví­rgula depois do texto no link inline!</p>\n<p>na linha 142:<br />\n$bpLink .= JC_doURL(trim($mtags[$i]), $categ) . &#8220;, &#8220;;</p>\n<p>Ai a ví­rgula é adicionada, então eu tirei ela dai&#8230;<br />\n$bpLink .= JC_doURL(trim($mtags[$i]), $categ);</p>\n<p>e coloquei na linha 145:<br />\n$bptags .= $bpLink. &#8220;, &#8220;;</p>\n<p>Sem mais problemas em relação a isso!<br />\nValeu!</p>"
+   "html": "<p>Olá manoel&#8230;</p>\n<p>Eu arrumei um bug, que já foi dito ai em cima&#8230;</p>\n<p>dá vírgula depois do texto no link inline!</p>\n<p>na linha 142:<br />\n$bpLink .= JC_doURL(trim($mtags[$i]), $categ) . &#8220;, &#8220;;</p>\n<p>Ai a vírgula é adicionada, então eu tirei ela dai&#8230;<br />\n$bpLink .= JC_doURL(trim($mtags[$i]), $categ);</p>\n<p>e coloquei na linha 145:<br />\n$bptags .= $bpLink. &#8220;, &#8220;;</p>\n<p>Sem mais problemas em relação a isso!<br />\nValeu!</p>"
   },
   {
    "id": 1095,
@@ -43,7 +43,7 @@
    "url": "http://tecnocracia.com.br",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p><b>Olá Rodrigo,</b></p>\n<p>Sua implementação funciona na forma tradicional de uso, mas acarreta num outro problema. O script permite que a tag BP também seja uma lista, ou seja, [BP]termo1, termo2[/BP] e nesse caso a ví­rgula não seria implementada no meio da lista. </p>\n<p>A correção apropriada (que estou subindo para download) é a seguinte:</p>\n<p><b>Linha 142:</b><br />\n$bpLink .= JC_doURL(trim($mtags[$i]), $categ) . (($i&lt;count($mtags)-1)?&#8221;, &#8220;:&#8221;&#8221;);</p>\n<p><b>Linha 145:</b><br />\n$bptags .= $bpLink . (($m&lt;count($matches[0])-1)?&#8221;, &#8220;:&#8221;&#8221;);</p>\n<p>De qualquer forma, obrigado pelo empenho.</p>\n<p>Abraço</p>"
+   "html": "<p><b>Olá Rodrigo,</b></p>\n<p>Sua implementação funciona na forma tradicional de uso, mas acarreta num outro problema. O script permite que a tag BP também seja uma lista, ou seja, [BP]termo1, termo2[/BP] e nesse caso a vírgula não seria implementada no meio da lista. </p>\n<p>A correção apropriada (que estou subindo para download) é a seguinte:</p>\n<p><b>Linha 142:</b><br />\n$bpLink .= JC_doURL(trim($mtags[$i]), $categ) . (($i&lt;count($mtags)-1)?&#8221;, &#8220;:&#8221;&#8221;);</p>\n<p><b>Linha 145:</b><br />\n$bptags .= $bpLink . (($m&lt;count($matches[0])-1)?&#8221;, &#8220;:&#8221;&#8221;);</p>\n<p>De qualquer forma, obrigado pelo empenho.</p>\n<p>Abraço</p>"
   },
   {
    "id": 1192,

@@ -1,0 +1,11 @@
+{{- /* Scripts de terceiros, todos assíncronos e no fim da página (não bloqueiam a renderização).
+       Fora do ar em `hugo server` (ambiente "development") para não poluir as métricas. */ -}}
+{{- if hugo.IsProduction }}
+{{- with site.Params.google.analytics }}
+<script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','{{ . }}');</script>
+{{- end }}
+{{- with site.Params.google.adsense }}
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{ . }}" crossorigin="anonymous"></script>
+{{- end }}
+{{- end }}

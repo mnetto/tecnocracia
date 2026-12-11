@@ -25,7 +25,7 @@
    "url": "http://tecnocracia.com.br",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>Bem dito, <b>Rangel</b>. Tomara que algo vire logo padrão.</p>\n<p>Na verdade, <b>Vitor</b>, o procedimento já existe em diversos servidores que adotam, por exemplo, o SPF. Existem regras a serem seguidas e a principal delas é deixa o SMTP fechado e com autenticação. Se um usuário seu fizer SPAM, você terá que baní­-lo do seu sistema para que adquira o mí­nimo de respaldo na rede. Você é responsável pelos atos de seus usuários autenticados e tem que impedir outros de utilizarem seus serviços. É assim que funciona.</p>\n<p>Quanto ao formulário de &#8220;se explique&#8221;, quem terá que fazê-lo é o administrador do servidor (do domí­nio, no caso do DKIM) e inglês no mundo da informática é algo obrigatório, não tem pra onde correr. É como &#8220;estar no Google&#8221; para a sobrevivência de um site.</p>\n<p>Abraço</p>"
+   "html": "<p>Bem dito, <b>Rangel</b>. Tomara que algo vire logo padrão.</p>\n<p>Na verdade, <b>Vitor</b>, o procedimento já existe em diversos servidores que adotam, por exemplo, o SPF. Existem regras a serem seguidas e a principal delas é deixa o SMTP fechado e com autenticação. Se um usuário seu fizer SPAM, você terá que baní-lo do seu sistema para que adquira o mínimo de respaldo na rede. Você é responsável pelos atos de seus usuários autenticados e tem que impedir outros de utilizarem seus serviços. É assim que funciona.</p>\n<p>Quanto ao formulário de &#8220;se explique&#8221;, quem terá que fazê-lo é o administrador do servidor (do domínio, no caso do DKIM) e inglês no mundo da informática é algo obrigatório, não tem pra onde correr. É como &#8220;estar no Google&#8221; para a sobrevivência de um site.</p>\n<p>Abraço</p>"
   },
   {
    "id": 1176,
@@ -34,7 +34,7 @@
    "url": "http://www.techbits.com.br",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>Olá Manoel!</p>\n<p>Eu sou da teoria de que white list ou black list não funcionam. O melhor mesmo é usar da inteligência artificial para entender padrões e classificar o que é spam ou o que é mensagem verdadeira. Nós humanos, quando batemos o olho em spam nem precisamos abrir a mensagem pra saber a sua natureza. Seria ótimo se um computador tivesse essa caracterí­stica também. Mas lista proibida e liberada não dá certo.</p>\n<p>Abraços!</p>"
+   "html": "<p>Olá Manoel!</p>\n<p>Eu sou da teoria de que white list ou black list não funcionam. O melhor mesmo é usar da inteligência artificial para entender padrões e classificar o que é spam ou o que é mensagem verdadeira. Nós humanos, quando batemos o olho em spam nem precisamos abrir a mensagem pra saber a sua natureza. Seria ótimo se um computador tivesse essa característica também. Mas lista proibida e liberada não dá certo.</p>\n<p>Abraços!</p>"
   },
   {
    "id": 1193,

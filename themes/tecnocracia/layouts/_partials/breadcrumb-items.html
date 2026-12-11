@@ -1,0 +1,13 @@
+{{- /* Itens do breadcrumb: lista de {name, url} da home até a página atual. */ -}}
+{{- $items := slice (dict "name" "Início" "url" "/") -}}
+{{- if eq .Kind "term" -}}
+  {{- $items = $items | append (dict "name" .Title "url" .RelPermalink) -}}
+{{- else if eq .Section "posts" -}}
+  {{- with index (.GetTerms "categories") 0 -}}
+    {{- $items = $items | append (dict "name" .Title "url" .RelPermalink) -}}
+  {{- end -}}
+  {{- $items = $items | append (dict "name" .Title "url" .RelPermalink) -}}
+{{- else if .IsPage -}}
+  {{- $items = $items | append (dict "name" .Title "url" .RelPermalink) -}}
+{{- end -}}
+{{- return $items -}}

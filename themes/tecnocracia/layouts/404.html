@@ -1,0 +1,21 @@
+{{ define "main" }}
+<article class="blog-post page-404">
+  <header class="post-header">
+    <h1 class="post-title">Página não encontrada</h1>
+  </header>
+  <div class="post-content">
+    <p>O endereço que você procurou não existe ou foi removido. Tente uma busca:</p>
+    <form role="search" method="get" action="/busca/" class="search-form search-form-large">
+      <label class="screen-reader-text" for="s-404">Buscar por</label>
+      <input type="search" id="s-404" name="q" placeholder="O que você procura?">
+      <button type="submit">Buscar</button>
+    </form>
+    <h2>Posts recentes</h2>
+    <ul>
+      {{- range first 8 (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{- end }}
+    </ul>
+  </div>
+</article>
+{{ end }}

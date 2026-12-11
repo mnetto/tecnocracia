@@ -1,0 +1,35 @@
+{{- $menus := hugo.Data.menus.menus -}}
+<div id="top-bar">
+  <nav class="boxed-wrapper" aria-label="Links do autor">
+    <ul id="top-menu">
+      {{- range index $menus "about" }}
+      <li><a href="{{ .url }}"{{ if hasPrefix .url "http" }} rel="noopener"{{ end }}>{{ .title }}</a></li>
+      {{- end }}
+    </ul>
+  </nav>
+</div>
+<header class="entry-header">
+  <div class="header-logo">
+    {{- /* Um único h1 por página: na home é o nome do site; nas demais, o título do conteúdo. */ -}}
+    {{- if .IsHome }}
+    <h1 class="site-title"><a href="/" rel="home">{{ site.Title }}</a></h1>
+    {{- else }}
+    <p class="site-title"><a href="/" rel="home">{{ site.Title }}</a></p>
+    {{- end }}
+    <p class="site-description">{{ site.Params.tagline }}</p>
+  </div>
+</header>
+<nav id="main-nav" aria-label="Principal">
+  <div class="boxed-wrapper">
+    <ul id="main-menu">
+      {{- $current := .RelPermalink }}
+      {{- range index $menus "main-menu" }}
+      {{- $active := or (eq .url $current) (and (ne .url "/") (hasPrefix $current .url)) }}
+      <li{{ if $active }} class="current"{{ end }}><a href="{{ .url }}"{{ if $active }} aria-current="page"{{ end }}>{{ .title }}</a></li>
+      {{- end }}
+    </ul>
+    <a class="main-nav-search" href="/busca/" aria-label="Buscar no site">
+      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.4-1.42 1.4-5.39-5.38A8 8 0 1 1 10 2m0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12"/></svg>
+    </a>
+  </div>
+</nav>

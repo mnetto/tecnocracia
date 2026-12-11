@@ -94,10 +94,16 @@ foreach ( $posts as $p ) {
 			fn( $t ) => [ 'slug' => $t->slug, 'name' => $t->name ],
 			wp_get_post_terms( $p->ID, 'post_tag' )
 		),
-		'thumbnail'      => $thumb_id ? [
-			'url' => wp_get_attachment_image_url( $thumb_id, 'full' ),
-			'alt' => get_post_meta( $thumb_id, '_wp_attachment_image_alt', true ),
-		] : null,
+		'thumbnail'      => $thumb_id ? ( function ( $id ) {
+			$full = wp_get_attachment_image_src( $id, 'full' );
+			return [
+				'url'    => $full ? $full[0] : '',
+				'width'  => $full ? (int) $full[1] : 0,
+				'height' => $full ? (int) $full[2] : 0,
+				'srcset' => (string) wp_get_attachment_image_srcset( $id, 'full' ),
+				'alt'    => get_post_meta( $id, '_wp_attachment_image_alt', true ),
+			];
+		} )( $thumb_id ) : null,
 		'seo_title'      => get_post_meta( $p->ID, '_yoast_wpseo_title', true ),
 		'seo_desc'       => get_post_meta( $p->ID, '_yoast_wpseo_metadesc', true ),
 		'old_slugs'      => get_post_meta( $p->ID, '_wp_old_slug' ),

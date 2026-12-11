@@ -1708,6 +1708,9 @@ ErrorDocument 410 /404.html
   # --- Arquivos por data: removidos (decisão de 10/12/2026) ---
   RewriteRule ^[0-9]{4}(/[0-9]{1,2}){0,2}(/page/[0-9]+)?/?$ - [G,L]
 
+  # --- Primeira página da paginação: o endereço canônico é sem /page/1/ ---
+  RewriteRule ^(.*/)?page/1/?$ /$1 [R=301,L]
+
   # --- Estruturas antigas de permalink ---
   RewriteRule ^arquivos/?$ / [R=301,L]
   RewriteRule ^arquivos/([^/]+)/?$ /$1/ [R=301,L]

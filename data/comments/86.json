@@ -25,7 +25,7 @@
    "url": "http://simetria.info/",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>Apesar de estar no iní­cio do meu blog, tb não gostei do Buscapé e vou aderir ao JáCotei.<br />\nE é claro, aproveitar o seu plugin.</p>"
+   "html": "<p>Apesar de estar no início do meu blog, tb não gostei do Buscapé e vou aderir ao JáCotei.<br />\nE é claro, aproveitar o seu plugin.</p>"
   },
   {
    "id": 374,
@@ -61,7 +61,7 @@
    "url": "http://tecnocracia.com.br",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>Fala Janio,</p>\n<p>Inserir links inline é pra o link aparecer dentro do texto, exatamente onde você colocar o BP. Se você selecionar adicionalmente o exibir em lista, além de dentro do texto o termo vai para a listinha no rodapé do artigo (misturando com a lista aleatória se estiver marcada). Então são várias opções de configuração disponí­veis, mas vai uma dica que ainda não descobri. Se a lista passar de uns 10, 12 í­tens, o artigo não é exibido. Acredito que algum problema do Wordpress na questão de filtros, pois eu fiz debugs enviando o texto por e-mail pra mim mesmo e o texto está OK, não tem razão explí­cita para esse bug.</p>\n<p>No mais, muito obrigado pelo elogio. Vindo de um cara como você fico bastante orgulhoso.</p>\n<p>Abração</p>"
+   "html": "<p>Fala Janio,</p>\n<p>Inserir links inline é pra o link aparecer dentro do texto, exatamente onde você colocar o BP. Se você selecionar adicionalmente o exibir em lista, além de dentro do texto o termo vai para a listinha no rodapé do artigo (misturando com a lista aleatória se estiver marcada). Então são várias opções de configuração disponíveis, mas vai uma dica que ainda não descobri. Se a lista passar de uns 10, 12 ítens, o artigo não é exibido. Acredito que algum problema do Wordpress na questão de filtros, pois eu fiz debugs enviando o texto por e-mail pra mim mesmo e o texto está OK, não tem razão explícita para esse bug.</p>\n<p>No mais, muito obrigado pelo elogio. Vindo de um cara como você fico bastante orgulhoso.</p>\n<p>Abração</p>"
   },
   {
    "id": 494,
@@ -70,7 +70,7 @@
    "url": "http://escritatorta.em.blog.br",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>Taí­, um plugin que estava procurando. Vamos ver agora se o JáCotei decola&#8230;</p>\n<p>abraços</p>"
+   "html": "<p>Taí, um plugin que estava procurando. Vamos ver agora se o JáCotei decola&#8230;</p>\n<p>abraços</p>"
   },
   {
    "id": 518,
@@ -193,7 +193,7 @@
    "url": "http://www.plasticobolha.com",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>Quando baixo o arquivo, ele me diz que está danificado. Não consigo abrí­-lo com o winrar. Algum problema?</p>"
+   "html": "<p>Quando baixo o arquivo, ele me diz que está danificado. Não consigo abrí-lo com o winrar. Algum problema?</p>"
   },
   {
    "id": 4610,
@@ -288,7 +288,7 @@
   },
   {
    "id": 9639,
-   "author": "Plugins da Famí­lia Everywhere entram na versão 2.0 » Tecnocracia : Estado Tecnológico",
+   "author": "Plugins da Família Everywhere entram na versão 2.0 » Tecnocracia : Estado Tecnológico",
    "date": "2008-07-20T02:22:34-03:00",
    "url": "http://tecnocracia.com.br/arquivos/plugins-da-familia-everywhere-entram-na-versao-20"
   },
@@ -324,7 +324,7 @@
   },
   {
    "id": 26196,
-   "author": "Plugins de Publicidade para Wordpress | Livedll - Notí­cias - Entretenimento - Esportes - Tecnologia - Cultura - Concursos e Outros",
+   "author": "Plugins de Publicidade para Wordpress | Livedll - Notícias - Entretenimento - Esportes - Tecnologia - Cultura - Concursos e Outros",
    "date": "2010-05-07T11:26:25-03:00",
    "url": "http://www.livedll.com/plugins-de-publicidade-para-wordpress"
   }

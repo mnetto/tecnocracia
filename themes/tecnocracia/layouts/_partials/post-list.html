@@ -1,0 +1,24 @@
+{{- $pag := .pag -}}
+<div class="blog-grid">
+{{- range $i, $p := $pag.Pages }}
+  {{- /* Só a primeira imagem da primeira página entra com prioridade (LCP); as demais são lazy. */}}
+  {{- $eager := and (eq $i 0) (eq $pag.PageNumber 1) }}
+  <article class="blog-post">
+    {{- with $p.Params.image }}
+    <a class="post-media" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">
+      {{ partial "image.html" (dict "page" $p "eager" $eager "sizes" "(max-width: 900px) 100vw, 800px") }}
+    </a>
+    {{- end }}
+    <header class="post-header">
+      {{ partial "post-categories.html" $p }}
+      <h2 class="post-title"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h2>
+      <p class="post-meta"><time class="post-date" datetime="{{ $p.Date.Format "2006-01-02T15:04:05-07:00" }}">{{ $p.Date | time.Format ":date_long" }}</time></p>
+    </header>
+    <div class="post-content post-excerpt">
+      <p>{{ $p.Summary | plainify | htmlUnescape | truncate 420 "…" }}</p>
+    </div>
+    <p class="read-more"><a href="{{ $p.RelPermalink }}">Leia mais<span class="screen-reader-text"> sobre {{ $p.Title }}</span></a></p>
+  </article>
+{{- end }}
+</div>
+{{ partial "pagination.html" $pag }}

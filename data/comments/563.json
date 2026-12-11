@@ -14,7 +14,7 @@
    "date": "2009-03-01T16:04:55-03:00",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>A ideia parece ser boa a princí­pio, mas pensando como um spammer que já fez um bot capaz de quebrar imagens de CAPTCHAS simples, deve ser bem fácil fazê-los identificar os campos escondidos e, consequentemente, não preenchê-los.</p>"
+   "html": "<p>A ideia parece ser boa a princípio, mas pensando como um spammer que já fez um bot capaz de quebrar imagens de CAPTCHAS simples, deve ser bem fácil fazê-los identificar os campos escondidos e, consequentemente, não preenchê-los.</p>"
   },
   {
    "id": 15801,
@@ -23,7 +23,7 @@
    "url": "http://tecnocracia.com.br",
    "parent": 15800,
    "source": "wordpress",
-   "html": "<p>@Danillo,</p>\n<p>E o que você me diz se o campo tiver que ser preenchido com um valor padrão (sabido pelo sistema), aleatório e variável, e fazer isso com JavaScript (coisa que bot não executa)?</p>\n<p>A idéia do CAPTCHA reverso é mudar a visão de &#8220;identificar humanos&#8221; para &#8220;identificar robôs&#8221;, sacou?</p>\n<p>Porém, você está certo em um ponto: TODA e QUALQUER solução é passí­vel de quebra. Tudo é uma questão de tempo, apenas. ;-)</p>\n<p>Abraço</p>"
+   "html": "<p>@Danillo,</p>\n<p>E o que você me diz se o campo tiver que ser preenchido com um valor padrão (sabido pelo sistema), aleatório e variável, e fazer isso com JavaScript (coisa que bot não executa)?</p>\n<p>A idéia do CAPTCHA reverso é mudar a visão de &#8220;identificar humanos&#8221; para &#8220;identificar robôs&#8221;, sacou?</p>\n<p>Porém, você está certo em um ponto: TODA e QUALQUER solução é passível de quebra. Tudo é uma questão de tempo, apenas. ;-)</p>\n<p>Abraço</p>"
   },
   {
    "id": 15802,
@@ -57,7 +57,7 @@
    "url": "http://tecnocracia.com.br",
    "parent": 15812,
    "source": "wordpress",
-   "html": "<p>Fernando,<br />\nO CAPTCHA não é feito exclusivamente para evitar SPAM, como você pode ler no texto. Ele é feito principalmente para evitar consultas automatizadas ao seu serviço. A omissão das informações de contato não evitam a consulta automatizada. Eu sei quem registrou um domí­nio e quais os IDs responsáveis e posso fazer uma nova consulta só pelos IDs e saber quem é cada uma dessas pessoas.<br />\nSim, ainda é #FAIL, pois o CAPTCHA é apenas um meio termo limitador dos dados de contato, mas eu ainda consigo saber o principal do WHOIS: Who Is the registrant. ;-)<br />\nAbraço</p>"
+   "html": "<p>Fernando,<br />\nO CAPTCHA não é feito exclusivamente para evitar SPAM, como você pode ler no texto. Ele é feito principalmente para evitar consultas automatizadas ao seu serviço. A omissão das informações de contato não evitam a consulta automatizada. Eu sei quem registrou um domínio e quais os IDs responsáveis e posso fazer uma nova consulta só pelos IDs e saber quem é cada uma dessas pessoas.<br />\nSim, ainda é #FAIL, pois o CAPTCHA é apenas um meio termo limitador dos dados de contato, mas eu ainda consigo saber o principal do WHOIS: Who Is the registrant. ;-)<br />\nAbraço</p>"
   },
   {
    "id": 15825,
@@ -125,7 +125,7 @@
    "date": "2009-07-28T14:23:50-03:00",
    "parent": 0,
    "source": "wordpress",
-   "html": "<p>Acredito que o caso do registro.br ocultar endereço deve ter algo a ver com boletos de cobrança falsos que as pessoas recebiam pelo correio em nome do registro.br, no mí­nimo quem fazia isso coletava milhares de endereços para tentar enganar um bom número&#8230;</p>"
+   "html": "<p>Acredito que o caso do registro.br ocultar endereço deve ter algo a ver com boletos de cobrança falsos que as pessoas recebiam pelo correio em nome do registro.br, no mínimo quem fazia isso coletava milhares de endereços para tentar enganar um bom número&#8230;</p>"
   },
   {
    "id": 27283,

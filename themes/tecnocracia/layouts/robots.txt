@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /busca/
+Disallow: /pagefind/
+Disallow: /admin/
+
+Sitemap: {{ "sitemap.xml" | absURL }}

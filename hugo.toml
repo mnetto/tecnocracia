@@ -4,6 +4,10 @@ baseURL = "https://tecnocracia.com.br/"
 locale = "pt-BR"
 defaultContentLanguage = "pt-br"
 title = "Tecnocracia"
+theme = "tecnocracia"
+summaryLength = 60
+# Sem as páginas-índice /tag/ e /categoria/ (o .htaccess manda para a home).
+disableKinds = ["taxonomy"]
 timeZone = "America/Sao_Paulo"
 
 # Slugs de tag iguais aos do WordPress (sem acentos) e títulos sem capitalização automática.
@@ -14,11 +18,12 @@ capitalizeListTitles = false
 buildFuture = false
 buildDrafts = false
 
-enableRobotsTXT = false   # robots.txt próprio em static/
+enableRobotsTXT = true
 
 [pagination]
   pagerSize = 10
   path = "page"
+  disableAliases = true   # /page/1/ é tratado no .htaccess
 
 [taxonomies]
   category = "categories"
@@ -45,9 +50,52 @@ enableRobotsTXT = false   # robots.txt próprio em static/
 [outputFormats.rss]
   baseName = "feed"   # /feed.xml; o .htaccess serve /feed/ a partir dele
 
+[outputs]
+  home = ["html", "rss"]
+  page = ["html"]
+  section = ["html"]
+  term = ["html", "rss"]
+
+[services.rss]
+  limit = 20
+
+[sitemap]
+  changeFreq = ""
+  priority = -1
+
 [params]
+  description = "Tecnocracia é um blog de tecnologia para todas as pessoas: segurança, golpes na internet, negócios digitais e tecnologia do dia a dia, desde 2006."
+  tagline = "Tecnologia para todos"
+  since = 2006
+  defaultImage = "/banners/fb-share-tecnocracia.jpg"
+  # Tags com menos posts que isto recebem noindex,follow e saem do sitemap.
+  tagIndexMin = 2
   # Giscus só em posts com comments: true E data igual ou posterior a esta (dia da virada).
   commentsSince = "2099-01-01"
+
+  [params.author]
+    name = "Manoel Netto"
+    url = "https://manoelnetto.com/"
+    page = "/sobre/"
+
+  [params.google]
+    analytics = "G-40EFT93GEW"
+    adsense = "ca-pub-2724010395818435"
+
+  # Preencher depois de instalar o app Giscus no repositório (https://giscus.app).
+  [params.giscus]
+    repo = "mnetto/tecnocracia"
+    repoId = ""
+    category = "Comentários"
+    categoryId = ""
+
+  [params.sidebar]
+    tagCloudSize = 45
+    [params.sidebar.ad]
+      title = "Publicidade"
+      url = "http://mon.net.br/2i239y"
+      image = "images/banner-sidebar.png"   # em themes/tecnocracia/assets/
+      alt = "Viver de home office"
 
 [security]
   # Posts migrados do WordPress ficam em .html (HTML preservado). O Hugo bloqueia

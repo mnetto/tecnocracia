@@ -1,0 +1,15 @@
+{{- /* Breadcrumb visível; o JSON-LD equivalente sai em _partials/seo/schema.html. */ -}}
+{{- $items := partial "breadcrumb-items.html" . -}}
+{{- if gt (len $items) 1 }}
+<nav class="breadcrumb" aria-label="Você está em" data-pagefind-ignore>
+  <ol>
+    {{- range $i, $it := $items }}
+    {{- if eq (add $i 1) (len $items) }}
+    <li aria-current="page">{{ $it.name }}</li>
+    {{- else }}
+    <li><a href="{{ $it.url | relURL }}">{{ $it.name }}</a></li>
+    {{- end }}
+    {{- end }}
+  </ol>
+</nav>
+{{- end }}
