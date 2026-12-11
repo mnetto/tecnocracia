@@ -81,9 +81,8 @@ enableRobotsTXT = true
   # Tags com menos posts que isto recebem noindex,follow e saem do sitemap.
   # 5 = só tags com conteúdo suficiente para ser uma página útil (antes: 2; ver work/otimizacao/achados-seo.md).
   tagIndexMin = 5
-  # Perfis oficiais do Tecnocracia (schema Organization.sameAs). Confirmar antes de incluir:
-  # ex.: "https://www.facebook.com/tecnocracia" (citado em posts antigos).
-  sameAs = []
+  # Perfis oficiais do Tecnocracia (schema Organization.sameAs).
+  sameAs = ["https://www.facebook.com/tecnocracia"]
   # Posts em destaque no /llms.txt (nome do arquivo em content/posts, sem extensão).
   llmsHighlights = [
     "o-golpe-mais-antigo-da-internet-e-pelo-visto-imortal",
@@ -110,6 +109,7 @@ enableRobotsTXT = true
 
   [params.google]
     analytics = "G-40EFT93GEW"
+    analyticsDelay = 3500     # GA4 adiado: baixa na 1ª interação ou X ms após o load (-1 = só com interação)
     adsense = "ca-pub-2724010395818435"
 
   # Preencher depois de instalar o app Giscus no repositório (https://giscus.app).
@@ -122,17 +122,17 @@ enableRobotsTXT = true
   [params.sidebar]
     tagCloudSize = 45
     [params.sidebar.ad]
-      title = "Publicidade"
-      url = "https://mon.net.br/2i239y"
-      image = "images/banner-sidebar.png"   # em themes/tecnocracia/assets/
-      alt = "Viver de home office"
+      title = "Garimpamos"
+      url = "https://garimpamos.com.br/?utm_source=tecnocracia&utm_medium=banner&utm_campaign=noite-de-natal&utm_content=sidebar"
+      image = "images/banner-garimpamos-natal.webp"   # em themes/tecnocracia/assets/
+      alt = "Noite de Natal: seleção garimpada de ofertas da Amazon para decoração, ceia e clima de festa, no Garimpamos"
 
   # Anúncios (AdSense). O ID do publisher fica em params.google.adsense; o ads.txt está em static/.
   # Produção: script adiado (Auto ads + blocos manuais com id). Ambientes em "preview" mostram
   # caixas marcadas no lugar dos blocos. Homologação: nada. Página sem anúncio: "ads: false" no front matter.
   # Blocos só saem em produção depois de receber o "id" (data-ad-slot) criado no painel do AdSense.
   [params.ads]
-    enabled = true
+    enabled = false           # desligado em 11/12/2026: o Manoel vai rever a estratégia (sem AdSense no site)
     preview = ["development"]
     loadDelay = 3500          # ms após o load para baixar o AdSense sem interação (-1 = só com interação)
     lazyMargin = "400px"      # bloco manual é pedido quando chega a esta distância da tela

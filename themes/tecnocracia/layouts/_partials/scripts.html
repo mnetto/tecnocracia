@@ -2,8 +2,9 @@
        Fora do ar em `hugo server` (ambiente "development") para não poluir as métricas. */ -}}
 {{- if hugo.IsProduction }}
 {{- with site.Params.google.analytics }}
-<script async src="https://www.googletagmanager.com/gtag/js?id={{ . }}"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','{{ . }}');</script>
+{{- /* GA4 adiado (ver assets/js/ga.js): arquivo externo com SRI, sem script inline. */}}
+{{- $js := resources.Get "js/ga.js" | minify | fingerprint "sha384" }}
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" data-id="{{ . }}" data-delay="{{ site.Params.google.analyticsdelay | default 3500 }}"></script>
 {{- end }}
 {{- end }}
 {{- /* AdSense: carregamento adiado e blocos manuais em _partials/ads/ (só em produção). */}}

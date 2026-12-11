@@ -31,7 +31,7 @@
   <section class="savona-widget widget_ad">
     <h2 class="widget-title">{{ .title }}</h2>
     {{- $img := resources.Get .image }}
-    {{- $img = $img.Resize "600x webp q80" }}
+    {{- if gt $img.Width 600 }}{{ $img = $img.Resize "600x webp q80" }}{{ end }}
     <a href="{{ .url }}" rel="sponsored noopener" target="_blank"><img src="{{ $img.RelPermalink }}" alt="{{ .alt }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" decoding="async"></a>
   </section>
   {{- end }}
