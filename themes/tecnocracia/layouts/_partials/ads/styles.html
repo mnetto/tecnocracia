@@ -1,20 +1,26 @@
 {{- /* CSS dos blocos de anúncio, no <head> (chamado em head.html) das páginas que podem ter anúncio.
-       As alturas reservadas vêm de hugo.toml para o espaço já existir antes do anúncio chegar (CLS 0). */ -}}
-{{- if partial "ads/mode.html" . -}}
-{{- $css := slice -}}
-{{- range $name, $s := site.Params.ads.slots -}}
-  {{- $css = $css | append (printf ".ad-%s .ad-unit,.ad-%s .ad-preview{min-height:%dpx}" $name $name (int ($s.height | default 280))) -}}
-  {{- with $s.heightdesktop }}{{ $css = $css | append (printf "@media(min-width:980px){.ad-%s .ad-unit,.ad-%s .ad-preview{min-height:%dpx}}" $name $name (int .)) }}{{ end -}}
-{{- end -}}
+       Regra do Manoel: espaço vazio de anúncio nunca aparece. Por isso nada é reservado: o bloco não tem
+       altura, margem nem rótulo até o Google marcar o <ins> como preenchido (data-ad-status="filled").
+       Não preenchido, some de vez. O <ins> continua com a largura da coluna (o AdSense precisa medir).
+       Custo: quando o anúncio chega, o texto abaixo desce (CLS). Os blocos são pedidos só quando chegam a
+       params.ads.lazymargin da tela (ads.js), então isso acontece fora da área visível na maior parte das vezes. */ -}}
+{{- $mode := partial "ads/mode.html" . -}}
+{{- if $mode -}}
 <style>
-.ad-slot{clear:both;display:block;margin:2.2rem auto;text-align:center}
-.ad-label{display:block;margin:0 0 .35rem;font:600 11px/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#999}
+.ad-slot{clear:both;display:block;text-align:center}
 .ad-slot ins{display:block}
+.ad-label{display:none;margin:0 0 8px;font:700 11px/1.2 system-ui,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#5E636E}
+.ad-slot:has(ins[data-ad-status=filled]){margin:28px 0;padding:10px 0 14px;border-top:1px solid #E4E1DA;border-bottom:1px solid #E4E1DA}
+.ad-slot:has(ins[data-ad-status=filled]) .ad-label{display:block}
 .ad-slot:has(ins[data-ad-status=unfilled]){display:none}
-.ad-preview{display:flex;align-items:center;justify-content:center;padding:1rem;border:2px dashed #c2185b;background:repeating-linear-gradient(45deg,#fff0f6,#fff0f6 10px,#fff 10px,#fff 20px);color:#880e4f;font:13px/1.4 system-ui,sans-serif}
-.sidebar-right .ad-slot{margin:0 0 40px}
+.sidebar .ad-slot:has(ins[data-ad-status=filled]){margin:32px 0 0;border:0;padding:0}
 .ad-desktop{display:none}
-@media(min-width:980px){.ad-desktop{display:block}.ad-sticky{position:sticky;top:64px}.main-content>.sidebar-right{align-self:stretch}}
-{{ delimit $css "\n" | safeCSS }}
+@media(min-width:980px){.ad-desktop{display:block}.ad-sticky{position:sticky;top:24px}}
+{{- if eq $mode "preview" }}
+/* Só em "hugo server": caixas marcadas no lugar dos blocos, com a altura aproximada do anúncio. */
+.ad-slot{margin:28px 0}.ad-slot .ad-label{display:block}
+.ad-preview{display:flex;align-items:center;justify-content:center;min-height:250px;padding:1rem;border:2px dashed #c2185b;background:repeating-linear-gradient(45deg,#fff0f6,#fff0f6 10px,#fff 10px,#fff 20px);color:#880e4f;font:13px/1.4 system-ui,sans-serif}
+.ad-lateral .ad-preview{min-height:600px}
+{{- end }}
 </style>
 {{- end -}}
