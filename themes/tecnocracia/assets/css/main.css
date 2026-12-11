@@ -13,7 +13,7 @@
   --border: #e8e8e8; --btn: #333; --nav-bg: #fafafa; --footer-bg: #f6f6f6;
   --serif: "Playfair Display", Times, serif;
   --sans: "Open Sans", Arial, sans-serif;
-  --sidebar: 287px; --gap: 37px;
+  --sidebar: 337px; --gap: 37px; /* 300 px úteis na lateral (formatos 300x250 e 300x600) */
 }
 
 *, *::before, *::after { box-sizing: border-box; }
