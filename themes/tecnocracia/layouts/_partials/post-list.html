@@ -6,7 +6,7 @@
   <article class="blog-post">
     {{- with $p.Params.image }}
     <a class="post-media" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">
-      {{ partial "image.html" (dict "page" $p "eager" $eager "sizes" "(max-width: 900px) 100vw, 800px") }}
+      {{ partial "image.html" (dict "page" $p "eager" $eager "sizes" "(max-width: 768px) calc(100vw - 40px), (max-width: 979px) calc(100vw - 80px), 743px") }}
     </a>
     {{- end }}
     <header class="post-header">

@@ -1,4 +1,5 @@
-{{- /* Posts relacionados (tags e categorias em comum): reforça os links internos. */ -}}
+{{- /* Posts relacionados (tags e categorias em comum): reforça os links internos.
+       Miniatura quando o post tem imagem destacada (WebP pequeno, lazy). */ -}}
 {{- $related := first 3 (site.RegularPages.Related .) -}}
 {{- with $related }}
 <section class="related-posts" aria-labelledby="relacionados" data-pagefind-ignore>
@@ -6,8 +7,13 @@
   <ul>
     {{- range . }}
     <li>
-      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-      <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+      {{- if .Params.image }}
+      <span class="related-thumb" aria-hidden="true">{{ partial "image.html" (dict "page" . "sizes" "104px" "widths" (slice 120 240)) }}</span>
+      {{- end }}
+      <span class="related-text">
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+      </span>
     </li>
     {{- end }}
   </ul>

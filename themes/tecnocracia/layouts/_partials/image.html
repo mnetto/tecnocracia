@@ -1,9 +1,40 @@
-{{- /* Imagem destacada com dimensões explícitas (sem CLS) e srcset dos tamanhos já gerados pelo WP.
-       Parâmetros: page, eager (bool), sizes. */ -}}
+{{- /* Imagem destacada com dimensões explícitas (sem CLS).
+       Quando o arquivo está no repositório (wp-content/uploads ou images/posts, montados como assets
+       no hugo.toml), o build gera versões WebP em várias larguras e monta o srcset; senão, usa o
+       srcset que veio do WordPress (front matter).
+       Parâmetros: page, eager (bool: primeira tela, entra com fetchpriority=high), sizes,
+       widths (opcional: larguras a gerar), class (opcional). */ -}}
 {{- $p := .page -}}
 {{- $alt := $p.Params.imageAlt | default $p.Title -}}
-<img src="{{ $p.Params.image }}" alt="{{ $alt }}"
+{{- $src := $p.Params.image -}}
+{{- $widths := .widths | default (slice 360 540 720 960 1200) -}}
+{{- $res := "" -}}
+{{- if and (hasPrefix $src "/") (not (strings.HasSuffix (lower $src) ".gif")) -}}
+  {{- $res = resources.Get (strings.TrimPrefix "/" $src) -}}
+{{- end -}}
+{{- if $res -}}
+  {{- $set := slice -}}
+  {{- $fallback := "" -}}
+  {{- range $widths -}}
+    {{- if le . $res.Width -}}
+      {{- $r := $res.Resize (printf "%dx webp q72" .) -}}
+      {{- $set = $set | append (printf "%s %dw" $r.RelPermalink $r.Width) -}}
+      {{- if or (not $fallback) (le $r.Width 960) }}{{ $fallback = $r }}{{ end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if not $set -}}
+    {{- $r := $res.Resize (printf "%dx webp q72" $res.Width) -}}
+    {{- $set = slice (printf "%s %dw" $r.RelPermalink $r.Width) -}}
+    {{- $fallback = $r -}}
+  {{- end -}}
+<img src="{{ $fallback.RelPermalink }}" alt="{{ $alt }}" width="{{ $res.Width }}" height="{{ $res.Height }}" srcset="{{ delimit $set ", " }}" sizes="{{ .sizes }}"
+  {{- with .class }} class="{{ . }}"{{ end }}
+  {{- if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
+{{- else -}}
+<img src="{{ $src }}" alt="{{ $alt }}"
   {{- with $p.Params.imageWidth }} width="{{ . }}"{{ end }}
   {{- with $p.Params.imageHeight }} height="{{ . }}"{{ end }}
   {{- with $p.Params.imageSrcset }} srcset="{{ . }}" sizes="{{ $.sizes }}"{{ end }}
+  {{- with .class }} class="{{ . }}"{{ end }}
   {{- if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
+{{- end -}}

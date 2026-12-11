@@ -131,3 +131,18 @@ enableRobotsTXT = true
   # Posts migrados do WordPress ficam em .html (HTML preservado). O Hugo bloqueia
   # conteúdo HTML por padrão; aqui todo conteúdo vem do próprio repositório.
   allowContent = ['! ^text/org$']
+
+# Frente UX: a mídia de static/ também entra como "assets", para o tema gerar versões
+# WebP redimensionadas (srcset) das imagens destacadas no build. Os arquivos originais
+# continuam publicados pelo static/ como antes. Declarar mounts de assets substitui o
+# padrão, por isso "assets" e o do tema seguem listados.
+[module]
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static/wp-content/uploads"
+    target = "assets/wp-content/uploads"
+  [[module.mounts]]
+    source = "static/images/posts"
+    target = "assets/images/posts"
