@@ -14,6 +14,11 @@ imageSrcset: "/wp-content/uploads/2026/02/oque-e-nuvem.webp 1200w, /wp-content/u
 imageAlt: "O que é nuvem?"
 wpId: 17646
 comments: false
+resumo:
+  - "“Nuvem” (cloud) são computadores de empresas como Google, Apple, Microsoft e Amazon, em data centers ligados à internet, guardando e processando coisas para você."
+  - "Armazenamento online e streaming são formas de nuvem: os arquivos ficam nos servidores dessas empresas e chegam até você pela internet."
+  - "O nome vem dos diagramas de rede, em que uma nuvem desenhada representava “o que está lá fora”."
+  - "A conveniência tem custo: você confia seus dados a terceiros e depende da internet e das regras do serviço."
 ---
 
 Vamos direto ao ponto: quando alguém fala em “nuvem”, “cloud”, “cloud computing”, não está falando de magia, nem de ar, nem de céu azul – está falando de **computadores de verdade, ligados à internet, guardando e processando coisas para você longe da sua casa ou do seu trabalho**. Ou seja, é tecnologia bem pé no chão vendida com um nome fofinho.

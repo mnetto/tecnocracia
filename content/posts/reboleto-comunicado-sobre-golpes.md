@@ -9,6 +9,11 @@ categories: ["internet"]
 tags: []
 wpId: 17604
 comments: false
+resumo:
+  - "O reBoleto original era um webapp gratuito, criado pelo autor do blog, para revalidar boletos vencidos; saiu do ar há anos."
+  - "Um vírus que usa o mesmo nome se instala no computador e troca o código de barras e o QR Code dos boletos para desviar pagamentos."
+  - "O autor não tem relação com esse programa malicioso."
+  - "Para não cair: confira sempre o destinatário na tela de confirmação antes de pagar e, na dúvida, fale com o credor."
 ---
 
 É de conhecimento de muitos que eu fui o criador do [reBoleto](/como-pagar-boleto-vencido-pela-internet/), muitos anos atrás, um **webapp gratuito e muito simples** que servia para **revalidar boletos vencidos** e possibilitar o pagamento deles em qualquer caixa ou banco, evitando muitas filas desnecessárias.

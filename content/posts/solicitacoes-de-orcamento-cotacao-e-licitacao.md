@@ -13,6 +13,11 @@ imageSrcset: "/wp-content/uploads/2007/08/jelleke-vanooteghem-kabtmcdcAbk-unspla
 imageAlt: "oops"
 wpId: 1522
 comments: false
+resumo:
+  - "E-mails falsos de pedido de orçamento, cotação ou convite de licitação levam anexos ou links com arquivos maliciosos."
+  - "Sinais de alerta: você não vende nada, a mensagem não traz seu nome nem o da sua empresa, ou chega com um anexo que não deveria existir."
+  - "Desconfie de arquivos .exe, .scr, .zip ou com extensão dupla, como .doc.exe."
+  - "Na dúvida, ligue para o remetente e confirme o envio."
 ---
 
 Essa é uma balela que está sempre encontrando minhas caixas de e-mail. Embora tenha um apelo forte para empresários, considero um pouco frágil, já que a maioria dos destinatários irá ignorá-la, além ter sido identificado como SPAM em 100% das vezes comigo, tanto no Mac Mail quanto no Gmail.

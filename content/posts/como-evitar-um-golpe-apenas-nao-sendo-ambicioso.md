@@ -12,6 +12,11 @@ imageHeight: 240
 imageSrcset: "/wp-content/uploads/2010/01/sony-vaio-z580.jpg 500w, /wp-content/uploads/2010/01/sony-vaio-z580-300x144.jpg 300w"
 wpId: 764
 comments: false
+resumo:
+  - "Um e-mail oferecia notebooks Sony Vaio novos por R$ 800, um modelo que custava em média R$ 7 mil."
+  - "A vendedora só aceitava depósito antecipado: não falava por telefone, não negociava pessoalmente e recusava portador."
+  - "Quando houve desconfiança, ela ofereceu dividir o pagamento em duas partes, mas manteve o depósito antecipado."
+  - "Todo golpe explora alguma vulnerabilidade, principalmente a vontade de levar vantagem."
 ---
 
 <div class="wp-block-image">

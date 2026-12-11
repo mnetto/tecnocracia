@@ -14,6 +14,11 @@ imageSrcset: "/wp-content/uploads/2023/04/principe-nigeriano.jpeg 1020w, /wp-con
 imageAlt: "Um príncipe em NY"
 wpId: 17317
 comments: false
+resumo:
+  - "O falso “Sargento Mark Smith” diz ser militar dos EUA na Síria, faz juras de amor e promete enviar US$ 800 mil para a vítima."
+  - "É uma versão reciclada do golpe do príncipe nigeriano: as mensagens vinham de um número de Benin, e os documentos eram montagens."
+  - "O golpe usa duas vítimas: uma é convencida a mandar dinheiro, e a outra, a receber e repassar os valores, servindo de “laranja”."
+  - "Para se proteger: pergunte como a pessoa chegou até você, exija chamada de vídeo, não dê dados nem dinheiro a desconhecidos e denuncie à polícia."
 ---
 
 Esses dias uma amiga minha me pediu ajuda para encontrar a origem de um número de telefone, do **Sargento Mark Smith**. Inicialmente eu apenas ajudei na tarefa e depois algo me despertou a perguntar do que se tratava, já que era um número internacional, vindo do continente africano. Fiquei curioso. Era o **[golpe](/como-evitar-um-golpe-apenas-nao-sendo-ambicioso/) do príncipe nigeriano**, só que reciclado.

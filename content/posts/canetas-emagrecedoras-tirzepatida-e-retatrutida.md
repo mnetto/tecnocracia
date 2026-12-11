@@ -14,6 +14,11 @@ imageSrcset: "/wp-content/uploads/2026/01/caneta-emagrecedora.webp 1024w, /wp-co
 imageAlt: "Caneta emagrecedora"
 wpId: 17633
 comments: false
+resumo:
+  - "Canetas de Tirzepatida e Retatrutida estão sendo vendidas sem receita em redes sociais, grupos de WhatsApp e lojas online."
+  - "A Tirzepatida (Mounjaro) é um medicamento real, para diabetes tipo 2, mas exige avaliação e acompanhamento médico."
+  - "A Retatrutida ainda é experimental e, quando o post foi escrito, não tinha aprovação de nenhum órgão regulador."
+  - "Produtos do mercado paralelo podem ter dose errada ou nem conter a substância anunciada."
 ---
 
 Fugindo um pouco do tema de tecnologia, mas sem fugir muito, para trazer um alerta muito importante para um tema recorrente quando se trata de perigos da Internet.

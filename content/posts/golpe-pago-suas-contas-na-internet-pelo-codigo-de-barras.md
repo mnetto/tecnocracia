@@ -9,6 +9,11 @@ categories: ["internet", "sec"]
 tags: ["Banco", "Boleto", "Código-de-Barras", "Dívida", "Fraude", "golpe", "Internet"]
 wpId: 1449
 comments: false
+resumo:
+  - "O golpista oferece pagar seus boletos e cobra uma comissão de 30% a 50% do valor."
+  - "O boleto pode ser pago com a conta de outra vítima ou com o código de barras adulterado para um valor menor, e a cobrança volta para você."
+  - "Também há o golpe do envelope vazio no caixa eletrônico."
+  - "Se está devendo, negocie direto com o credor."
 ---
 
 <figure class="wp-block-image size-large"><a href="https://go.hotmart.com/T80708944E" target="_blank" onclick="_gaq.push(['_trackEvent', 'hotmart', 'curso-sairdasdividas', 'click-img']);" rel="noopener noreferrer"><img decoding="async" src="/banners/dividas_banner_single.png" alt="" class="wp-image-17299"></a></figure>

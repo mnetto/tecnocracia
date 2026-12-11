@@ -13,6 +13,11 @@ imageSrcset: "/wp-content/uploads/2014/07/token-dourado.jpg 670w, /wp-content/up
 imageAlt: "Token Dourado"
 wpId: 7713
 comments: false
+resumo:
+  - "Golpistas ligavam para clientes do Itaú fingindo ser do banco e ofereciam um pacote “Personalité Estrela” com vantagens."
+  - "Já tinham muitos dados da vítima e pediam a senha e o código do token para “enviar um token dourado novo”."
+  - "Com isso, faziam transferências e resgates pela internet."
+  - "O Itaú informou que não pede senhas nem códigos de segurança por telefone; a regra é nunca passar esses dados numa ligação que você não fez."
 ---
 
 Durante o dia de hoje, você provavelmente recebeu e apagou alguns e-mails fraudulentos que simulavam avisos vindos de diversos bancos, estou certo? Apesar de perigosos e de enganar muita gente todos os dias, esses e-mails são frágeis em um ponto importante: eles não apresentam seus dados pessoais, dessa forma, levantam a dúvida se realmente foi enviado por seu banco. Infelizmente esse não é o que me levou a escrever essa matéria hoje.

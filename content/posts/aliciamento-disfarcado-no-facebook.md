@@ -8,6 +8,11 @@ categories: ["sec"]
 tags: ["Aliciamento", "Aline Vaz", "Facebook", "Ficha Rosa", "golpe", "Job", "modelo", "Namorado", "Prostituição"]
 wpId: 632
 comments: false
+resumo:
+  - "Anúncios no Facebook oferecem trabalhos rápidos e bem pagos como modelo ou em eventos, para atrair pessoas jovens."
+  - "Depois de alguns e-mails, a proposta se revela como aliciamento para prostituição, com riscos que vão de roubo a tráfico de pessoas."
+  - "A foto do suposto contratante costuma ser de outra pessoa, o que se descobre com uma busca de imagem."
+  - "Denuncie ao Facebook e à polícia, pesquise quem faz a proposta e nunca vá sozinho a um encontro."
 ---
 
 Não é de agora que existe o risco, mas com as redes sociais e a aparente ingenuidade que tomou conta das pessoas na última década, as histórias de **golpes online** se multiplicam e ficam cada vez mais perigosas e audaciosas.

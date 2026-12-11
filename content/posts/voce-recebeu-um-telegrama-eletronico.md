@@ -9,6 +9,10 @@ categories: ["sec"]
 tags: ["Correios", "Download", "E-mail", "Telegrama", "Telegrama Online"]
 wpId: 1491
 comments: false
+resumo:
+  - "O e-mail “Você recebeu um Telegrama Eletrônico” finge ser dos Correios para levar a um link malicioso."
+  - "Telegrama é entregue no endereço físico; os Correios não enviam telegrama por e-mail."
+  - "O link da mensagem não leva ao site dos Correios, e sim a um site de terceiros."
 ---
 
 Essa é mais uma mensagem que tenta enganar o usuário fazendo-se passar pela **Empresa Brasileira de Correios e Telégrafos** (mais conhecida só por ECT ou Correios). Isso já está tão majado que no próprio site dos correios existe [uma página alertando](http://www.correios.com.br/servicos/falecomoscorreios/imagem/falsos_email.htm "Correios : Sobre e-mails falsos") para e-mails desse tipo. Mesmo que não houvesse, dá pra identificar fácil a balela abaixo, só usando a lógica.

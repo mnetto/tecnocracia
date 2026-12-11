@@ -14,6 +14,11 @@ imageSrcset: "/wp-content/uploads/2023/04/alexander-mils-lCPhGxs7pww-unsplash.jp
 imageAlt: "Fake Money"
 wpId: 17551
 comments: false
+resumo:
+  - "O Insta Money promete pagar para você curtir fotos no Instagram, divulgado por influenciadores."
+  - "Para o autor, é uma pirâmide financeira repaginada, em que o dinheiro distribuído vem de quem acabou de entrar."
+  - "Há também estelionato direto: muitas vítimas pagam pelo app e não conseguem acesso nem saque."
+  - "Quem caiu deve registrar contato com a empresa e procurar a empresa de pagamento, o banco e um advogado."
 ---
 
 Em primeiríssimo lugar, antes de qualquer coisa, eu gostaria de deixar claro que já falei sobre isso várias vezes aqui neste blog e em outros canais, não é somente sobre **Insta Money ser golpe ou não**. É sobre qualquer [aplicativo, site, esquema, jogo que promete ](/como-ganhar-dinheiro-com-fraudes-na-internet/)[dinheiro](/telexfree-dinheiro-facil-ou-roubada/)[ fácil](/como-ganhar-dinheiro-com-fraudes-na-internet/): **É GOLPE**! Fim! **Não existe dinheiro fácil, gente!** Desiste de encontrar isso! Se a promessa for dinheiro fácil, quem está ganhando é quem vende a promessa! Simples assim.

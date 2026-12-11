@@ -14,6 +14,11 @@ imageSrcset: "/wp-content/uploads/2023/04/Como-fazer-o-cadastro-da-carteira-de-t
 imageAlt: "Carteira de trabalho digital"
 wpId: 17564
 comments: false
+resumo:
+  - "A Carteira de Trabalho Digital substitui a versão em papel desde 2019 e tem a mesma validade jurídica."
+  - "Ela é emitida no aplicativo oficial ou no site, com CPF e um cadastro com dados pessoais."
+  - "Quem registra o contrato é o empregador, pelo eSocial."
+  - "Nada muda nos direitos trabalhistas: férias, 13º salário e FGTS continuam garantidos."
 ---
 
 A **Carteira de Trabalho Digital** substituiu a **Carteira de Trabalho tradicional** – em papel – desde 2019, mas ainda é um mistério para a maior parte das pessoas, principalmente quem tem dúvidas sobre o que fazer com a **Carteira de Trabalho antiga**, **como emitir o novo documento digital**, como assinar, como utilizar, etc. São muitas dúvidas e por mais material que exista online sobre isso, orientação nunca é demais, certo?

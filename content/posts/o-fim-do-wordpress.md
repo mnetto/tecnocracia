@@ -16,6 +16,11 @@ imageAlt: Fim da era WordPress no Tecnocracia após 20 anos, com migração para
 description: Após 20 anos no WordPress, o Tecnocracia migra para Hugo. Entenda os motivos, os desafios de segurança e desempenho e como funciona a nova estrutura estática.
 comments: true
 draft: false
+resumo:
+  - "Depois de 20 anos e 502 posts, o Tecnocracia deixou o WordPress e virou um site estático gerado pelo Hugo."
+  - "O motivo principal foi a segurança: em 2025, a Patchstack contou 11.334 novas vulnerabilidades no ecossistema WordPress, a maioria em plugins."
+  - "Os endereços antigos e os 7 mil comentários foram preservados, e os posts novos têm comentários pelo Giscus."
+  - "Para a web como um todo, o WordPress continua; para um blog pessoal que publica texto, ficou difícil justificar o servidor e a manutenção."
 ---
 
 Em agosto de 2006, antes mesmo de inaugurar oficialmente este espaço, eu escrevi um [Prefácio](/prefacio/) que terminava assim: _“Eu te batizo: TECNOCRACIA!”_. Era a época dos blogs, do BlogCamp, da Campus Party, dos widgets na barra lateral e das discussões intermináveis nos comentários. E era, desde o primeiro post, um blog em WordPress.

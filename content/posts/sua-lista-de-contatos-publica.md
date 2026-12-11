@@ -13,6 +13,11 @@ imageSrcset: "/wp-content/uploads/2026/02/presenteia-dados-pessoais.webp 1200w, 
 imageAlt: "PresenteIA dados pessoais"
 wpId: 17641
 comments: false
+resumo:
+  - "Brincadeiras virais e apps simpáticos, como o PresenteIA, pedem acesso a contatos, fotos e outros dados pessoais."
+  - "A lista de contatos revela o seu grafo social, o mapa das suas relações, que vale muito mais do que uma data de aniversário."
+  - "Fotos do rosto entregam biometria que pode treinar reconhecimento facial ou vazar."
+  - "Antes de tocar em “Permitir”, pergunte que dados são coletados, com quem são compartilhados e se o benefício compensa."
 ---
 
 Provavelmente não, certo? Mas talvez você já tenha feito algo bem parecido – só que pelo celular, com um botão azul escrito “**Permitir**”.

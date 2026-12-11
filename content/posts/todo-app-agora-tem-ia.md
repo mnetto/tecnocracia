@@ -13,6 +13,11 @@ imageSrcset: "/wp-content/uploads/2026/01/contem-ia-tecnocracia.webp 1024w, /wp-
 imageAlt: "Contém IA - Tecnocracia"
 wpId: 17629
 comments: false
+resumo:
+  - "Quase todo aplicativo agora diz que “tem IA”, mas muitas vezes é só um rótulo de marketing."
+  - "Em muitos apps, a IA é um recurso pequeno, como resumir texto ou melhorar foto, e o resto do software continua igual."
+  - "Recomendações da Netflix, filtros de spam e correção automática já eram inteligência artificial antes do hype."
+  - "A pergunta útil não é “tem IA?”, e sim “isso melhora minha vida de verdade?”."
 ---
 
 Se você abrir a App Store ou a Play Store hoje, vai perceber um padrão curioso: **praticamente todo aplicativo agora “tem IA”**. Editor de fotos, app de lista de tarefas, teclado, gravador de voz, aplicativo de dieta, gerador de currículo, tudo virou *powered by AI*. **Se continuar nesse ritmo, daqui a pouco até calculadora vai dizer que usa inteligência artificial**.
