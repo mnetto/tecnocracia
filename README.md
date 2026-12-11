@@ -44,6 +44,15 @@ npx pagefind@1.6.0 --site public   # índice da busca (/busca/)
 hugo server                   # pré-visualização (sem Analytics/AdSense)
 ```
 
+## Deploy
+
+`.github/workflows/deploy.yml` gera o site (Hugo + Pagefind) e publica por rsync: a cada push na `main`, de hora em hora (para os posts agendados entrarem no ar) e manualmente em *Actions → Deploy → Run workflow*.
+
+- **Homologação** (`hml.tecnocracia.com.br`): sempre. Sai com `noindex`, `robots.txt` bloqueando tudo e sem Analytics/AdSense.
+- **Produção**: só quando a variável de repositório `DEPLOY_PRODUCAO` for `true` (na virada).
+
+Os dados do servidor ficam nos *secrets* do repositório. Cada destino tem sua própria chave SSH, presa no servidor a uma única pasta, só para escrita (`rrsync -wo`).
+
 ## Painel (Sveltia CMS)
 
 Em `/admin/`, entre com **Sign In with Token**: um token *fine-grained* do GitHub, só para este repositório, com permissão *Contents: Read and write*. Posts novos são `.md`; os migrados (`.html`) aparecem em “Posts antigos” para correções. A versão do Sveltia está fixada com hash de integridade em `static/admin/index.html`; para atualizar, troque a versão e recalcule o hash (`openssl dgst -sha384 -binary sveltia-cms.js | openssl base64 -A`).

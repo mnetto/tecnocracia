@@ -4,11 +4,9 @@
 <title>{{ $seo.title }}</title>
 <meta name="description" content="{{ $seo.description }}">
 <link rel="canonical" href="{{ $seo.canonical }}">
-{{- with $seo.robots }}
-<meta name="robots" content="{{ . }}">
-{{- else }}
-<meta name="robots" content="index,follow,max-image-preview:large">
-{{- end }}
+{{- $robots := $seo.robots | default "index,follow,max-image-preview:large" }}
+{{- if not hugo.IsProduction }}{{ $robots = "noindex,nofollow" }}{{ end }}
+<meta name="robots" content="{{ $robots }}">
 {{- with $seo.prev }}<link rel="prev" href="{{ . }}">{{ end }}
 {{- with $seo.next }}<link rel="next" href="{{ . }}">{{ end }}
 

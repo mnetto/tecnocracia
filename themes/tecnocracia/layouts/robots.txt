@@ -1,6 +1,12 @@
+{{- if hugo.IsProduction -}}
 User-agent: *
 Disallow: /busca/
 Disallow: /pagefind/
 Disallow: /admin/
 
 Sitemap: {{ "sitemap.xml" | absURL }}
+{{- else -}}
+# Ambiente {{ hugo.Environment }}: nada aqui deve ser indexado.
+User-agent: *
+Disallow: /
+{{- end }}

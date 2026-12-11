@@ -1,0 +1,133 @@
+# Gera o site com Hugo + Pagefind e publica por rsync na hospedagem.
+#
+# Destinos (cada um com sua própria chave SSH, presa à pasta do destino por rrsync):
+#   homologacao: todo push na main, de hora em hora (posts agendados) e manual.
+#   producao:    só depois da virada; ligar com a variável de repositório DEPLOY_PRODUCAO = "true".
+#
+# Secrets (nenhum dado do servidor fica no repositório):
+#   DEPLOY_HOST, DEPLOY_USER, DEPLOY_KNOWN_HOSTS
+#   DEPLOY_KEY_HML, DEPLOY_URL_HML          (chave e endereço da homologação)
+#   DEPLOY_KEY_PROD                         (produção, na virada)
+#   CLOUDFLARE_ZONE_ID, CLOUDFLARE_TOKEN    (opcionais: purga do cache após publicar em produção)
+name: Deploy
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "7 * * * *"
+  workflow_dispatch:
+    inputs:
+      destino:
+        description: Onde publicar
+        type: choice
+        options: [homologacao, producao]
+        default: homologacao
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+env:
+  HUGO_VERSION: "0.172.0"
+  PAGEFIND_VERSION: "1.6.0"
+  TZ: America/Sao_Paulo
+
+jobs:
+  deploy:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: true
+      max-parallel: 1
+      matrix:
+        destino: [homologacao, producao]
+    steps:
+      - name: Decidir se este destino roda
+        id: gate
+        env:
+          PROD_ON: ${{ vars.DEPLOY_PRODUCAO }}
+          ESCOLHIDO: ${{ github.event.inputs.destino }}
+          DESTINO: ${{ matrix.destino }}
+          EVENTO: ${{ github.event_name }}
+        run: |
+          run=false
+          if [ "$EVENTO" = "workflow_dispatch" ]; then
+            [ "$ESCOLHIDO" = "$DESTINO" ] && run=true
+          elif [ "$DESTINO" = "homologacao" ]; then
+            run=true
+          elif [ "$PROD_ON" = "true" ]; then
+            run=true
+          fi
+          if [ "$DESTINO" = "producao" ] && [ "$PROD_ON" != "true" ]; then run=false; fi
+          echo "run=$run" >> "$GITHUB_OUTPUT"
+          echo "Destino $DESTINO: run=$run"
+
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.gate.outputs.run == 'true'
+
+      - name: Instalar Hugo ${{ env.HUGO_VERSION }} (com verificação do checksum)
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          base="https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}"
+          tgz="hugo_extended_${HUGO_VERSION}_linux-amd64.tar.gz"
+          cd "$RUNNER_TEMP"
+          curl -fsSLO "$base/$tgz"
+          curl -fsSLO "$base/hugo_${HUGO_VERSION}_checksums.txt"
+          grep " ${tgz}\$" "hugo_${HUGO_VERSION}_checksums.txt" | sha256sum -c -
+          tar -xzf "$tgz" hugo
+          sudo install hugo /usr/local/bin/hugo
+          hugo version
+
+      - name: Gerar o site
+        if: steps.gate.outputs.run == 'true'
+        env:
+          DESTINO: ${{ matrix.destino }}
+          URL_HML: ${{ secrets.DEPLOY_URL_HML }}
+        run: |
+          if [ "$DESTINO" = "producao" ]; then
+            hugo --gc --minify --environment production
+          else
+            hugo --gc --minify --environment homologacao --baseURL "$URL_HML"
+            # Homologação: nunca indexar, mesmo que alguém ache o endereço.
+            printf '%s\n\n' '<IfModule mod_headers.c>' '  Header always set X-Robots-Tag "noindex, nofollow"' '</IfModule>' \
+              | cat - public/.htaccess > public/.htaccess.new && mv public/.htaccess.new public/.htaccess
+          fi
+          npx --yes "pagefind@${PAGEFIND_VERSION}" --site public
+          test -f public/index.html && test -f public/.htaccess && test -d public/pagefind
+          echo "Arquivos: $(find public -type f | wc -l)"
+
+      - name: Publicar por rsync
+        if: steps.gate.outputs.run == 'true'
+        env:
+          DESTINO: ${{ matrix.destino }}
+          HOST: ${{ secrets.DEPLOY_HOST }}
+          USER_: ${{ secrets.DEPLOY_USER }}
+          KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+          KEY_HML: ${{ secrets.DEPLOY_KEY_HML }}
+          KEY_PROD: ${{ secrets.DEPLOY_KEY_PROD }}
+        run: |
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          if [ "$DESTINO" = "producao" ]; then key="$KEY_PROD"; else key="$KEY_HML"; fi
+          [ -n "$key" ] || { echo "Chave de $DESTINO não configurada"; exit 1; }
+          printf '%s\n' "$key" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          # O destino real (a pasta) é fixado no servidor pelo rrsync da chave; aqui é sempre "./".
+          rsync -rlz --delete --checksum --stats \
+            -e "ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes" \
+            public/ "$USER_@$HOST:./" | tail -n 15
+          rm -f ~/.ssh/deploy
+
+      - name: Purgar cache do Cloudflare
+        if: steps.gate.outputs.run == 'true' && matrix.destino == 'producao'
+        env:
+          ZONE: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+          TOKEN: ${{ secrets.CLOUDFLARE_TOKEN }}
+        run: |
+          if [ -z "$ZONE" ] || [ -z "$TOKEN" ]; then echo "Sem credenciais do Cloudflare; purga ignorada."; exit 0; fi
+          curl -fsS -X POST "https://api.cloudflare.com/client/v4/zones/$ZONE/purge_cache" \
+            -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
+            --data '{"purge_everything":true}' | grep -q '"success":true'
