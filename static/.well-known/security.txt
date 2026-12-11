@@ -1,0 +1,6 @@
+# Canal para avisar sobre falhas de segurança no tecnocracia.com.br (RFC 9116).
+# Renovar o campo Expires antes da data (no máximo 1 ano à frente).
+Contact: https://tecnocracia.com.br/contato/
+Expires: 2027-12-11T00:00:00-03:00
+Preferred-Languages: pt, en
+Canonical: https://tecnocracia.com.br/.well-known/security.txt

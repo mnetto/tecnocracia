@@ -50,8 +50,15 @@ enableRobotsTXT = true
 [outputFormats.rss]
   baseName = "feed"   # /feed.xml; o .htaccess serve /feed/ a partir dele
 
+[outputFormats.llms]
+  # /llms.txt: resumo do site para IAs (https://llmstxt.org). Modelo: layouts/home.llms.txt
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+
 [outputs]
-  home = ["html", "rss"]
+  home = ["html", "rss", "llms"]
   page = ["html"]
   section = ["html"]
   term = ["html", "rss"]
@@ -77,6 +84,18 @@ enableRobotsTXT = true
   # Perfis oficiais do Tecnocracia (schema Organization.sameAs). Confirmar antes de incluir:
   # ex.: "https://www.facebook.com/tecnocracia" (citado em posts antigos).
   sameAs = []
+  # Posts em destaque no /llms.txt (nome do arquivo em content/posts, sem extensão).
+  llmsHighlights = [
+    "o-golpe-mais-antigo-da-internet-e-pelo-visto-imortal",
+    "insta-money-e-golpe-funciona",
+    "sua-lista-de-contatos-publica",
+    "canetas-emagrecedoras-tirzepatida-e-retatrutida",
+    "esquema-de-pagar-boleto",
+    "reboleto-comunicado-sobre-golpes",
+    "o-que-e-nuvem",
+    "todo-app-agora-tem-ia",
+    "carteira-de-trabalho-digital-como-tirar-assinar-e-outras-duvidas",
+  ]
   # Giscus só em posts com comments: true E data igual ou posterior a esta (dia da virada).
   commentsSince = "2026-12-11"
 
