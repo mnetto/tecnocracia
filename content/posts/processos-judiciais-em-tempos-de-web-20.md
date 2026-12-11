@@ -1,0 +1,25 @@
+---
+title: "Processos judiciais em tempos de Web 2.0"
+slug: "processos-judiciais-em-tempos-de-web-20"
+date: 2007-10-05T10:23:39-03:00
+lastmod: 2007-10-05T10:23:39-03:00
+description: "É cada vez mais constante tomarmos conhecimentos de processos judiciais aplicados contra sites, autores e empresas de Internet. A grande maioria não dá em…"
+categories: ["internet"]
+tags: ["blogosfera", "Direito", "Imprensa", "Internet", "liberdade", "Processos"]
+wpId: 234
+comments: false
+---
+
+<p><img loading="lazy" decoding="async" src="/wp-content/uploads/2007/10/direito_20.jpg" title="Direito 2.0" alt="Direito 2.0" align="right" border="0" height="200" hspace="5" width="200" />É cada vez mais constante tomarmos conhecimentos de processos judiciais aplicados contra sites, autores e empresas de Internet. A grande maioria não dá em nada, não atinge o efeito necessário e muitas vezes obtém-se justamente o efeito contrário.Â  Será que o problema está na Internet ou precisamos de um &#8216;<strong>Direito 2.0</strong>&#8216;?</p>
+
+Existe um conhecimento, para nós que já estamos acostumados com a Internet, de que algo quando ‘cai na rede’ não temos mais controle. Isso em parte é uma grande verdade, tendo em vista que [cada usuário é um potencial publicador/replicador de conteúdo](/a-internet-da-poder-para-o-usuario-comum/ "Tecnocracia : A Internet dá poder para o usuário comum") e não existe integração entre as legislações internacionais, nem mesmo existe consenso. Mas a rede não é uma ‘terra de ninguém’, cada um de nós é responsável pelos seus atos tanto na vida virtual quanto na real (aliás, não há exatamente uma diferenciação entre elas) e assumiremos judicialmente caso quebremos qualquer lei, seja na Internet ou no pátio do condomínio.
+
+Por outro lado, em tempos de [conteúdo colaborativo](http://luiz33.wordpress.com/2007/10/01/blogueiros-sao-formiguinhas-com-mega-fone/ "Luiz : Blogueiros são formiguinhas com megafones") e gerado pelo consumidor, por vezes fica praticamente impossível identificar individualmente as pessoas responsáveis por ciber-atos para indiciá-las criminalmente (se for o caso). Então, aciona-se a empresa responsável por manter o serviço que permitiu tal feito – vide o [caso Cicarelli](/privacidade-vs-liberdade-na-rede/ "Tecnocracia : Privacidade vs Liberdade na rede") e [Barrichello](http://undergoogle.com/blog/2006/09/rubinho-barrichello-processa-orkut.html "UnderGoogle : Rubinho Barrichello processa o Orkut"), por exemplo. Mas… e quando o processado [for um blog](http://parasitasdedeus.blogspot.com/2007/07/mais-um-blog-processado-o-inapto.html "Parasitas de Deus : Mais um blog processado, o InApto")?
+
+Presenciamos há pouco tempo uma série de processos feitos contra blogueiros no caso do ‘<a href="http://www.interney.net/blogs/inagaki/2006/09/03/como_a_campanha_xo_sarney_se_espalhou_pe/" title="Pensar enlouquece : Como a campanha " se espalhou pela target="_blank">Xô Sarney</a>‘ ([mais aqui](http://alcinea-cavalcante.blogspot.com/2007/08/sarney-na-veja-o-santinho.html "Alcinéia Cavalcanti : Sarney na Veja, o santinho")) e mais recentemente os casos contra os blogs [O Santinha](http://www.blogdosantinha.com/artigos/ex-presidente-do-santa-cruz-vai-a-justica-tentar-calar-o-blog-do-santinha/ "O Santinha : Ex-presidente do Santa Cruz tenta calar o blog") e Acerto de Contas – feito pelo sr. José Neves Filho, cartola dos clubes da série B do Brasileiro. O alegado é normalmente danos morais e acompanham sempre uma indenização alta (no caso do futebol, R$ 100.000,00) e a ‘desabilitação do blog’ – leia-se: tirar o blog do ar.
+
+O blog, meus amigos, é hoje o carro-chefe do conteúdo gerado pelo consumidor, seu maior e mais atuante representante. Qualquer pessoa pode criar um blog hoje, tenha ela pretensões comerciais ou não, artísticas ou não, literárias ou não. Fechar um blog por conta de um post ou meramente um comentário feito, que julgue-se ofensa pessoal, seria o mesmo que justificar o fechamento de um jornal por conta de um artigo assinado. Determinar o encerramento das atividades de um blog é, antes de tudo, **censura**. É podar a **liberdade de expressão** e, por que não dizer, a **liberdade de imprensa**.
+
+É óbvio, notório e público que a nossa legislação ainda não sabe lidar com a Internet. Se soubesse, não presenciaríamos o ‘fechamento’ do YouTube para endereços brasileiros, não presenciaríamos a exclusão de comunidades do tipo ‘eu odeio o Barrichello’ do Orkut, não presenciaríamos o caso Xô Sarney – acatado por vários juízes, só uma jornalista acumula mais de meio milhão em multas do Tribunal Eleitoral. Isso nos dá medo e insegurança, ao mesmo tempo que revolta.
+
+Não podemos continuar presenciando casos como esses sem fazer absolutamente nada. Ou lutamos contra esses absurdos ou ensinamos as pessoas como lidar com a Internet, a liberdade que ela propicia e a responsabilidade que herdamos com essa liberdade. Que tal fazermos as duas coisas? Se somos os responsáveis pela batizada Web 2.0, vamos ajudar a criar o Direito 2.0.
