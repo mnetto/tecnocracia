@@ -6,6 +6,13 @@ Options -Indexes
 AddDefaultCharset UTF-8
 AddType image/webp .webp
 AddType application/rss+xml .xml
+AddType font/woff2 .woff2
+AddType text/plain .txt
+
+# O sitemap é XML comum, não RSS (o AddType acima vale para os feeds).
+<Files "sitemap.xml">
+  ForceType application/xml
+</Files>
 
 ErrorDocument 404 /404.html
 ErrorDocument 410 /404.html
@@ -1749,6 +1756,39 @@ ErrorDocument 410 /404.html
   ExpiresByType image/x-icon "access plus 1 year"
   ExpiresByType font/woff2 "access plus 1 year"
   ExpiresByType application/pdf "access plus 1 month"
+  ExpiresByType application/xml "access plus 1 hour"
+  ExpiresByType text/plain "access plus 1 hour"
+</IfModule>
+
+<IfModule mod_headers.c>
+  # Estáticos podem ser guardados por caches compartilhados (Cloudflare e navegador).
+  <FilesMatch "\.(css|js|jpe?g|png|gif|webp|avif|svg|ico|pdf)$">
+    Header merge Cache-Control "public"
+  </FilesMatch>
+  # Fontes não mudam de conteúdo sem mudar de nome.
+  <FilesMatch "\.(woff2?|ttf|otf)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+
+# --- Compressão (do servidor até o Cloudflare; para o visitante o Cloudflare já usa brotli) ---
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/xml text/javascript
+  AddOutputFilterByType DEFLATE application/javascript application/json application/xml application/rss+xml image/svg+xml
+</IfModule>
+
+# --- Cabeçalhos de segurança ---
+# O Cloudflare pode sobrescrever o HSTS: hoje ele envia max-age=0 (ver work/otimizacao/achados-seo.md).
+<IfModule mod_headers.c>
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  # Só recursos que o site não usa; nada de restringir o que o AdSense usa (attribution-reporting etc.).
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), usb=()"
+  # CSP só em modo de relatório (nada é bloqueado): aponta no console http:// misturado em posts
+  # antigos, <object>/<embed> e <base>. AdSense, Analytics, Giscus e Pagefind passam (https:, inline, wasm).
+  Header always set Content-Security-Policy-Report-Only "default-src 'self' https: data: blob:; script-src 'self' 'unsafe-inline' 'unsafe-eval' https: blob:; style-src 'self' 'unsafe-inline' https:; img-src 'self' https: data: blob:; font-src 'self' https: data:; connect-src 'self' https:; frame-src https:; media-src 'self' https: data: blob:; object-src 'none'; base-uri 'self'; form-action 'self' https:; frame-ancestors 'self'"
 </IfModule>
 
 # Arquivos enviados ao site nunca executam como script.
