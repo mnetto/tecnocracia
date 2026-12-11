@@ -1,5 +1,9 @@
-{{- with .GetTerms "categories" }}
-<p class="post-categories">
-  {{- range $i, $c := . }}{{ if $i }}, {{ end }}<a href="{{ $c.RelPermalink }}">{{ $c.Title }}</a>{{ end -}}
+{{- /* Rótulos do post: selo "Golpe" (critério em ui/golpe.html) e categorias. */ -}}
+{{- $golpe := partial "ui/golpe.html" . -}}
+{{- $cats := .GetTerms "categories" -}}
+{{- if or $golpe $cats }}
+<p class="post-labels">
+  {{- if $golpe }}<span class="badge-golpe">Golpe</span>{{ end }}
+  {{- with $cats }}<span class="kicker">{{ range $i, $c := . }}{{ if $i }} · {{ end }}<a href="{{ $c.RelPermalink }}">{{ $c.Title }}</a>{{ end }}</span>{{ end -}}
 </p>
 {{- end }}

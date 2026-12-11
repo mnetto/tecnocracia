@@ -1,20 +1,18 @@
-{{- /* Posts relacionados (tags e categorias em comum): reforça os links internos.
-       Miniatura quando o post tem imagem destacada (WebP pequeno, lazy). */ -}}
+{{- /* "Leia também": 3 posts relacionados (tags e categorias em comum). Sem imagem, a miniatura mostra o ano. */ -}}
 {{- $related := first 3 (site.RegularPages.Related .) -}}
 {{- with $related }}
-<section class="related-posts" aria-labelledby="relacionados" data-pagefind-ignore>
-  <h2 id="relacionados" class="widget-title">Leia também</h2>
-  <ul>
+<section class="related" aria-labelledby="relacionados" data-pagefind-ignore>
+  <h2 id="relacionados" class="section-label rule-top">Leia também</h2>
+  <ul class="related-grid">
     {{- range . }}
-    <li>
+    <li><a class="related-link" href="{{ .RelPermalink }}">
       {{- if .Params.image }}
-      <span class="related-thumb" aria-hidden="true">{{ partial "image.html" (dict "page" . "sizes" "104px" "widths" (slice 120 240)) }}</span>
+      <span class="related-thumb" aria-hidden="true">{{ partial "image.html" (dict "page" . "sizes" "(max-width: 979px) 88px, 230px" "widths" (slice 240 360 480)) }}</span>
+      {{- else }}
+      <span class="related-thumb year-tile" aria-hidden="true">{{ .Date.Year }}</span>
       {{- end }}
-      <span class="related-text">
-        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
-      </span>
-    </li>
+      <span class="related-text"><span class="related-title">{{ .Title }}</span><time class="related-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time></span>
+    </a></li>
     {{- end }}
   </ul>
 </section>

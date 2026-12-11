@@ -1,30 +1,44 @@
 {{ define "main" }}
 {{- $isPost := eq .Section "posts" }}
-<article class="blog-post single-post" data-pagefind-body>
+<article class="single-post{{ if not $isPost }} page-article{{ end }}" data-pagefind-body>
   <header class="post-header">
     {{ partial "breadcrumb.html" . }}
     {{- if $isPost }}<div data-pagefind-ignore>{{ partial "post-categories.html" . }}</div>{{ end }}
     <h1 class="post-title" data-pagefind-meta="title">{{ .Title }}</h1>
+    {{- /* Linha fina: só quando a descrição foi escrita à mão (a automática repete o 1º parágrafo e termina em "…"). */}}
+    {{- with .Description }}{{ if and $isPost (not (strings.HasSuffix . "…")) }}
+    <p class="post-dek">{{ . }}</p>
+    {{- end }}{{ end }}
     {{- if $isPost }}
-    <p class="post-meta" data-pagefind-ignore>
-      <a class="post-author" href="{{ site.Params.author.page }}" rel="author">
-        {{- with resources.Get "images/manoel-netto.jpg" }}{{ with .Resize "64x64 webp q80" }}<img src="{{ .RelPermalink }}" alt="" width="32" height="32" loading="lazy" decoding="async">{{ end }}{{ end -}}
-        {{ site.Params.author.name }}</a>
-      <time class="post-date" datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date | time.Format ":date_long" }}</time>
-      {{- if gt (.Lastmod.Sub .Date).Hours 720 }}
-      <span class="post-updated">atualizado em <time datetime="{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}">{{ .Lastmod | time.Format ":date_long" }}</time></span>
-      {{- end }}
-      {{- with hugo.Data.comments }}{{ with index . (string $.Params.wpId) }}{{ with .comments }}
-      <a class="post-comments" href="#comentarios">{{ len . }} {{ cond (eq (len .) 1) "comentário" "comentários" }}</a>
-      {{- end }}{{ end }}{{ end }}
-    </p>
+    <div class="post-byline" data-pagefind-ignore>
+      {{- with resources.Get "images/manoel-netto.jpg" }}{{ with .Resize "88x88 webp q80" }}<img src="{{ .RelPermalink }}" alt="" width="44" height="44" decoding="async">{{ end }}{{ end }}
+      <p class="post-byline-text">
+        <a class="post-author" href="{{ site.Params.author.page }}" rel="author">{{ site.Params.author.name }}</a>
+        <time datetime="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ .Date | time.Format ":date_long" }}</time>
+        {{- if gt (.Lastmod.Sub .Date).Hours 720 }}
+        <span>atualizado em <time datetime="{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}">{{ .Lastmod | time.Format ":date_long" }}</time></span>
+        {{- end }}
+        <span>{{ .ReadingTime }} min de leitura</span>
+        {{- with hugo.Data.comments }}{{ with index . (string $.Params.wpId) }}{{ with .comments }}
+        <a href="#comentarios">{{ len . }} {{ cond (eq (len .) 1) "comentário" "comentários" }}</a>
+        {{- end }}{{ end }}{{ end }}
+      </p>
+    </div>
     {{- end }}
   </header>
 
   {{- if and $isPost .Params.image }}
   <figure class="post-media">
-    {{ partial "image.html" (dict "page" . "eager" true "sizes" "(max-width: 768px) calc(100vw - 40px), (max-width: 979px) calc(100vw - 80px), 743px") }}
+    {{ partial "image.html" (dict "page" . "eager" true "sizes" "(max-width: 599px) 100vw, (max-width: 979px) calc(100vw - 56px), 784px") }}
   </figure>
+  {{- end }}
+
+  {{- /* Resumo rápido: front matter "resumo" (lista de 2 a 4 frases). Sem o campo, nada aparece. */}}
+  {{- with .Params.resumo }}
+  <aside class="resumo" aria-labelledby="resumo-t">
+    <h2 id="resumo-t">Resumo rápido</h2>
+    <ul>{{ range . }}<li>{{ . | markdownify }}</li>{{ end }}</ul>
+  </aside>
   {{- end }}
 
   <div class="post-content">
@@ -46,6 +60,9 @@
 {{- if $isPost }}
 {{ partial "ads/slot.html" (dict "page" . "name" "artigo-fim") }}
 {{ partial "related.html" . }}
+{{- with site.Params.sidebar.ad }}
+<a class="promo-card" href="{{ .url }}" rel="sponsored noopener" target="_blank"><span><small>Do mesmo autor</small><strong>{{ .title }}: ofertas garimpadas</strong></span><span aria-hidden="true">&rarr;</span></a>
+{{- end }}
 {{ partial "comments.html" . }}
 {{- end }}
 {{ end }}
