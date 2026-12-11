@@ -1,0 +1,12 @@
+{{- /* Decide se esta página tem anúncios e como. Devolve:
+       "live"    → produção: carrega o AdSense (Auto ads + blocos manuais com ID);
+       "preview" → ambientes de params.ads.preview (ex.: hugo server): caixas marcadas, sem Google;
+       ""        → nada (homologação, 404, busca, página com ads: false no front matter...). */ -}}
+{{- $p := . -}}
+{{- $cfg := site.Params.ads -}}
+{{- $mode := "" -}}
+{{- if and $cfg $cfg.enabled site.Params.google.adsense (ne $p.Params.ads false) (ne $p.Kind "404") (not (in ($cfg.excludelayouts | default slice) $p.Layout)) -}}
+  {{- if hugo.IsProduction }}{{ $mode = "live" }}
+  {{- else if in ($cfg.preview | default slice) hugo.Environment }}{{ $mode = "preview" }}{{ end -}}
+{{- end -}}
+{{- return $mode -}}

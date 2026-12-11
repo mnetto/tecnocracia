@@ -1,0 +1,20 @@
+{{- /* CSS dos blocos de anúncio, no <head> (chamado em head.html) das páginas que podem ter anúncio.
+       As alturas reservadas vêm de hugo.toml para o espaço já existir antes do anúncio chegar (CLS 0). */ -}}
+{{- if partial "ads/mode.html" . -}}
+{{- $css := slice -}}
+{{- range $name, $s := site.Params.ads.slots -}}
+  {{- $css = $css | append (printf ".ad-%s .ad-unit,.ad-%s .ad-preview{min-height:%dpx}" $name $name (int ($s.height | default 280))) -}}
+  {{- with $s.heightdesktop }}{{ $css = $css | append (printf "@media(min-width:980px){.ad-%s .ad-unit,.ad-%s .ad-preview{min-height:%dpx}}" $name $name (int .)) }}{{ end -}}
+{{- end -}}
+<style>
+.ad-slot{clear:both;display:block;margin:2.2rem auto;text-align:center}
+.ad-label{display:block;margin:0 0 .35rem;font:600 11px/1.2 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#999}
+.ad-slot ins{display:block}
+.ad-slot:has(ins[data-ad-status=unfilled]){display:none}
+.ad-preview{display:flex;align-items:center;justify-content:center;padding:1rem;border:2px dashed #c2185b;background:repeating-linear-gradient(45deg,#fff0f6,#fff0f6 10px,#fff 10px,#fff 20px);color:#880e4f;font:13px/1.4 system-ui,sans-serif}
+.sidebar-right .ad-slot{margin:0 0 40px}
+.ad-desktop{display:none}
+@media(min-width:980px){.ad-desktop{display:block}.ad-sticky{position:sticky;top:64px}.main-content>.sidebar-right{align-self:stretch}}
+{{ delimit $css "\n" | safeCSS }}
+</style>
+{{- end -}}

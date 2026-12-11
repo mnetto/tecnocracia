@@ -1,0 +1,9 @@
+{{- /* Script do AdSense, adiado (ver assets/js/ads.js). Arquivo externo com SRI, sem script inline,
+       para facilitar uma CSP com hashes. Só em produção ("live"); em preview e homologação, nada. */ -}}
+{{- if eq (partial "ads/mode.html" .) "live" -}}
+{{- with site.Params.google.adsense -}}
+{{- $cfg := site.Params.ads -}}
+{{- $js := resources.Get "js/ads.js" | minify | fingerprint "sha384" -}}
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" data-client="{{ . }}" data-delay="{{ $cfg.loaddelay | default 3500 }}" data-margin="{{ $cfg.lazymargin | default "400px" }}"></script>
+{{- end -}}
+{{- end -}}

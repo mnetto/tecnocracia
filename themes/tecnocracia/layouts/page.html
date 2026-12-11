@@ -28,7 +28,7 @@
   {{- end }}
 
   <div class="post-content">
-    {{ .Content }}
+    {{ partial "ads/content.html" . }}
   </div>
 
   {{- if $isPost }}
@@ -44,6 +44,7 @@
 </article>
 
 {{- if $isPost }}
+{{ partial "ads/slot.html" (dict "page" . "name" "artigo-fim") }}
 {{ partial "related.html" . }}
 {{ partial "comments.html" . }}
 {{- end }}
