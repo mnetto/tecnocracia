@@ -1,0 +1,10 @@
+{{- /* Selo dos 20 anos (SVG inline, sem requisição). Parâmetro: size (px). */ -}}
+{{- $s := .size | default 150 -}}
+<svg class="seal" width="{{ $s }}" height="{{ $s }}" viewBox="0 0 150 150" role="img" aria-label="Selo: 20 anos, {{ site.Params.since }} a {{ now.Year }}">
+  <defs><path id="seal-ring" d="M75 75m-62 0a62 62 0 1 1 124 0a62 62 0 1 1-124 0"/></defs>
+  <circle cx="75" cy="75" r="73" fill="#15171C" stroke="#7FB0F0" stroke-width="2"/>
+  <circle cx="75" cy="75" r="52" fill="none" stroke="#3A3F4A"/>
+  <text font-family="system-ui,sans-serif" font-size="8.6" font-weight="700" letter-spacing="1.6" fill="#9AA3B2"><textPath href="#seal-ring">TECNOLOGIA PARA TODOS · DESDE {{ site.Params.since }} · TECNOCRACIA ·</textPath></text>
+  <text x="75" y="86" text-anchor="middle" font-family="'Source Serif 4',Georgia,serif" font-size="52" font-weight="600" fill="#FBFAF7">20</text>
+  <text x="75" y="104" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8.5" font-weight="700" letter-spacing="1.6" fill="#7FB0F0">ANOS · {{ site.Params.since }}–{{ now.Year }}</text>
+</svg>

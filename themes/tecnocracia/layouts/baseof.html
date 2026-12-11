@@ -6,8 +6,9 @@
 <body class="{{ .Kind }}{{ with .Section }} section-{{ . }}{{ end }}">
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 {{ partial "header.html" . }}
-<div class="main-content boxed-wrapper">
-  <main id="conteudo" class="main-container">
+{{- block "top" . }}{{ end }}
+<div class="wrap layout">
+  <main id="conteudo" class="content-col">
     {{- block "main" . }}{{ end }}
   </main>
   {{ partial "sidebar.html" . }}
