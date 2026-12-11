@@ -112,12 +112,12 @@ enableRobotsTXT = true
     analyticsDelay = 3500     # GA4 adiado: baixa na 1ª interação ou X ms após o load (-1 = só com interação)
     adsense = "ca-pub-2724010395818435"
 
-  # Preencher depois de instalar o app Giscus no repositório (https://giscus.app).
+  # Giscus (https://giscus.app): comentários dos posts novos nas Discussions do repositório.
   [params.giscus]
     repo = "mnetto/tecnocracia"
-    repoId = ""
+    repoId = "R_kgDOWO1k1A"
     category = "Comentários"
-    categoryId = ""
+    categoryId = "DIC_kwDOWO1k1M4DNO90"
 
   [params.sidebar]
     tagCloudSize = 45
