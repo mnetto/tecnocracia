@@ -116,7 +116,10 @@ jobs:
           [ -n "$key" ] || { echo "Chave de $DESTINO não configurada"; exit 1; }
           printf '%s\n' "$key" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
           # O destino real (a pasta) é fixado no servidor pelo rrsync da chave; aqui é sempre "./".
+          # Protegidos do --delete: arquivos que a DreamHost mantém na pasta do site
+          # (validação do certificado Let's Encrypt e diagnóstico do painel).
           rsync -rlz --delete --checksum --stats \
+            --filter='P /.well-known/' --filter='P /.dh-diag' \
             -e "ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes" \
             public/ "$USER_@$HOST:./" | tail -n 15
           rm -f ~/.ssh/deploy
