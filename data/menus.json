@@ -1,0 +1,90 @@
+{
+ "menus": {
+  "about": [
+   {
+    "title": "MN.COM",
+    "url": "https://manoelnetto.com",
+    "id": 17639,
+    "parent": 0
+   },
+   {
+    "title": "GARIMPAMOS",
+    "url": "https://garimpamos.com.br/",
+    "id": 17279,
+    "parent": 0
+   },
+   {
+    "title": "CONTATO",
+    "url": "/contato/",
+    "id": 17276,
+    "parent": 0
+   }
+  ],
+  "main-menu": [
+   {
+    "title": "HOME",
+    "url": "/",
+    "id": 17274,
+    "parent": 0
+   },
+   {
+    "title": "Negócios",
+    "url": "/categoria/negocios/",
+    "id": 17265,
+    "parent": 0
+   },
+   {
+    "title": "Internet",
+    "url": "/categoria/internet/",
+    "id": 17266,
+    "parent": 0
+   },
+   {
+    "title": "Eventos",
+    "url": "/categoria/eventos/",
+    "id": 17267,
+    "parent": 0
+   },
+   {
+    "title": "Util",
+    "url": "/categoria/util/",
+    "id": 17268,
+    "parent": 0
+   },
+   {
+    "title": "Fun",
+    "url": "/categoria/fun/",
+    "id": 17269,
+    "parent": 0
+   },
+   {
+    "title": "Mobile",
+    "url": "/categoria/mobile/",
+    "id": 17270,
+    "parent": 0
+   },
+   {
+    "title": "Produtos",
+    "url": "/categoria/produtos/",
+    "id": 17271,
+    "parent": 0
+   },
+   {
+    "title": "Social",
+    "url": "/categoria/social/",
+    "id": 17272,
+    "parent": 0
+   },
+   {
+    "title": "Misc",
+    "url": "/categoria/misc/",
+    "id": 17273,
+    "parent": 0
+   }
+  ]
+ },
+ "locations": {
+  "main": 1203,
+  "top": 1204
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "comments": [
+  {
+   "id": 230,
+   "author": "Camilo",
+   "date": "2007-03-15T23:52:12-03:00",
+   "url": "http://www.needforlumbriga.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Boa dica&#8230;</p>\n<p>Só não entendi a última coisa que você falou.</p>\n<p>o &#8221; do Analytics né?!</p>\n<p>abraço</p>"
+  },
+  {
+   "id": 232,
+   "author": "Rodrigo Maia",
+   "date": "2007-03-16T00:57:19-03:00",
+   "url": "http://videotutoriais.blogspot.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Ótima dica, estarei testando o mais rápido possí­vel.</p>\n<p>Você tem alguma idéia de como se faz aquele G1 do analytics? É somente pra quem usa google adwords?</p>\n<p>Abraços.</p>"
+  },
+  {
+   "id": 384,
+   "author": "John-Henrique F. Silva",
+   "date": "2007-04-11T19:33:03-03:00",
+   "url": "http://www.vibemidia.com/blog/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Onde é que tem essas pastas que você falou? Tem que habilitar alguma função do analytics pra funcionar?</p>\n<p>Falopa!</p>"
+  },
+  {
+   "id": 2172,
+   "author": "Ana Luiza",
+   "date": "2007-07-18T17:44:46-03:00",
+   "url": "http://www.inglesonline.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Oi Manoel,<br />\nObrigada pela dica e pelos plugins &#8211; instalei ontem o do Buscapé, acabei de começar!<br />\nAcho que entendi como rastrear os cliques no Buscapé pelo Analytics &#8211; queria esclarecer apenas uma coisa: posso renomear a &#8220;pasta&#8221; externo como buscape, por exemplo?<br />\nSe eu tivesse vários  links para produtos no Buscapé ficaria assim:</p>\n<p>/buscape/produto1<br />\n/buscape/produto2</p>\n<p>etc&#8230;</p>\n<p>correto? Obrigada!<br />\nAna Luiza</p>"
+  },
+  {
+   "id": 8008,
+   "author": "Roberto",
+   "date": "2008-04-15T13:53:29-03:00",
+   "url": "http://www.pcsaudavel.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Muito bom esse Plugin já estou usando no meu site, se eu puder contribuir com algo estou a disposição.</p>"
+  },
+  {
+   "id": 38011,
+   "author": "OCanceriano (@Ocanceriano)",
+   "date": "2011-07-22T10:52:45-03:00",
+   "url": "http://www.ocanceriano.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Pode deixar, achei pela ajuda do analytics.<br />\nMas se eu coloco o código para abrir em nova aba, ele não fica mapeando.</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 242,
+   "author": "» Novo Plugin Buscapé Everywhere / Tecnocracia : Estado Tecnológico",
+   "date": "2007-03-21T00:18:50-03:00",
+   "url": "http://tecnocracia.com.br/61/buscape/"
+  },
+  {
+   "id": 338,
+   "author": "» Novo Plugin JáCotei Everywhere / Tecnocracia : Estado Tecnológico",
+   "date": "2007-04-04T14:26:38-03:00",
+   "url": "http://tecnocracia.com.br/86/jacotei/"
+  },
+  {
+   "id": 4308,
+   "author": "Novo Plugin Buscapé Everywhere » Tecnocracia : Estado Tecnológico",
+   "date": "2007-10-23T23:13:08-03:00",
+   "url": "http://tecnocracia.com.br/61/buscape/"
+  }
+ ]
+}

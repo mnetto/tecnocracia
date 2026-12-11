@@ -1,0 +1,45 @@
+{
+ "comments": [
+  {
+   "id": 175,
+   "author": "Marco",
+   "date": "2007-02-20T10:28:11-03:00",
+   "url": "http://boo-box.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>boo!</p>\n<p>Muito obrigado pelo artigo, e pela definição do nosso Social e-Commerce ;)</p>\n<p>Mas seus links de boo-box estão errados, está com boo-box-link-style, e deveria ser só boo-box-link.</p>\n<p>Qualquer dúvida entre em contato pelo e-mail.</p>"
+  },
+  {
+   "id": 176,
+   "author": "Micox",
+   "date": "2007-02-21T13:29:27-03:00",
+   "url": "http://elmicox.blogspot.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Na boa. Como usuário/leitor de sites não gosto do boobox. Motivos:</p>\n<p>&#8211; Carregamento muito lento<br />\n&#8211; Sem possibilidade de cancelar enquanto está naquele eteeerno &#8220;carregando&#8221;<br />\n&#8211; Ao clicar no carregamento, escurece o restante da tela atrapalhando a leitura do restante do texto.</p>\n<p>Não gosto. Se mudarem isto, talvez eu passe a gostar.</p>"
+  },
+  {
+   "id": 221,
+   "author": "Rodrigo Maia",
+   "date": "2007-03-12T13:20:23-03:00",
+   "url": "http://lojasvirtuais.blogspot.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Muito bom artigo, e-commerce cresce a cada dia e as empresas as vezes já faturam mais em sua loja virtual do que a loja fí­sica.</p>\n<p>O que falta agora é as lojas dar um incentivo pro pessoal ajudar com comentários, reviews, etc.</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 219,
+   "author": "Diário de bordo #14 » Revolução Etc - Web Standards em uma casca de noz!",
+   "date": "2007-03-11T19:48:57-03:00",
+   "url": "http://www.revolucao.etc.br/archives/diario-de-bordo-14/"
+  },
+  {
+   "id": 25173,
+   "author": "Diário de bordo #14 â‰ˆ Revolução Etc",
+   "date": "2010-03-13T17:53:19-03:00",
+   "url": "http://revolucao.etc.br/archives/diario-de-bordo-14/"
+  }
+ ]
+}

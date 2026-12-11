@@ -1,0 +1,60 @@
+{
+ "comments": [
+  {
+   "id": 4392,
+   "author": "Elcio Ferreira",
+   "date": "2007-10-28T18:39:23-02:00",
+   "url": "http://blog.elcio.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Salve, Manoel!</p>\n<p>Obrigado pelos comentários sobre a palestra. Foi um privilégio ter você no palco.</p>\n<p>Publiquei os slides para o pessoal:</p>\n<p><a href=\\\"http://www.slideshare.net/elciof/produtividade\\\" rel=\\\"nofollow ugc\\\">http://www.slideshare.net/elciof/produtividade</a></p>"
+  },
+  {
+   "id": 4399,
+   "author": "Cristian Trentin",
+   "date": "2007-10-28T21:28:32-02:00",
+   "url": "http://www.webparatodos.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Muito show a palestra do Elcio..</p>"
+  },
+  {
+   "id": 4402,
+   "author": "Thássius",
+   "date": "2007-10-29T00:05:20-02:00",
+   "url": "http://memoriasfracas.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Excelente texto, assim como é excelente a comparação entre o método &#8220;antigo&#8221; e o método &#8220;novo&#8221;. Entendo que o mercado vai acabar forçando o próprio mercado a investir usabilidade, acessibilidade etc.</p>"
+  },
+  {
+   "id": 7503,
+   "author": "Katia",
+   "date": "2008-03-31T14:16:45-03:00",
+   "url": "http://www.ortubes.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>O InterCon 2007 alcançou seu objetivo, é uma nova forma de fazer um evento de tecnologia web no Brasil. Gostaria de informações sobre outro evento do gênero que vão acontecer aqui no brasil em 2008. BJS</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 4430,
+   "author": "InterCon 2007: impressões rápidas | Porque todo dia a gente aprende uma coisa nova",
+   "date": "2007-10-30T10:59:38-02:00",
+   "url": "http://www.andersoncosta.org/labs/2007/10/30/intercon-2007-impressoes-rapidas/"
+  },
+  {
+   "id": 4431,
+   "author": "fechaTag » Intercon 2007: Eu fui! ;-) - XML, XHTML, CSS, Tableless, Desenvolvimento Web, Python, Linux",
+   "date": "2007-10-30T11:58:39-02:00",
+   "url": "http://blog.elcio.com.br/intercon-2007-eu-fui/"
+  },
+  {
+   "id": 4573,
+   "author": "Retrospectiva Intercon 2007 » Blog Bruno Dulcetti - web standards, css, xhtml e tecnologia em geral.",
+   "date": "2007-11-06T12:56:41-02:00",
+   "url": "http://www.brunodulcetti.com/blog/2007/11/06/retrospectiva-intercon-2007.html"
+  }
+ ]
+}

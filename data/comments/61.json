@@ -1,0 +1,549 @@
+{
+ "comments": [
+  {
+   "id": 243,
+   "author": "celsojunior",
+   "date": "2007-03-21T00:34:56-03:00",
+   "url": "http://www.celsojunior.net/blog",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Bacana, meu velho! Depois eu baixo e faço um check-in pra ver como ficam as coisas.</p>\n<p>Grande abraço.</p>"
+  },
+  {
+   "id": 244,
+   "author": "Fagner Souza",
+   "date": "2007-03-21T02:21:51-03:00",
+   "url": "http://www.cavanhascavanhas.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Muito bom,<br />\nFicou muito mais organizado e bem mais fácil de alteração, principalmente das palavras chaves.<br />\nParabéns</p>"
+  },
+  {
+   "id": 247,
+   "author": "Felipe",
+   "date": "2007-03-21T07:31:52-03:00",
+   "url": "http://work-around.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>muito bom o plugin. já estou usando<br />\nparabens manoel</p>"
+  },
+  {
+   "id": 248,
+   "author": "Tonobohn",
+   "date": "2007-03-21T07:41:55-03:00",
+   "url": "http://www.oitopassos.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Se fizer tudo isso mesmo te dou uma bala juquinha e um guarda-chuva de chocolate de presente. Não testei, mas a descrição pelo menos é excelente!!!</p>\n<p>Abraço.</p>"
+  },
+  {
+   "id": 249,
+   "author": "Tonobohn",
+   "date": "2007-03-21T17:20:05-03:00",
+   "url": "http://www.oitopassos.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Minha <a href=\\\"http://oitopassos.com/2007/03/21/novo-plugin-para-o-buscap/\\\" rel=\\\"nofollow ugc\\\">pequena colaboração</a>, já que o plugin me ajudou muito.</p>\n<p>Abraço.</p>"
+  },
+  {
+   "id": 255,
+   "author": "Lu",
+   "date": "2007-03-22T11:46:58-03:00",
+   "url": "http://diadefolga.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Acabei de instalá-lo e gostei muito do plugin!</p>\n<p>Tenho duas sugestões:<br />\n&#8211; uma opção para que ele não apaareça em páginas, apenas em posts;<br />\n&#8211; uma forma de diferenciar os links para o Buscapé no corpo do texto dos demais links &#8211; uma div diferente para ele no corpo do texto.</p>\n<p>Parabéns pelo trabalho e, principalmente, pela criação de opções no painel de administração!</p>"
+  },
+  {
+   "id": 258,
+   "author": "Filipe",
+   "date": "2007-03-22T15:42:33-03:00",
+   "url": "http://www.etudoounada.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá</p>\n<p>Muito interessante este plugin. Vou instalar e testar no meu site.<br />\nDepois te dou um feedback&#8230;</p>\n<p>Parabéns!!!!</p>\n<p>Abraços!</p>"
+  },
+  {
+   "id": 266,
+   "author": "Fabricio",
+   "date": "2007-03-23T20:16:37-03:00",
+   "url": "http://www.ipiadas.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Alguém mais recebeu um e-mail do buscape dizendo que seus links do buscapé com a ID do site esta sendo indexada por mecanismos de busca e que é contra o regulamento deles?</p>"
+  },
+  {
+   "id": 270,
+   "author": "Manoel Netto",
+   "date": "2007-03-24T09:00:54-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Primeiro update:<br />\n&#8211; Correção de um pequeno bug na listagem dos links da home()<br />\n&#8211; Possibilidade de escolher exibir ou não em páginas, posts ou feeds<br />\n&#8211; Adição automática do rel=&#8221;nofollow&#8221; nos links, por conta da carta recebida sobre o regulamento</p>\n<p>Enjoy. O link é o mesmo.</p>"
+  },
+  {
+   "id": 277,
+   "author": "Paulo Schilling",
+   "date": "2007-03-24T21:15:28-03:00",
+   "url": "http://pauloschilling.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>A idéia do plugin é boa, tão boa que eu já tinha feito um pra mim! :)</p>"
+  },
+  {
+   "id": 280,
+   "author": "Tiago Madeira",
+   "date": "2007-03-25T11:26:29-03:00",
+   "url": "http://malvicioso.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Muito bom! Adorei o plugin. :)</p>"
+  },
+  {
+   "id": 281,
+   "author": "Noticias Automotivas",
+   "date": "2007-03-25T14:05:31-03:00",
+   "url": "http://www.noticiasautomotivas.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>muito obrigado amigo!</p>"
+  },
+  {
+   "id": 344,
+   "author": "Vitor Hugo",
+   "date": "2007-04-05T12:06:31-03:00",
+   "url": "http://aleatorio.semjuizo.com/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Uma mão na roda o plugin, mas agora a listagem não aparece na forma de links quando é visto via feed no google reader&#8230; =/</p>\n<p>Estava marcado para ser exibido nos feed, depois desmarquei e agora voltei a marcar&#8230; mas não aparece. Se bem que antes eu também não sei se estava sendo listado ou não&#8230;</p>"
+  },
+  {
+   "id": 401,
+   "author": "Criação de Sites",
+   "date": "2007-04-12T16:13:59-03:00",
+   "url": "http://www.im2.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Tem algum semelhante para o mercado livre?</p>"
+  },
+  {
+   "id": 449,
+   "author": "Marcelo",
+   "date": "2007-04-16T01:19:46-03:00",
+   "url": "http://tecnocientista.info/blog",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Funciona que é uma beleza!</p>"
+  },
+  {
+   "id": 459,
+   "author": "Rodrigo P. Ghedin",
+   "date": "2007-04-16T22:22:03-03:00",
+   "url": "http://www.rodrigoghedin.com.br/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Sugestão: possibilitar que atributos sejam incluí­dos na taga &lt;p&gt;, dentro do painel. Por exemplo, quero fazer uma chamada assim:</p>\n<p>&lt;p class=&#8221;ad-buscape&#8221;&gt; &#8230; &lt;/p&gt;</p>\n<p>Mas não dá&#8230; Quando coloco um atributo, dá um erro medonho.</p>\n<p>Parabéns pelo plugin :). Tirando este detalhe, é ótimo!</p>\n<p>[]&#8217;s!</p>"
+  },
+  {
+   "id": 500,
+   "author": "Felipe Fernandes",
+   "date": "2007-04-19T00:39:27-03:00",
+   "url": "http://www.guiaware.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Muito bom!</p>\n<p>Vou usa-los em breve! ;)</p>"
+  },
+  {
+   "id": 681,
+   "author": "Malka",
+   "date": "2007-04-27T13:11:49-03:00",
+   "url": "http://blog.malkavian.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá, Manoel.<br />\nEstou com um problema com este plugin, não sei se você poderá me ajudar.<br />\nAté tentei tirar a dúvida com o celso(celsojunior.net) mas ele também não soube dizer o que era.</p>\n<p>Estou remontando meu blog &#8211; layout novo, idéia nova. Foi então que lembrei dos teus plugins, que sempre gostei e utilizei em blogs passados.<br />\nInstalei tando o Buscapé_EW quanto o JáCotei_EW.</p>\n<p>O problema vem na hora de formatar o css do plugin. Criei o estilo no arquivo *.css e linkei para ambas as divs:</p>\n<p>O JáCotei teve o estilo aplicado perfeitamente, mas o Buscapé não.</p>\n<p>Então decidi deixar o estilo diretamente na div:</p>\n<p>Novamente, o JáCotei está perfeito, mas o Buscapé está em o estilo.<br />\nSerá que poderia me ajudar?<br />\nPara visualizar o problema: <a href=\\\"http://blog.malkavian.com.br\\\" rel=\\\"nofollow ugc\\\">http://blog.malkavian.com.br</a></p>"
+  },
+  {
+   "id": 899,
+   "author": "Vinicius",
+   "date": "2007-05-09T12:54:00-03:00",
+   "url": "http://www.sopromocoes.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá primneiramente parabéns pelo plugin<br />\nGostaria de saber como eu faço pra atribuir um estilo CSS tanto nos links no meio do texto como tbm no bloco de compare preços no final do post?<br />\nAlguém poderia me ajudar?<br />\nObrigado<br />\nVinicius</p>"
+  },
+  {
+   "id": 951,
+   "author": "Thiago Mobilon",
+   "date": "2007-05-14T11:19:17-03:00",
+   "url": "http://tecnoblog.net/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Seguinte Manoel, excelente esse plugin, mas tem um bugzinho.</p>\n<p>Adicionei a classe &#8220;buscape&#8221; na área de administração, mas quando ele imprimi o div na página, sai assim:</p>\n<p>class=&#8221;buscape&#8221;</p>\n<p>Acho que esse deve ser o mesmo problema do pessoal aí­ em cima ;)</p>\n<p>Um abraço!</p>"
+  },
+  {
+   "id": 1196,
+   "author": "FritadorDePastel",
+   "date": "2007-05-28T23:58:29-03:00",
+   "url": "http://www.pasteldevento.org",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Instalei o plugin mas estou com um problema: alguns posts não exibem nenhuma das seleções aleatórias que criei.</p>\n<p>Alguém teve problema semelhante?</p>"
+  },
+  {
+   "id": 1325,
+   "author": "Rodrigo P. Ghedin",
+   "date": "2007-06-07T19:04:56-03:00",
+   "url": "http://www.rodrigoghedin.com.br/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Thiago e galera que está com problemas com a chamada de class ou id no plugin: encontrei uma solução!</p>\n<p>Ao invés de escrever <code>&lt;p class=\\\"buscape\\\"&gt;</code>, escrevam <code>&lt;p class=buscape&gt;</code>.</p>\n<p>Sei que é feio, e provavelmente não validará o (X)HTML, mas foi a única forma que encontrei de solucionar o problema&#8230;</p>\n<p>[]&#8217;s!</p>"
+  },
+  {
+   "id": 1740,
+   "author": "Alexandre Horta",
+   "date": "2007-06-28T16:40:02-03:00",
+   "url": "http://unchallengedhate.net/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá gente, a solução do Rodrigo deu certo. Com certeza não valida, mas tudo bem, de qualquer forma eu não sei o suficiente pra fuçar no plugin e encontrar uma solução. Enquanto o Manoel não corrigir eu fico com gambirra.</p>"
+  },
+  {
+   "id": 1741,
+   "author": "Manoel Netto",
+   "date": "2007-06-28T19:05:11-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Pessoal, desculpem tanto atraso na atualização do Buscapé EW. Depois que migrei para o JaCotei minhas atenções se voltaram para ele.</p>\n<p>Vim aqui dizer que está para sair a nova versão da Famí­lia EveryWhere com uma série de funcionalidades, e o melhor de tudo: com todos os programas integrados em um só plugin. Até o momento a versão alfa interna só tem o Buscapé e JaCotei, mas estou inserindo EmConta e em breve o UOL Shopping.</p>\n<p>Assim que tiver uma versão beta (próximos dias) convocarei uma equipe de testes.</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 1768,
+   "author": "FritadorDePastel",
+   "date": "2007-06-30T00:05:52-03:00",
+   "url": "http://www.pasteldevento.org/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Manoel, uma pergunta: como funciona o link integrado ao texto? &#8211; me refiro aquela setinha que aparece ao lado da palavra indicando que ela direciona para uma pesquisa de preços.</p>"
+  },
+  {
+   "id": 4310,
+   "author": "Daniel Costa",
+   "date": "2007-10-24T00:36:19-02:00",
+   "url": "http://danielcosta.info/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Te mandei um e-mail com algumas observações da versão 2.0 do plugin! Abraços&#8230;</p>"
+  },
+  {
+   "id": 5203,
+   "author": "Marcelo",
+   "date": "2007-12-12T16:15:28-02:00",
+   "url": "http://www.estragafilmes.blog.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Como faço para visualizar o meu ID do buscapé???</p>"
+  },
+  {
+   "id": 5601,
+   "author": "Vinicius",
+   "date": "2008-01-03T20:53:25-02:00",
+   "url": "http://www.sopromocoes.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá tudo bem? Parabéns pelo blog.<br />\nSeguinte coloquei esse plugin no meu blog e durante alguns minutos funciona, mas depois dá esse erro<br />\nWarning: Invalid argument supplied for foreach() in /home/sopromoc/public_html/wp-content/plugins/buscape_ew.php on line 98</p>\n<p>VocíŠ sabe oq pode ser?</p>\n<p>desde já agraço</p>"
+  },
+  {
+   "id": 5757,
+   "author": "Leonardo Medina",
+   "date": "2008-01-12T02:00:48-02:00",
+   "url": "http://www.tubovideos.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Estou tendo problemas quando a palavra chave é composta por mais de 1 palavra, por exemplo quando uso &#8220;victor e leo&#8221;, só aparece &#8220;victor&#8221; no parametro kw no link para o buscape.</p>\n<p>Por favor entre em contato comigo e me dê uma solução para isso.</p>"
+  },
+  {
+   "id": 7002,
+   "author": "Deibson Albernas",
+   "date": "2008-03-04T13:35:23-03:00",
+   "url": "http://www.busqueconcurso.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>muito bom o Plugin do busca pe</p>"
+  },
+  {
+   "id": 7178,
+   "author": "Rodrigo Almeida",
+   "date": "2008-03-13T20:35:59-03:00",
+   "url": "http://www.techalien.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Muito bom o plugin, comecei a utilizar hoje! Só uma correção, nas categorias que vem de exemplo para serem usados como padrão, um dos códigos está errado, com isso todos os anúncios relacionados a games estão sendo direcionados para uma página inexistente. Inclusive aqui no Tecnocracia (tente clicar em algum anúncio ralacionado a games do buscapé). Para corrigir, basta trocar o código de 6850 para 6058. Valeu!</p>"
+  },
+  {
+   "id": 7278,
+   "author": "Marcos A.T. Silva",
+   "date": "2008-03-19T18:00:36-03:00",
+   "url": "http://www.open2tech.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá, amigo!</p>\n<p>Gostaria de fazer uma pergunta, por gentileza: seu plugin insere automaticamente os links no final de cada artigo?</p>\n<p>Se sim, somente nos artigos inseridos a partir da instalação e iní­cio de utilização do plugin, correto?</p>\n<p>Grato. Abraços! :)</p>"
+  },
+  {
+   "id": 9079,
+   "author": "paulo",
+   "date": "2008-06-06T22:17:11-03:00",
+   "url": "http://www.brseek.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Eu vou instalar este plugin no meu blog.</p>"
+  },
+  {
+   "id": 9574,
+   "author": "antonio arlos",
+   "date": "2008-07-15T11:28:27-03:00",
+   "url": "http://www.yesdownloads.org",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>queria saber se existe um plugin igual a esse para o blogger.</p>"
+  },
+  {
+   "id": 9735,
+   "author": "Felipe",
+   "date": "2008-07-25T16:16:11-03:00",
+   "url": "http://binblog.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Gostei bastante do plugin, ajudou muito no que eu tava precisando. Gostaria de saber a respeito do numero do codigo de afiliados é o numero de 4 digitos, ou o número do site cadastrado no caso de 8 digitos.<br />\nValeu</p>"
+  },
+  {
+   "id": 9776,
+   "author": "mickey",
+   "date": "2008-07-27T18:03:07-03:00",
+   "url": "http://sonacachaca.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Gostei do plugin fiz algumas modificações e parabens&#8230;..</p>\n<p>ta funfando que é uma blz&#8230;.t+</p>"
+  },
+  {
+   "id": 9972,
+   "author": "Jr.",
+   "date": "2008-08-10T16:37:16-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Amigo, acho que o zip está corrompido. Tentei baixar via IE e FF e nada! Vc poderia me enviar por email? ;)</p>"
+  },
+  {
+   "id": 10898,
+   "author": "Mateus",
+   "date": "2008-09-17T14:48:14-03:00",
+   "url": "http://www.superdicas.de/tudo",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Acho que o zip está corrompido!</p>"
+  },
+  {
+   "id": 11808,
+   "author": "Arthur Henrique",
+   "date": "2008-10-14T01:11:55-03:00",
+   "url": "http://www.arthurhenrique.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá Manoel!</p>\n<p>O link para download está corrompido, poderia ajustar pra gente?</p>\n<p>E já de ante-mão, gostaria de parabenizá-lo pelo plugin, espero poder utilizá-lo em breve.</p>\n<p>Abraço!</p>"
+  },
+  {
+   "id": 12098,
+   "author": "weverton",
+   "date": "2008-10-26T23:09:53-03:00",
+   "url": "http://www.malditainclusaodigital.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>O link para download está corrompido,</p>\n<p>vou repetir o outro</p>\n<p>E já de ante-mão, gostaria de parabenizá-lo pelo plugin, espero poder utilizá-lo em breve.</p>\n<p>Abraço!</p>"
+  },
+  {
+   "id": 12556,
+   "author": "iran",
+   "date": "2008-11-19T15:06:47-03:00",
+   "url": "http://www.opersi.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>excelente plugin, ajuda e muito! vlw aí­!</p>"
+  },
+  {
+   "id": 15761,
+   "author": "Owner",
+   "date": "2009-02-27T13:23:55-03:00",
+   "url": "http://www.trilhassonoras.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Você saberia me dizer como faço para exibir a palavra com [BP] quando olho os posts pela categoria pois não exibe o link para o buscapé</p>"
+  },
+  {
+   "id": 15845,
+   "author": "downrw",
+   "date": "2009-03-03T12:05:22-03:00",
+   "url": "http://www.downrw.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Kra nao to conseguindo &#8230;.<br />\ntentei baixar o `1x e o 2x e os dois eu baixo e qndo vou descompactar fala final inesperado, tem como tu upar ai novamente ??</p>\n<p>Downloads de qualidade acessem<br />\n<a href=\\\"http://www.downrw.com\\\" rel=\\\"nofollow ugc\\\">http://www.downrw.com</a></p>"
+  },
+  {
+   "id": 16822,
+   "author": "Srta. Anjos",
+   "date": "2009-04-19T23:40:40-03:00",
+   "url": "http://perfumenapele.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Nenhum dos dois arquivos tá inteiro. Estão corrompidos ou com &#8220;final inesperado de arquivo&#8221;. Poderia consertar pra gente?<br />\nValeu. Tudo de bom.</p>"
+  },
+  {
+   "id": 22912,
+   "author": "Lucas",
+   "date": "2009-12-02T07:40:36-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Cadê o plugin?<br />\nQueremos o do Buscapé e não o do Twitter!<br />\nArruma ai&#8230;</p>"
+  },
+  {
+   "id": 27720,
+   "author": "Jr",
+   "date": "2010-08-28T20:04:48-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Onde tem o link para baixar este plugin do Buscapé?</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 250,
+   "author": "Novo plugin para o buscapé | Wordpress",
+   "date": "2007-03-21T17:24:07-03:00",
+   "url": "http://oitopassos.com/2007/03/21/novo-plugin-para-o-buscap/"
+  },
+  {
+   "id": 252,
+   "author": "Novo Plugin - Buscapé Everywhere at Workaround",
+   "date": "2007-03-22T00:07:37-03:00",
+   "url": "http://work-around.net/2007/03/22/novo-plugin-buscap-everywhere/"
+  },
+  {
+   "id": 260,
+   "author": "Opinião Digital » Para os blogueiro de plantão novo plugin do Buscapé",
+   "date": "2007-03-22T16:23:02-03:00",
+   "url": "http://www.livrevsa.com.br/opiniaodigital/2007/03/22/para-os-blogueiro-de-planto-novo-plugin-do-buscap/"
+  },
+  {
+   "id": 265,
+   "author": "Lucrando na Rede » Buscapé Everywhere",
+   "date": "2007-03-23T17:38:13-03:00",
+   "url": "http://lucrandonarede.com/blog/buscape-everywhere/"
+  },
+  {
+   "id": 314,
+   "author": "Por quê veio? » As viúvas do Buscapé",
+   "date": "2007-03-29T15:28:15-03:00",
+   "url": "http://porqueveio.com/as-viuvas-do-buscape/"
+  },
+  {
+   "id": 337,
+   "author": "» Novo Plugin JáCotei Everywhere / Tecnocracia : Estado Tecnológico",
+   "date": "2007-04-04T14:21:41-03:00",
+   "url": "http://tecnocracia.com.br/86/jacotei/"
+  },
+  {
+   "id": 364,
+   "author": "Como usar o plugin Landing Sites para melhorar a arrecadação no sistema de afiliados do Buscapé | Alessandro Martins.",
+   "date": "2007-04-06T23:43:13-03:00",
+   "url": "http://www.alessandromartins.com/2007/04/06/como-usar-o-plugin-landing-sites-para-melhorar-a-arrecadacao-no-sistema-de-afiliados-do-buscape/"
+  },
+  {
+   "id": 3394,
+   "author": "Ronaldo Prazeres » Blog Archive » Lista de plugins do meu blog",
+   "date": "2007-09-03T23:29:10-03:00",
+   "url": "http://ronaldoprazeres.com.br/blog/?p=48"
+  },
+  {
+   "id": 4590,
+   "author": "Plugins Wordpress Brasileiros",
+   "date": "2007-11-07T15:47:35-02:00",
+   "url": "http://www.sopojo.com/2007/11/07/plugins-wordpress-brasileiros/"
+  },
+  {
+   "id": 5449,
+   "author": "KATIERO » Blog Archive » Plugins para WordPress que utilizo",
+   "date": "2007-12-27T23:48:19-02:00",
+   "url": "http://www.katiero.com/plugins-para-wordpress-que-utilizo/"
+  },
+  {
+   "id": 9638,
+   "author": "Novo Plugin JáCotei Everywhere » Tecnocracia : Estado Tecnológico",
+   "date": "2008-07-20T02:20:17-03:00",
+   "url": "http://tecnocracia.com.br/arquivos/jacotei"
+  },
+  {
+   "id": 10272,
+   "author": "Plugins para o WordPress Os Melhores",
+   "date": "2008-08-25T12:17:46-03:00",
+   "url": "http://www.uoldownload.com/2008/08/plugins-para-o-wordpress-os-melhores/"
+  },
+  {
+   "id": 12192,
+   "author": "Os Melhores Plugins para Wordpress | Nadave.net",
+   "date": "2008-10-31T08:32:08-03:00",
+   "url": "http://nadave.net/?p=661"
+  },
+  {
+   "id": 12421,
+   "author": "Plugins para o WordPress Os Melhores | MINEROUAIDOWNLOAD",
+   "date": "2008-11-13T13:12:12-03:00",
+   "url": "http://blig.ig.com.br/minerouai/2008/11/13/plugins-para-o-wordpress-os-melhores/"
+  },
+  {
+   "id": 12653,
+   "author": "Plugins da Famí­lia Everywhere entram na versão 2.0 » Tecnocracia : Estado Tecnológico",
+   "date": "2008-11-22T20:57:25-03:00",
+   "url": "http://tecnocracia.com.br/arquivos/plugins-da-familia-everywhere-entram-na-versao-20"
+  },
+  {
+   "id": 15817,
+   "author": "Como ganhar dinheiro com o Buscapé! | COMO GANHAR ONLINE",
+   "date": "2009-03-02T09:30:58-03:00",
+   "url": "http://comoganharonline.com/blog/2009/03/02/como-ganhar-dinheiro-com-o-buscape/"
+  },
+  {
+   "id": 18927,
+   "author": "Os Melhores Plugins para o WordPress por: pblog |",
+   "date": "2009-06-24T07:26:40-03:00",
+   "url": "http://redefoca.myweblive.net/blog/?p=726"
+  },
+  {
+   "id": 20461,
+   "author": "Feyth Tecnologia – Wordpress, Themes, Plugin, Hospedagem, SEO, Blog, Site, Portal » Blog Archive » Os Melhores Plugins para o WordPress",
+   "date": "2009-08-17T09:27:04-03:00",
+   "url": "http://feyth.com.br/wordpress/os-melhores-plugins-para-o-wordpress"
+  },
+  {
+   "id": 21088,
+   "author": "Os Melhores Plugins para o WordPress",
+   "date": "2009-09-27T20:01:03-03:00",
+   "url": "http://www.clubedatecnologia.com/downloads/os-melhores-plugins-para-o-wordpress"
+  },
+  {
+   "id": 25614,
+   "author": "Os Melhores Plugins para o WordPress | Word Press – Noticias",
+   "date": "2010-04-07T09:18:35-03:00",
+   "url": "http://wp.coopmmn.com/?p=33"
+  },
+  {
+   "id": 26195,
+   "author": "Plugins de Publicidade para Wordpress | Livedll - Notí­cias - Entretenimento - Esportes - Tecnologia - Cultura - Concursos e Outros",
+   "date": "2010-05-07T11:25:51-03:00",
+   "url": "http://www.livedll.com/plugins-de-publicidade-para-wordpress"
+  },
+  {
+   "id": 26985,
+   "author": "Novo Plugin Buscapé Everywhere Â» Tecnocracia | Rede Banner",
+   "date": "2010-07-05T13:32:39-03:00",
+   "url": "http://www.redebanner.com.br/geral/novo-plugin-buscape-everywhere-%c2%bb-tecnocracia/"
+  }
+ ]
+}

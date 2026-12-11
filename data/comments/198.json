@@ -1,0 +1,72 @@
+{
+ "comments": [
+  {
+   "id": 2191,
+   "author": "Programa de Afiliados BuscaPé e Bondfaro",
+   "date": "2007-07-19T18:01:14-03:00",
+   "url": "http://www.buscape.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá Manoel!</p>\n<p>Estamos trabalhando para consolidar a parceria com toda a nossa Rede de Afiliados. As novidades lançadas no Programa têm como principal objetivo remunerar cada vez melhor os afiliados que possuem campanhas otimizadas.</p>\n<p> Essa mudança ocorreu apenas no modelo de remuneração, não foi feita nenhuma alteração nas nossas ferramentas de divulgação já existentes. No entanto, estamos sempre buscando torna-las mais rentáveis e automatizadas.</p>\n<p> Com relação ao erro apontado no post, não o identificamos em outros sites da rede ou mesmo no sistema de geração das TAGs. Após análise, descobrimos que a falha está na TAG de anúncio dinâmico do seu site que está sem um dos parâmetros originais (buscapeads_pais = &#8220;BRâ€).</p>\n<p> Sugerimos que você entre na sua írea de Afiliado, acesse a TAG já criada e copie integralmente o código html disponí­vel.</p>\n<p> Reforçamos que as TAGs geradas pelo nosso sistema devem ser implementadas nos sites sem nenhuma alteração, dessa forma você garante a integridade da contabilização dos cliques e o seu rendimento. </p>\n<p> Estamos í  disposição para esclarecer quaisquer dúvidas através do email <a href=\\\"mailto:[e-mail removido]\\\" rel=\\\"nofollow ugc\\\">[e-mail removido]</a>.</p>\n<p>Abraços,</p>\n<p>Equipe de Afiliados BuscaPé &amp; Bondfaro.</p>"
+  },
+  {
+   "id": 2194,
+   "author": "Alexandre Rauta",
+   "date": "2007-07-19T19:16:15-03:00",
+   "url": "http://www.blogadao.com/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Amigão, belo artigo&#8230;E aquele plugin tão esperado? hehe&#8230;</p>\n<p>abração</p>"
+  },
+  {
+   "id": 2195,
+   "author": "Tonobohn",
+   "date": "2007-07-19T20:07:09-03:00",
+   "url": "http://www.oitopassos.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Otimizei hoje um pouco mais meu buscapé, mas a verdade é que desde que começou o novo programa, meus rendimentos caí­ram. Muito menos cliques.</p>\n<p>Quando eles vão dar bola dentro?</p>"
+  },
+  {
+   "id": 2254,
+   "author": "Diego Matias",
+   "date": "2007-07-23T14:15:09-03:00",
+   "url": "http://riffsesolos.blogspot.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Bem, é muito interessante ler sobre isso, já que logo que entrei para o programa do Buscapé/Bondfaro, li um outro artigo dizendo que o Jacotei seria melhor. Ainda não sei.</p>\n<p>Minhas visitas ainda não são tão numerosas assim para que eu possa sofrer qualquer perda nos ganhos desse programa, mas ainda assim é muito bom ler e saber mais e conhecer como funciona esses sistemas.</p>"
+  },
+  {
+   "id": 3828,
+   "author": "Referer Maldito",
+   "date": "2007-09-26T17:30:10-03:00",
+   "url": "http://www.clickz.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Chega a ser engraçado! Vcs trocam uma variável da aplicação por conta própria e ainda reclamam que depois a peça da erro. De que adianta divulgar para usuários de outro paí­s um serviço em lingua portuguesa? Vão acontecer cliques mas o que que os caras vão comprar no Buscapé???<br />\nLógico que é balão, lógico que vai ser punido. Na boa, vcs reclamam pra caramba, eu coloco as tags do vitrine dinãmica e forms de busca com sugestões de busca e o programa até que gera uma receita pro meus blogs. </p>\n<p>Abs</p>\n<p>RM</p>"
+  },
+  {
+   "id": 18505,
+   "author": "Renan",
+   "date": "2009-06-13T08:08:21-03:00",
+   "url": "http://www.conselhos-web.blogspot.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>O Buscape esta um absurdo mesmo. Eu recebo varias visitas e depois que lançaram essa nova plataforma Lommade meus rendimentos cairam significadamente.<br />\nantigamente eu ganhava R$10 a R$13 por dia. Hoje eu ganho no maximo R$5,00<br />\nE na maioria das vezes nao é contabilizado nenhum clique no meus anuncios. Em outras palavras, com o lançamento dessa nova plataforma o buscape esta roubando de muitos afiliados. &#8220;A verdade tem que ser dita!&#8221;</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 6046,
+   "author": "Buscapé compra o Pagamento Digital » Tecnocracia : Estado Tecnológico",
+   "date": "2008-01-28T15:15:13-02:00",
+   "url": "http://new.tecnocracia.com.br/arquivos/buscape-compra-pagamento-digital"
+  },
+  {
+   "id": 26983,
+   "author": "Buscapé corre atrás do prejuizo, mas ainda tem problemas Â» Tecnocracia | Rede Banner",
+   "date": "2010-07-05T13:32:06-03:00",
+   "url": "http://www.redebanner.com.br/geral/buscape-corre-atras-do-prejuizo-mas-ainda-tem-problemas-%c2%bb-tecnocracia/"
+  }
+ ]
+}

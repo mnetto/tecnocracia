@@ -1,0 +1,455 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+	<meta http-equiv="Content-Type" content="text/html;charset=iso-8859-1" />
+ 	<meta name="description" content="Bcash é uma solução do Buscapé Company que oferece serviços financeiros para compradores e vendedores pela internet. Bcash, bom para quem vende e bom para quem compra." />
+<meta name="verify-v1" content="JwVaIThwpAG9P0EKlYeuqFA1phaEYiPo6b62XTA/DWk=" />
+<meta name="keywords" content="compra, venda, comprador, vendedor, meio, forma, pagamento, digital, seguranca, internet, e-commerce, b cash" />
+ 		<title>Bcash é a solução financeira mais completa, segura e simples para realizar pagamentos em lojas virtuais.</title>
+ 	<link rel="stylesheet" type="text/css" href="https://www.bcash.com.br/webroot/css/site/fonts.css?1369326780" media="screen" />
+<link rel="stylesheet" type="text/css" href="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/css/site/fancybox.css?1369326780" media="screen" />
+<link rel="stylesheet" href="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/css/site/home.css?1369326780" media="screen" />
+
+
+<script language="javascript" type="text/javascript">
+if (document.location.protocol != "https:")
+{
+	document.location.href = "https://www.bcash.com.br/";
+}
+</script>
+
+<style> html{display : none ; } </style>
+<script>
+   if( self == top ) {
+       document.documentElement.style.display = 'block' ; 
+   } else {
+       top.location = self.location ; 
+   }
+</script>
+<script type="text/javascript">try{var oppuzJSProtocol = (("https:" == document.location.protocol) ? "https://" : "http://"); var head= document.getElementsByTagName('head')[0]; var script= document.createElement('script'); script.type= 'text/javascript'; script.src= oppuzJSProtocol + "www.oppuz.com/script/bcash.js"; script.async = true; head.appendChild(script); } catch (e) {}</script></head>
+<body>
+	<div class="login-topo" >
+  <div class="login-central">
+  
+  <div class="texto-info-check-login">
+  <img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/login-topo/close.png" width="32" height="32" alt="fechar" title="fechar" class="close" style="float:right;" />
+    <div class="texto-info-login">
+      <div class="texto-info-login-vermelho">criar conta</div>
+      <div class="texto-info-login-cinza">é fácil, rápido e seguro</div>
+    </div>
+    <div class="left divspace">
+    <img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/login-topo/div.png" width="2" height="76" alt="space" />
+    </div>
+    <div class="chekins">
+    	<div class="cont-chekins">
+        conta pessoal<img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/login-topo/check.png" width="19" height="19" alt="check" id="radio_fake-tipoconta-1"  />
+        conta empresa<img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/login-topo/check.png" width="19" height="19" alt="check" id="radio_fake-tipoconta-2" />
+        </div>
+    </div>
+  </div>
+  
+  <div class="inputs-login">
+    <form id="form-crie-sua-conta" method="post" action="/cadastro-conta-comprador.html">
+	    <input type="radio" name="tipoconta" value="1" checked class="radio_fake_input" />
+	    <input type="radio" name="tipoconta" value="2" class="radio_fake_input" />
+	    <input id="nome-topo" name="nome" type="text" class="input-alpha-login autoCompleteOff" placeholder="Nome" />
+	    <input id="email-topo" name="email" type="text" class="input-alpha-login autoCompleteOff" placeholder="E-Mail" />
+	    <input type="image" src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/btn/criar-conta.png" width="121" height="37" title="Criar conta" style="margin-bottom:-14px;" />
+    </form>	    
+  </div>
+  </div>
+</div>
+	<div class="login-topo-jacadastrado" >
+  <div class="login-central">
+  
+	  <div class="texto-info-check-login">
+	  <img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/login-topo/close.png" width="32" height="32" alt="fechar" title="fechar" class="close" style="float:right;" />
+	    <div class="texto-info-login">
+	      <div class="texto-info-login-vermelho">Acesse</div>
+	      <div class="texto-info-login-cinza">sua conta</div>
+	    </div>
+	    
+	    <div class="left divspace">
+			<a href="javascript:FbLogin();" >
+				<img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/btn/facebook-connect.png" width="188" height="22" alt="facebook connect" style="margin-top:40px; margin-left:-60px;"/>
+			</a>
+	    </div>
+	    
+	    <div class="chekins">
+	    	<div class="cont-chekins">			
+	        </div>
+	    </div>
+	  </div>
+	  
+	  <form name="form_acessar" id="form-login-topo" method="post" action="https://www.bcash.com.br/minha_conta/Auth/login">
+	     <div class="inputs-login">
+		    <div class="left">
+	           <input name="login" id="login" type="text" class="input-alpha-login autoCompleteOff" placeholder="E-mail, CPF ou CNPJ" />
+	           <input name="senha" id="senha" type="password" class="input-alpha-login autoCompleteOff" placeholder="Senha" />
+	           <input type="image" src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/btn/btn-entrar.png" id="btn-login-topo" alt="Entrar Bcash" title="Entrar" style="margin-bottom:-14px;" />
+	        </div>
+	        <div class="left esqueci">
+	           Esqueci minha <a href="https://www.bcash.com.br/site/Login/esqueciMinhaSenha" class="esqueciminhasenha">senha</a> ou meu <a href="https://www.bcash.com.br/site/Login/ativarConta" class="esqueciEmail">e-mail</a><br />
+	        </div>
+	        <br />
+	        <div class="left ativar">
+	           <a href="https://www.bcash.com.br/site/Login/ativarConta" class="ativarcontamodal">Ativar minha conta</a><br />
+	        </div>
+	     </div>
+      </form>
+  </div>
+</div>	<div class="topo">
+	<div class="feature-clients-controls">
+		<div class="cont-menu">
+			<div class="left">
+				<a href="https://www.bcash.com.br/"><img
+					src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/logo.png" width="80" height="101"
+					alt="bcash" title="bcash" name="control-1" class="control logo" />
+				</a>
+			</div>
+			<div class="menu">
+				<ul class="menu">
+					<li><img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/menu/space_menu.jpg" width="1" height="76" alt="space" title="space" /></li>
+					<li class="menutopo menu-oqueebcash">
+						<a href="https://www.bcash.com.br/o-que-e-bcash.html" title="o Que é o Bcash">o Que é o Bcash</a>
+					</li>
+					<li><img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/menu/space_menu.jpg" width="1" height="76" alt="space" title="space" /></li>
+					<li class="menutopo menu-paraquemcompra">
+						<a href="https://www.bcash.com.br/para-quem-compra-pela-internet.html" title="para quem compra">para quem compra</a>
+					</li>
+					<li><img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/menu/space_menu.jpg" width="1" height="76" alt="space" title="space" /></li>
+					<li class="menutopo menu-paraquemvende">
+						<a href="https://www.bcash.com.br/para-quem-vende-pela-internet.html" title="para quem vende">para quem vende</a>
+					</li>
+					<li><img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/menu/space_menu.jpg" width="1" height="76" alt="space" title="space" /></li>
+				</ul>
+			</div>
+
+			<div class="login-cadastro">
+				<div class="btn-login-cadastro">
+					<ul class="menu">
+						<li><a href="javascript:void(0);"><img
+								src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/menu/ja_sou_usuario.jpg" width="133"
+								height="32" alt="Ja sou usuario" class="btn_jasoucadastrado"
+								title="Ja sou usuario" /></a></li>
+						<li><a href="javascript:void(0);"><img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/menu/criar_conta.jpg"
+								width="123" height="32" alt="Criar conta"
+								class="btn-criar-conta" title="Criar conta" /></a></li>
+					</ul>
+				</div>
+				<div class="central-atendimento">
+					<div class="left btn-central">
+						<a href="https://www.bcash.com.br/central-de-atendimento.html"><img title="central de atendimento" alt="central de atendimento" src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site//central-atendimento.png"></a>
+						
+					</div>
+					<div>
+			            <a target="_blank" href="http://shopping.bcash.com.br/"><img width="23" height="24" title="Shopping Bcash" alt="Shopping Bcash" src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/redes/icon_sbcash.png" style="margin-left:2px;"></a>
+			            <a target="_blank" href="https://twitter.com/_bcash"><img width="23" height="24" title="twitter" alt="twitter" src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/redes/icon-twitter.jpg" style="margin-right:2px;"></a>
+			            <a target="_blank" href="http://www.facebook.com/Bcash.Oficial"><img width="23" height="24" title="facebook" alt="facebook" src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/redes/icon-face.jpg"></a>
+		            </div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>	<div id="page-home">
+<div class="setas-home-container">
+	<div class="setas-home">
+		<ul>
+			<li><img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/esq.png" width="38" height="38"
+				class="seta-esquerda" alt="seta" /></li>
+			<li><img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/dir.png" width="38" height="38"
+				class="seta-direita" alt="seta" /></li>
+		</ul>
+	</div>
+</div>
+<div id="client-arrow">
+	<span>arrow</span>
+</div>
+
+<div id="bg-pattern"></div>
+
+<div id="featured">	
+	<div id="feature-clients">
+		<ul>
+			<li id="client-1">
+				<div style="width: 100%; height: 435px;">
+					<div style="width: 900px; height: 435px; margin: 0 auto;">
+						<div class="anima-1 cont-banner" style="top: 130px;">
+						
+							<div class="texto-titulo-home-vermelho-oque-e">
+								<span style="font-size: 28px; line-height: 28px;">Pagamento
+									Digital</span><br /> <span
+									style="font-size: 44px; line-height: 44px;">agora é Bcash</span>
+							</div>
+							<div class="texto-titulo-home-oque-e" style="margin-top: 10px;">
+								A maneira mais rápida e segura<br />de comprar e vender pela
+								internet.
+							</div>
+							<div class="btn-home-conheca">
+								<a href="https://www.bcash.com.br/o-que-e-bcash.html"><img
+									src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/btn/conheca-agora.png" width="140"
+									height="42" alt="conheça agora" title="conheça agora" /></a>
+							</div>
+						
+						</div>
+					</div>
+				</div>
+			</li>
+			<li id="client-2">
+				<div style="width: 100%; height: 435px;">
+					<div style="width: 900px; height: 435px; margin: 0 auto;">
+						<div class="anima-2 cont-banner" style="top: 70px;">
+							<div class="texto-titulo-home">Compras na internet devem ser
+								assim:</div>
+							<div class="texto-titulo-home-vermelho">simples e seguras</div>
+							<div class="texto-conteudo-home">
+								Com uma conta Bcash você pode comprar nas lojas credenciadas com<br />
+								tranquilidade e o melhor, escolhendo como quer pagar: cartão de
+								crédito,<br /> boleto bancário, transferência on-line ou
+								carteira Bcash.<br />
+							</div>
+							<form name="form-crie-sua-conta-comprador" method="post" action="/cadastro-conta-comprador.html">
+								<div style="margin-top: 10px;">
+									<input name="nome" type="text" class="input-alpha" placeholder="Nome" />
+								</div>
+								<div>
+									<input name="email" type="text" class="input-alpha" placeholder="E-mail" />
+								</div>
+								<div class="btn-home-conheca" style="margin-top: 10px;">
+									<input type="image" src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/btn/crie-sua-conta.png"
+										width="135" height="42" title="crie sua conta" />
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+			</li>
+			<li id="client-3">
+				<div style="width: 100%; height: 435px;">
+					<div style="width: 900px; height: 435px; margin: 0 auto;">
+						<div class="anima-3 cont-banner" style="top: 70px;">
+							<div class="texto-titulo-home">Mais que um facilitador de
+								pagamentos:</div>
+							<div class="texto-titulo-home-vermelho-36">inteligência de varejo
+								completa</div>
+							<div class="texto-conteudo-home">
+								Ofereça diversos meios de pagamento e parcelamento para seus
+								clientes e ainda conte <br /> com diferentes serviços do Buscapé
+								Company para ajudar sua empresa a conquistar <br /> mais
+								clientes e realizar mais vendas.<br />
+							</div>
+							<form name="form-crie-sua-conta-vendedor" method="post" action="/cadastro-conta-vendedor.html">
+								<div style="margin-top: 10px;">
+									<input name="url" type="text" class="input-alpha" placeholder="Site" />
+								</div>
+								<div>
+									<input name="email" type="text" class="input-alpha" placeholder="E-mail" />
+								</div>
+								<div class="btn-home-conheca" style="margin-top: 10px;">
+									<input type="image" src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/btn/crie-sua-conta.png"
+										width="135" height="42" title="crie sua conta" /></a>
+								</div>
+							</form>
+						</div>
+					</div>
+				</div>
+			</li>
+			<li id="client-4">
+				<div style="width: 100%; height: 435px;">
+					<div style="width: 900px; height: 435px; margin: 0 auto;">
+						<div class="anima-4 cont-banner" style="top: 130px;">
+							<div class="texto-titulo-home">
+								Um conjunto de soluções financeiras<br />que se relaciona com as
+								empresas do
+							</div>
+							<div class="texto-titulo-home-vermelho" style="margin-top: 10px;">Buscapé
+								Company</div>
+							<div class="btn-home-conheca">
+								<a href="https://www.bcash.com.br/o-que-e-bcash.html"><img
+									src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/btn/conheca-agora.png" width="140"
+									height="42" alt="conheça agora" title="conheça agora" /></a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</li>
+		</ul>
+	</div>
+	<div>
+		<div id="feature-clients-controls" class="feature-clients-controls">
+			<ul>
+				<li class="space_li" style="width: 315px;">
+
+					<div id="control-1" class="control">
+						<div class="box_home um" id="control-1-box_home">
+							<div class="titulo_box_home">
+								<span class="cinza">o que é o</span>
+								<span class="vermelho">Bcash?</span>
+							</div>
+							<div class="texto_box_home">
+								Conheça melhor um dos mais completos e seguros meios de pagamento na internet.
+							</div>
+							<div class="vejamais">
+								<a href="https://www.bcash.com.br/o-que-e-bcash.html" class="vejamais" title="Vantagens de usar o meio de pagamento Bcash">veja mais</a>
+							</div>
+						</div>
+					</div>
+
+				</li>
+				<li class="space_li" style="width: 350px;">
+
+					<div id="control-2" class="control">
+						<div class="box_home dois" id="control-2-box_home">
+							<div class="titulo_box_home">
+								<span class="cinza">para</span>
+								<span class="vermelho">quem compra</span>
+							</div>
+							<div class="texto_box_home">
+								Descubra como o Bcash torna suas compras na internet mais simples e seguras.
+							</div>
+							<div class="vejamais">
+								<a href="https://www.bcash.com.br/para-quem-compra-pela-internet.html" class="vejamais" title="Para quem compra pela internet">veja mais</a>
+							</div>
+						</div>
+					</div>
+
+
+				</li>
+				<li style="width: 315px;">
+
+					<div id="control-3" class="control">
+						<div class="box_home tres" id="control-3-box_home">
+							<div class="titulo_box_home">
+								<span class="cinza">para</span> 
+								<span class="vermelho">quem vende</span>
+							</div>
+							<div class="texto_box_home">
+								Saiba como as soluções financeiras do Bcash podem ajudar a sua empresa a vender mais.
+							</div>
+							<div class="vejamais">
+								<a href="https://www.bcash.com.br/para-quem-vende-pela-internet.html" class="vejamais" title="Para quem vende pela internet">veja mais</a>
+							</div>
+						</div>
+					</div>
+
+				</li>
+			</ul>
+		</div>
+	</div>
+
+</div>
+
+<div
+	style="height: 100%; width: 100%; background: #000; position: relative;">
+
+</div>
+</div>	<div class="rodape">
+  <div class="cont-rodape">
+    <div class="logo-buscape"><a href="http://www.buscapecompany.com/pt/" title="Buscapé Company"><img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/rodape/logo-buscape.jpg" width="57" height="26" alt="Buscapé Company" title="Buscapé Company" /></a></div>
+	<div class="div-menu-rodape">
+    <ul class="menu rodapemenu">
+      <li><a href="http://www.buscape.com.br/" title="Buscapé" target="_blank">Buscapé</a></li>
+      <li><a href="https://www.fcontrol.com.br/" title="FControl" target="_blank">FControl</a></li>
+      <li><a href="http://www.bondfaro.com.br/" title="Bondfaro" target="_blank">Bondfaro</a></li>
+      <li><a href="http://www.saveme.com.br/" title="SaveMe" target="_blank">SaveMe</a></li>
+      <li><a href="http://www.ebit.com.br/" title="e-bit" target="_blank">e-bit</a></li>
+      <li><a href="http://www.quebarato.com.br/" title="QueBarato!" target="_blank">QueBarato!</a></li>
+      <li><a href="http://www.btarget.com.br/" title="Btarget" target="_blank">Btarget</a></li>
+      <li>
+      	<div class="box-link-politicadeprivacidade">
+      		<img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/rodape/politica.png" /><a href="https://www.bcash.com.br/politica-de-privacidade.html" title="Política de Privacidade" >Política de Privacidade &nbsp;&nbsp;&nbsp;&nbsp;|</a></div>
+      </li>
+    </ul>
+	</div>
+    <div class="para-desenvolvedores">
+    	<a href="https://www.bcash.com.br/integracao-bcash.html"><img src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/rodape/icon-desenvolvedores.jpg" width="21" height="17" alt="para desenvolvedores" title="para desenvolvedores" class="icondese"  />Bcash para desenvolvedores</a>
+    	<br /><h1>Bcash o melhor pagamento digital</h1>
+    </div>
+  </div>
+</div>
+	<script type="text/javascript">
+	var PORTAL_URL_PATH = 'https://www.bcash.com.br/site/',
+		APP_URL_PATH = 'https://www.bcash.com.br/',
+		PORTAL_JS_DIR = 'https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/js/site/',
+		PORTAL_IMG_DIR = 'https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/img/site/';
+</script>
+
+<script type="text/javascript" src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/js/site/jquery-1.7.1.min.js"></script>
+<script src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/js/site/jq_ui.js?1369326780" type="text/javascript"></script>
+<script src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/js/site/jquery.scrollTo-1.4.2-min.js" type="text/javascript"></script>
+<script src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/js/site/jquery.localscroll-1.2.7-min.js" type="text/javascript"></script>
+<script src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/js/site/jquery.serialScroll-1.2.2-min.js" type="text/javascript"></script>
+<script src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/js/site/jquery.maskedinput-1.3.min.js" type="text/javascript"></script>
+<script type="text/javascript" src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/js/site/fancy/jquery.mousewheel-3.0.4.pack.js"></script>
+<script type="text/javascript" src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/js/site/fancy/jquery.fancybox-1.3.4.pack.js"></script>
+<script type="text/javascript" src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/js/site/jquery-placeholder.min.js" ></script>
+<script type="text/javascript" src="https://a248.e.akamai.net/f/248/96284/12h/www.bcash.com.br/webroot/js/site/site.js?1369326780"></script>
+
+<div id="fb-root"></div>
+<script type="text/javascript">
+		window.fbAsyncInit = function() {
+					FB._https = true;
+					FB.init({
+				appId: '189076611161049',
+				cookie: true,
+				xfbml: true,
+				oauth: true,
+				channelUrl : 'https://www.bcash.com.br/ci_app/site/facebook_channel.html'
+			});
+		};
+	      
+		function FbLogin() {
+			FB.login(
+				function(response){
+					if(response.authResponse){ 
+						window.location='https://www.bcash.com.br/minha_conta/Auth/facebookCallback';
+					}
+				},
+				{scope: 'email,user_birthday'}
+			);
+		}
+
+		(function() {
+			var e = document.createElement('script');
+			e.async = true;
+			e.src = document.location.protocol + '//connect.facebook.net/en_US/all.js';
+			document.getElementById('fb-root').appendChild(e);
+		}());
+
+				
+</script>
+<script id="navegg" src="https://navdmp.com/bcash.js" type="text/javascript"></script>			<script type="text/javascript">
+	
+		var _gaq = _gaq || [];
+		_gaq.push(['_setAccount', 'UA-33322224-1']);
+		_gaq.push(['_setDomainName', '.bcash.com.br']);
+		_gaq.push(['_setAllowLinker', true]);
+		_gaq.push(['_trackPageview']);
+		_gaq.push(['_trackPageLoadTime']);
+		
+		(function() {
+			var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+			ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+			var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+		})();
+	
+	</script>
+	<!-- Google Code for Tag de remarketing -->
+<!-- Remarketing tags may not be associated with personally identifiable information or placed on pages related to sensitive categories. For instructions on adding this tag and more information on the above requirements, read the setup guide: google.com/ads/remarketingsetup -->
+<script type="text/javascript">
+/* <![CDATA[ */
+var google_conversion_id = 997874717;
+var google_conversion_label = "xBRjCJOl8QMQnbjp2wM";
+var google_custom_params = window.google_tag_params;
+var google_remarketing_only = true;
+/* ]]> */
+</script>
+<script type="text/javascript" src="//www.googleadservices.com/pagead/conversion.js">
+</script>
+<noscript>
+<div style="display:inline;">
+<img height="1" width="1" style="border-style:none;" alt="" src="//googleads.g.doubleclick.net/pagead/viewthroughconversion/997874717/?value=0&amp;label=xBRjCJOl8QMQnbjp2wM&amp;guid=ON&amp;script=0"/>
+</div>
+</noscript>	</body>
+
+</html>

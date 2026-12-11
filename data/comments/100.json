@@ -1,0 +1,35 @@
+{
+ "comments": [
+  {
+   "id": 567,
+   "author": "j. noronha",
+   "date": "2007-04-21T01:58:45-03:00",
+   "url": "http://www.ofimdavarzea.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Valeu Manoel, já te passei os dados por email. Agora eu viro mesmo um &#8220;Fashion Geek&#8221;, :-)</p>"
+  },
+  {
+   "id": 578,
+   "author": "Renata Fernandes",
+   "date": "2007-04-21T22:52:45-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Parabéns aos ganhadores, na segunda estarão sendo enviadas as camisetas, aposto que vcs vão virar fãs&#8230;heheh.</p>\n<p>bjs, Manoel, e boa sorte com seu blog que é mt bacana.</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 566,
+   "author": "Déjí  vu: como ganhar duas vezes na loteria - celsojunior.net",
+   "date": "2007-04-21T01:31:53-03:00",
+   "url": "http://www.celsojunior.net/blog/2007/04/21/deja-vu-como-ganhar-duas-vezes-na-loteria/"
+  },
+  {
+   "id": 695,
+   "author": "Atualizando a correspondência | O Fim da Várzea",
+   "date": "2007-04-28T16:10:49-03:00",
+   "url": "http://www.ofimdavarzea.com/2007/04/28/atualizando-a-correspondencia/"
+  }
+ ]
+}

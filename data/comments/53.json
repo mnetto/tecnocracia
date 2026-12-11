@@ -1,0 +1,56 @@
+{
+ "comments": [
+  {
+   "id": 194,
+   "author": "j. noronha",
+   "date": "2007-03-02T20:23:46-03:00",
+   "url": "http://www.ofimdavarzea.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>E tem gente que ainda cai naquela de enviar a senha e o login para um email do tipo <a href=\\\"mailto:[e-mail removido]\\\" rel=\\\"nofollow ugc\\\">[e-mail removido]</a>, para invadir msn alheio. hehehe&#8230;</p>"
+  },
+  {
+   "id": 204,
+   "author": "João",
+   "date": "2007-03-06T07:46:14-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Tem razão. E tomem muito cuidado porque eu cai nesta. E eu tenho sempre cuidado de não clicar em links dentro de emails. Mas na semana passada, após comprar no Mercado Livre e pagar pelo Mercado Pago, recebi um email me avisando que meu cadastro estava inabilitado. Como o email era identico ao  que normalmente se recebe do Mercado Livre e como eu estava no &#8220;clima&#8221; da compra, inadvertidamente cliquei e abriu uma pag. igual a no &#8220;Meu Mercado Livre&#8221; onde entrei com a senha. Recebi resposta de senha inválida e aí­ me flagrei e imediatamente desliguei o computador, mas já era tarde. Em algumas horas o pagamento foi autorizado para o vendedor e até comentário positivo foi colocado nas qualificações. Eu não fiz a qualificação, mas assim mesmo o Mercado Livre após analisar minha queixa, disse que meu cadastro não foi invadido. E nem precisava, pois com minha senha roubada, fizeram o que quizeram.</p>"
+  },
+  {
+   "id": 325,
+   "author": "Ricardo",
+   "date": "2007-04-01T00:22:40-03:00",
+   "url": "http://www.infotecblog.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Qualquer mensagem que chega por e-mail a respeito de senha ou informações pessoais, já deve-se desconfiar. Outra coisa são as famosas mensagens que chegam dizendo para você que pegaram sua namorada com outro ou que há um cartão com mensagens e outras baboseiras e pedem para clicar no link para ver essas coisas.</p>\n<p>É ví­rus, trojan, spywares entre outras desgraças do mundo da informática.</p>\n<p>Excelente artigo!</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 257,
+   "author": "Seriguela » Blog Archive » Senhas do Orkut ? Invadir MSN ?",
+   "date": "2007-03-22T15:37:15-03:00",
+   "url": "http://www.seriguela.com/senhas-do-orkut-invadir-msn/"
+  },
+  {
+   "id": 316,
+   "author": "Para-quedista não lê : resultado de um experimento » Tecnocracia",
+   "date": "2007-03-29T22:37:51-03:00",
+   "url": "http://tecnocracia.com.br/80/para-quedista-no-l-resultado-de-um-experimento/"
+  },
+  {
+   "id": 12643,
+   "author": "Visitantes e leitores da Google, sejam bem vindos » Tecnocracia : Estado Tecnológico",
+   "date": "2008-11-22T20:33:23-03:00",
+   "url": "http://tecnocracia.com.br/arquivos/visitantes-e-leitores-da-google-sejam-bem-vindos"
+  },
+  {
+   "id": 12739,
+   "author": "Kiboa » Roubo de senha no orkut, invadir msn e outras besteiras",
+   "date": "2008-11-26T16:01:19-03:00",
+   "url": "http://kiboa.com.br/2008/11/26/roubo-de-senha-no-orkut-invadir-msn-e-outras-besteiras/"
+  }
+ ]
+}

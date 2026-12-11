@@ -1,0 +1,127 @@
+{
+ "comments": [
+  {
+   "id": 32,
+   "author": "Pierre",
+   "date": "2006-12-11T17:12:36-03:00",
+   "url": "http://www.facilitaja.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Boa tarde,</p>\n<p>tenho uma empresa no Rio de Janeiro que tem site que vai vender serviços eletronicos por download (artigos em formato word) em setembro 2007.<br />\nQueria saber como posso emitir as notas fiscais hoje em dia?<br />\nSera que tem empresas especializadas em sistemas de emissão de NF para pequenas empresas (1000 NF por mês)?<br />\nSera que ja posso beneficiar do NF-e?<br />\nO processo de emissão da NF-E é rapido (o cliente vai esperar quanto tempo para receber por email)? </p>\n<p>Obrigado pela sua ajuda.<br />\nAbraços<br />\nPierre</p>"
+  },
+  {
+   "id": 45,
+   "author": "Fábio Telles Rodriguez",
+   "date": "2006-12-15T17:04:58-03:00",
+   "url": "http://www.midstorm.org/~telles",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Excelente artigo e excelente iniciativa&#8230; em São Paulo isto já está gerando bastante barulho. Acho que em breve muitas empresas vão pressionar o governo para ampliar a sua aplicação. Um problema que vejo é a lentidão na adoção da certificação eletrônica no paí­s.</p>\n<p>[]s</p>"
+  },
+  {
+   "id": 59,
+   "author": "Qto",
+   "date": "2006-12-22T18:21:11-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>A NFe é realmente uma coisa muito interessante, mas muito complexa, quebrei a cabeça para entender o funcionamento e criar um XML válido.<br />\nAntes de desistir resolvi procurar na net e encontrei um activex que gera a NFe, gerencia os certificados e imprime o DANFE. Fiz tudo em uma tarde. A impressão do DANFE é feita com uma linha de comando só.<br />\nSó não pude testar porque a Secretaria da Fazenda não tem ambiente de testes, mas no site do nfeexpress têm uma ambiente de testes que funciona bem.<br />\nSe acharem interessante vejam em <a href=\\\"http://www.nfeexpress.com.bo\\\" rel=\\\"nofollow ugc\\\">http://www.nfeexpress.com.bo</a></p>"
+  },
+  {
+   "id": 87,
+   "author": "Rogério Leite",
+   "date": "2007-01-12T10:15:05-03:00",
+   "url": "http://www.rl.eti.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Eu aplaudo a idéia de economizar papel.  Ainda vamos nos martirizar pelo tanto de poluição e destruição que o computador causou com a farra da facilidade de imprimir tudo quanto é besteira. Mas tenho uma dúvida. Vc gera uma NF normal, no papel, 3, 4, ou 5 vias.  Entrega, roda, distribuia a nota por ai, contador, fazenda, arquivo morto, etc.  É um papel. Ele gera outros papeis, DCTF, DACON, IRPJ, DMS, mais impressões, arquivo na empresa, impresso. E com tudo isto, ainda temos problemas de SEGURANÇA. De informações que se perdem.  Note que estou falando do dia a dia de uma empresa grande. De dezenas de notas emitidas por dia.  O que impede que depois de 2 ou 3 anos a Fazenda venha até a sua empresa e cobre algo que vc pagou mas deixou sempre em arquivo eletrônico.  Os antigos CDÂ´sÂ´[DEUS É MAIS!..ANTIGOS CDÂ´S] foram vendidos o iní­cio com vida util de 100 anos.  Hoje, já temos 5 anos e se você guardar direito. As empresas no começo podem acreditar no eletronico. Mas acredito que mesmo assim, os ESCALDADOS vão imprimir cópia de tudo. Ou, em resumo, as empresas continuarão gastando tinta e papel, muito papel.</p>"
+  },
+  {
+   "id": 98,
+   "author": "Hugo Ramos",
+   "date": "2007-01-17T22:42:26-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Essa idéia da emissão de nota fiscal eletrônica é muito interessante. As 19 empresas que inicialmente participaram do piloto do NF-e aprovaram o projeto, tendo vários benefí­cios dentre eles: 1) A diminuição da emissão de papel ; 2) Menor Custo com armazenamento e logistica. O projeto é sucesso total, parabéns pela iniciativa da Sefaz dos Estados de Goiás, Rio Grande do Sul, São Paulo, Bahia, Maranhão, Santa Catarina.</p>\n<p>Hugo Ramos<br />\nConsultor de Tecnologia<br />\nOObj Consultoria<br />\nSolução para NF-e.</p>"
+  },
+  {
+   "id": 2974,
+   "author": "Ana kalina",
+   "date": "2007-08-20T21:59:25-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Estou fazendo minha monografia de final de curso sobre a História da nota fiscal e ela finaliza com a nota fiscal eletrônica, se alguém souber de artigos atuais sobre o assunto, por favor me enviem.</p>\n<p>Atenciosamente</p>\n<p>Ana kalina</p>"
+  },
+  {
+   "id": 3953,
+   "author": "Sérgio Castilho",
+   "date": "2007-10-04T09:30:28-03:00",
+   "url": "http://www.hcsnet.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Sou sócio de uma microempresa no RJ e gostaria de usar NF-e. Tentei entrar no forum para pegar mais informações, mas existem milhões de spams e acho impossí­vel postar algo que será lido (recomendo atualizar o PHP-BB).<br />\nAbraço,<br />\nSérgio Castilho</p>"
+  },
+  {
+   "id": 8955,
+   "author": "MARCIA",
+   "date": "2008-05-30T00:22:26-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Gostaria de saber o e-mail da Ana Kalina 20 de Agosto de 2007, pois estou fazendo minha monografia sobre o mesmo assunto da dela.<br />\nGostaria de trocar algumas idéias com ela.<br />\nDesde já conto com a colaboração de vocês em poder me enviar o e-mail dela.</p>\n<p>        Obrigada.<br />\n                    Marcia.</p>"
+  },
+  {
+   "id": 9330,
+   "author": "sergio loja",
+   "date": "2008-07-04T18:49:40-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>tenho uma distribuidora de remedios, que só vende para consumidor final, ex. HOSPITAIS, particulares, nao vendo para comercio, e nao tenho condicoes de manter em minha firma que é uma micro empresa pessoas que tenhao entendimento para usar esse sistema, estou pensando em mudar a atividade para varejo, caso contrario terei que fechar, pois só trabalho com dois funcionarios.</p>"
+  },
+  {
+   "id": 20466,
+   "author": "mauricio de lucas xavier",
+   "date": "2009-08-17T14:57:24-03:00",
+   "parent": 9330,
+   "source": "wordpress",
+   "html": "<p>Gostaria de saber se as empresas optantes pelo simples minas, simples nacional, micro ou médias estão obrigadas a emissão da NFe?</p>"
+  },
+  {
+   "id": 22527,
+   "author": "Sidnei Tavares",
+   "date": "2009-11-16T18:04:34-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Por favor, me enviem com urgência algo sobre a origem da nota fiscal, relatos, websites, entre outros, muito obrigado!</p>"
+  },
+  {
+   "id": 22554,
+   "author": "Cesar",
+   "date": "2009-11-18T15:18:18-03:00",
+   "url": "http://www.nfe.net.br",
+   "parent": 22527,
+   "source": "wordpress",
+   "html": "<p>Oi Sidnei.</p>\n<p>Você encontra todas essas informações no site <a href=\\\"http://www.nfe.net.br\\\" rel=\\\"nofollow ugc\\\">http://www.nfe.net.br</a></p>\n<p>Abraços,</p>\n<p>Cesar</p>"
+  },
+  {
+   "id": 39416,
+   "author": "000",
+   "date": "2011-08-23T16:56:33-03:00",
+   "parent": 9330,
+   "source": "wordpress",
+   "html": "<p>@sergio loja,  vagabyndo</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 34,
+   "author": "fechaTAG » Tecnocracia",
+   "date": "2006-12-12T11:40:49-03:00",
+   "url": "http://blog.elcio.com.br/?p=3192"
+  },
+  {
+   "id": 4393,
+   "author": "fechaTag » Tecnocracia - XML, XHTML, CSS, Tableless, Desenvolvimento Web, Python, Linux",
+   "date": "2007-10-28T19:01:44-02:00",
+   "url": "http://blog.elcio.com.br/tecnocracia/"
+  }
+ ]
+}

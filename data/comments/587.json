@@ -1,0 +1,30 @@
+{
+ "comments": [
+  {
+   "id": 16170,
+   "author": "Tiago Bugarin",
+   "date": "2009-03-15T00:47:45-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Eu tava online. Se tivesse perguntado eu tinha dito. Não, deve ter tuitado :P (tem algum software para twitter que use uma tuita como í­cone?)</p>\n<p>Pra quem não sabe e tem preguiça de procurar saber o MacFuse é baseado no FUSE (File-system in USEr space) do &#8220;mundinho&#8221; Linux.</p>\n<p>E só pra deixar sabendo (porque eu sou chato :P ) não é obrigatório. É possí­vel simplesmente fechar a janela do instalador quando ele lhe propõe reiniciar a máquina. Como o OS X consegue carregar dinâmicamente os kext (extensões de kernel. não sabe o que é kernel, tá de mais, vai pesquisar!)</p>\n<p>Uso o MacFuse a muito tempo e sempre sigo uma rotina de instalação/atualização que nunca me dá problemas.<br />\n1. desconectar qualquer dispositivo externo que use o MacFuse. (não tenho nenhum disco NTFS sempre plugado mas rotina serve pra isso, pra não esquecer!)<br />\n2. atualizar<br />\n3. reconectar eventuais discos desplugados<br />\n4. profit</p>"
+  },
+  {
+   "id": 16171,
+   "author": "Tiago Bugarin",
+   "date": "2009-03-15T00:52:42-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>OT &#8211; A propósito, tem algum script aqui nessa página que faz com que o Safari 4 beta no meu iMac G4 velho de guerra fique se arrastando até que exibe uma tela que permite parar de executar javascripts nessa aba.<br />\nSó pra saber, uso Gmail e Google Reader e vários outros sites carregados de javascript diariamente e só aqui tenho tido problemas.</p>"
+  },
+  {
+   "id": 16735,
+   "author": "Mammoth",
+   "date": "2009-04-11T01:21:57-03:00",
+   "url": "http://blogs.abril.com.br/mammoth",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Manoel outra boa opção é usar o NTFS for Mac (<a href=\\\"http://www.paragon-software.com/home/ntfs-mac/\\\" rel=\\\"nofollow ugc\\\">http://www.paragon-software.com/home/ntfs-mac/</a>), que eu uso perfeitamente pois ainda tenho um note rodando Windows, a cada versão nova ele fica melhor, problema sanado e sem maiores transtornos.</p>\n<p>Abs</p>"
+  }
+ ],
+ "mentions": []
+}

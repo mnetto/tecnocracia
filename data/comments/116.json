@@ -1,0 +1,50 @@
+{
+ "comments": [
+  {
+   "id": 1161,
+   "author": "Rangel",
+   "date": "2007-05-25T14:31:21-03:00",
+   "url": "http://www.hrangel.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Acho que ainda falta muito para chegarmos num nova metodologia aplicavel para combatermos spams e outros males de email.  Mas é sempre bom saber que pelo menos alguem esta procurando essa melhora por mais que nao seja ainda uma versao ideal.</p>\n<p>Abs</p>"
+  },
+  {
+   "id": 1166,
+   "author": "VitorGGA",
+   "date": "2007-05-25T17:29:19-03:00",
+   "url": "http://www.vitorgga.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Nem tudo é fácil assim &#8220;obrigar todo mundo&#8221;, até porque pra coisa funcionar precisa ser bem discutida.<br />\nEu gostaria de saber como funcionaria ao exato, porque por exemplo, vai que usaram a porra do meu smtp uhuhh pra enviar spam, ai o meu smtp vai pro saco hhhuu, e agora, não fui eu, eu fui bloqueado, como faço pra recuperar &#8220;minha liberdade&#8221; pra enviar e-mail?<br />\nSupomos que tenha lá um formulário lindissimo de &#8220;Se explique:&#8221; ai eu explico porque, e tals, tudo bonitinho, noix tamu ferrado, porque pra começar vai ser em ingles, voh ter que aprender ingles na marra e depois, imagina, 1.000 de &#8220;se explique&#8221; por dia, vai demorar meses pro meu smtp voltar ser liberado denovo uhuhuu, o trein é loko&#8230;</p>"
+  },
+  {
+   "id": 1167,
+   "author": "Manoel Netto",
+   "date": "2007-05-25T18:16:19-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Bem dito, <b>Rangel</b>. Tomara que algo vire logo padrão.</p>\n<p>Na verdade, <b>Vitor</b>, o procedimento já existe em diversos servidores que adotam, por exemplo, o SPF. Existem regras a serem seguidas e a principal delas é deixa o SMTP fechado e com autenticação. Se um usuário seu fizer SPAM, você terá que baní­-lo do seu sistema para que adquira o mí­nimo de respaldo na rede. Você é responsável pelos atos de seus usuários autenticados e tem que impedir outros de utilizarem seus serviços. É assim que funciona.</p>\n<p>Quanto ao formulário de &#8220;se explique&#8221;, quem terá que fazê-lo é o administrador do servidor (do domí­nio, no caso do DKIM) e inglês no mundo da informática é algo obrigatório, não tem pra onde correr. É como &#8220;estar no Google&#8221; para a sobrevivência de um site.</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 1176,
+   "author": "Alexandre Fugita",
+   "date": "2007-05-27T22:36:04-03:00",
+   "url": "http://www.techbits.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá Manoel!</p>\n<p>Eu sou da teoria de que white list ou black list não funcionam. O melhor mesmo é usar da inteligência artificial para entender padrões e classificar o que é spam ou o que é mensagem verdadeira. Nós humanos, quando batemos o olho em spam nem precisamos abrir a mensagem pra saber a sua natureza. Seria ótimo se um computador tivesse essa caracterí­stica também. Mas lista proibida e liberada não dá certo.</p>\n<p>Abraços!</p>"
+  },
+  {
+   "id": 1193,
+   "author": "VitorGGA",
+   "date": "2007-05-28T16:38:32-03:00",
+   "url": "http://www.vitorgga.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Vlw Manoel, deu pra entender, mesmo assim, é complicado&#8230;<br />\nÉ como dizemos por aki, &#8220;o trein é bunitoooo, mas é pirigosoooooooooo&#8221;</p>"
+  }
+ ],
+ "mentions": []
+}

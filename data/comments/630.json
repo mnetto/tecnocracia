@@ -1,0 +1,572 @@
+{
+ "comments": [
+  {
+   "id": 17812,
+   "author": "Junior",
+   "date": "2009-05-24T22:56:46-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Não estou conseguindo abrir o arquivo .zip, parece que está corrompido.</p>"
+  },
+  {
+   "id": 17840,
+   "author": "klaudin",
+   "date": "2009-05-25T15:49:04-03:00",
+   "url": "http://euqueru.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Bão bão!! era a peça que faltava, eu tinha parado de usar o<br />\ntwitterfeed.com por conta do migre.me =D</p>"
+  },
+  {
+   "id": 17845,
+   "author": "Junior",
+   "date": "2009-05-25T17:27:55-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Retificando meu comentário acima, o arquivo já está OK. Valeu!!!</p>"
+  },
+  {
+   "id": 17862,
+   "author": "Lucia Freitas",
+   "date": "2009-05-26T01:05:43-03:00",
+   "url": "http://www.ladybugbrazil.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>OBA! Netto de volta í  roda&#8230; adorei.<br />\nsugestão: na proxima versão inclui o twitt this pros nossos leitores.<br />\nParabéns.</p>"
+  },
+  {
+   "id": 17880,
+   "author": "klaudin",
+   "date": "2009-05-26T10:40:21-03:00",
+   "url": "http://euqueru.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Ele anda mandando posts agendados como publicados =(</p>"
+  },
+  {
+   "id": 17884,
+   "author": "Gustavo Pires",
+   "date": "2009-05-26T13:17:40-03:00",
+   "url": "http://www.tech42.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Muito boa a idéia, eu gostaria muito mesmo de usar, mas pelo jeito esse plugin não funciona se o post vier do plugin do firefox: &#8220;wordpress post&#8221;.</p>\n<p>Se alguém tiver idéia de qual é o problema por favor me ajude..</p>"
+  },
+  {
+   "id": 17905,
+   "author": "Ricardo Oliveira",
+   "date": "2009-05-26T23:19:32-03:00",
+   "url": "http://www.diversita.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá,</p>\n<p>primeiro queria parabenizar pela iniciativa. Plugin muito útil e funcional. Só que testando, acabei encontrando uma bronca: ele tem postado no Twitter posts programados. Ou seja: eu programo o post para amanhã pela manhã ele solta logo no Twitter. Faça o teste vc tbm pra ver&#8230;</p>\n<p>abraço&#8217;s</p>"
+  },
+  {
+   "id": 17989,
+   "author": "Emerson",
+   "date": "2009-05-28T22:29:52-03:00",
+   "url": "http://www.artezanalnet.com.br/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Ótima dica, assim fica tudo automático e bem menos trabalhoso atualizar!!!</p>"
+  },
+  {
+   "id": 18212,
+   "author": "Tony Mokan",
+   "date": "2009-06-02T15:58:28-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Opa&#8230; Tem como ele publica um endereço padrão no Twiter?? Um fixo.</p>"
+  },
+  {
+   "id": 18256,
+   "author": "Manoel Netto",
+   "date": "2009-06-03T16:25:21-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 17905,
+   "source": "wordpress",
+   "html": "<p>@Ricardo,<br />\nValeu o alerta. Só agora consegui arrumar o script e ele não faz mais isso. O Twitt só é enviado após a publicação do post.<br />\nAbraço</p>"
+  },
+  {
+   "id": 18257,
+   "author": "Manoel Netto",
+   "date": "2009-06-03T16:26:27-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 17884,
+   "source": "wordpress",
+   "html": "<p>@Gustavo,<br />\nFiz uma atualização no plugin e não tive tempo de testar essa funcionalidade. Você poderia testá-la por favor? Basta baixar a atualização e enviar para o mesmo local em seu servidor.<br />\nAbraço</p>"
+  },
+  {
+   "id": 18258,
+   "author": "Manoel Netto",
+   "date": "2009-06-03T16:27:07-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 17880,
+   "source": "wordpress",
+   "html": "<p>@Klaudin,<br />\nFiz um update no plugin para corrigir isso. Baixa de novo e reinstala, por favor.<br />\nAbraço</p>"
+  },
+  {
+   "id": 18259,
+   "author": "Manoel Netto",
+   "date": "2009-06-03T16:27:48-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 17862,
+   "source": "wordpress",
+   "html": "<p>@Lucia,<br />\nJá estou trabalhando numa versão para adicionar um &#8220;botão Twuittaí­&#8221;. Valeu a dica ;-)<br />\nBeijo</p>"
+  },
+  {
+   "id": 18392,
+   "author": "Ricardo Oliveira",
+   "date": "2009-06-10T00:50:53-03:00",
+   "url": "http://www.diversita.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Valeu, @Manoel. Vou testar! Se tiver mais algum problema venho avisar ; )</p>"
+  },
+  {
+   "id": 18401,
+   "author": "klaudin",
+   "date": "2009-06-10T09:31:07-03:00",
+   "url": "http://euqueru.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>@Manoel agora ta mandando twittadas duplicadas =(</p>"
+  },
+  {
+   "id": 18829,
+   "author": "Animus",
+   "date": "2009-06-21T22:45:28-03:00",
+   "url": "http://www.guardatreco.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Não consegui configurar. Mandei para o host, ativei mas não sei onde configurar nem colocar login e senha.</p>\n<p>Alguem pode me ajudar?? vblwss</p>"
+  },
+  {
+   "id": 18830,
+   "author": "Guto",
+   "date": "2009-06-21T23:04:12-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Como que tira o -&gt; que vem antes do Link?</p>"
+  },
+  {
+   "id": 18863,
+   "author": "Giancarlo Zer0",
+   "date": "2009-06-22T19:08:19-03:00",
+   "url": "http://www.notazero.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Cara, muito bom esse plugin. Era tudo o que eu precisava mesmo, um plugin que fizesse links curtos com o Migre.me.</p>\n<p>Só tem um probleminha que eu percebi, que foi uma twittada duplicada quando publiquei um post de testes em meu blog. Apaguei os twits, republiquei o post e o problema não aconteceu mais.</p>\n<p>Meus parabens por esse trabalho. Mandou muito bem! Vou acompanhar seu trabalho e aguardar os updates. :)</p>"
+  },
+  {
+   "id": 18896,
+   "author": "Bruno Cobbi",
+   "date": "2009-06-23T13:42:01-03:00",
+   "url": "http://d3system.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá,</p>\n<p>Alguma outra variáve disponí­vel além de #title#? Quem sabe o nome do autor da postagem ou da categoria?</p>"
+  },
+  {
+   "id": 18933,
+   "author": "Vladymi",
+   "date": "2009-06-24T10:08:22-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Fala querido, muito bom o tuto mas estou tendo problema com o arquivo, fiz todo o procedimento inclusive a instalação, porém na hora que publico um post ele me dá um erro de codigo na linha 13 da página plugins/twittai/twittai.php on line 13, poderia me dá uma mãozinha nisso ai?</p>\n<p>No mais, obrigado pela atenção.</p>"
+  },
+  {
+   "id": 18934,
+   "author": "Vladymi",
+   "date": "2009-06-24T10:10:51-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>ah só para esclarecer.. estou usando a versão 2.8 do WP&#8230; tem problema?</p>"
+  },
+  {
+   "id": 19025,
+   "author": "matheus marmentini",
+   "date": "2009-06-26T09:42:04-03:00",
+   "url": "http://www.ircoffe.com",
+   "parent": 18933,
+   "source": "wordpress",
+   "html": "<p>voce conseguiu resolver o problema do twittai???<br />\nestou como  mesmo problema<br />\nobrigado</p>"
+  },
+  {
+   "id": 19050,
+   "author": "Marcio",
+   "date": "2009-06-27T00:04:18-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Estou com o mesmo problema do Vladymi<br />\nAlguem ja conseguiu resolver?</p>"
+  },
+  {
+   "id": 19094,
+   "author": "Andre Noel",
+   "date": "2009-06-28T01:17:57-03:00",
+   "url": "http://andrenoel.com.br/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Rapaz, muito bom!</p>\n<p>Mas estou com o mesmo problema do Giancarlo, mas o meu continua gerando tweets duplicados. Cria dois links diferentes no migre.me, um pra cada tweet.</p>\n<p>Abraços.</p>"
+  },
+  {
+   "id": 19404,
+   "author": "Anderson",
+   "date": "2009-07-07T11:41:55-03:00",
+   "url": "http://toscochanchada.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Ótimo plugin mas estou passando por um probleminha e não sei se tem a ver com o wp 2.8.<br />\nQuando dou um &#8220;preview&#8221; no post ele já manda o link pro twitter como se o post fosse publicado.<br />\nOnde estou errando?</p>"
+  },
+  {
+   "id": 19414,
+   "author": "Giancarlo Zer0",
+   "date": "2009-07-07T19:20:56-03:00",
+   "url": "http://www.notazero.com.br",
+   "parent": 19094,
+   "source": "wordpress",
+   "html": "<p>Eu achava que tinha resolvido o problema, mas ele voltou a acontecer no meu blog também. Quase sempre que vou postar algo novo o plugin gera o twit repetido.</p>\n<p>Ainda utilizo o Twittaí­ e andei observando: Creio que o problema aconteça quando a gente salva o post como rascunho. Depois, quando vamos publicá-lo, o plugin gera os links no Twitter tanto do momento em que salvamos o rascunho, quanto o do momento em que é publicado o post (mesmo que desmarquemos a opção de publicar notificação de rascunho no Twitter).</p>\n<p>Espero que esse meu relato seja util para o desenvolvedor reparar esse problema. Gostei muito desse plugin, pois é o unico que eu conheço que usa o Migre.me e não queria deixar de usá-lo.</p>"
+  },
+  {
+   "id": 19541,
+   "author": "Giancarlo Zer0",
+   "date": "2009-07-10T14:41:24-03:00",
+   "url": "http://www.notazero.com.br",
+   "parent": 19094,
+   "source": "wordpress",
+   "html": "<p>Infelizmente não consegui resolver, Andre. O problema da duplicação de Twits continua.</p>\n<p>Bom, gostei muito deste plugin e vou aguardar uma nova versão com esse probleminha reoslvido. :)</p>"
+  },
+  {
+   "id": 19749,
+   "author": "Fagner Souza",
+   "date": "2009-07-15T01:18:16-03:00",
+   "url": "http://nutricy.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Muito bom o plugin. Mas também está gerando tweets duplicados.</p>\n<p>valeu</p>"
+  },
+  {
+   "id": 19865,
+   "author": "Manoel Netto",
+   "date": "2009-07-19T20:05:13-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Guys,</p>\n<p>Finalmente joguei a preguiça de lado e subi a correção do plugin. Obrigado por todos os comentários e e-mails com o problema da duplicação. Se encontrarem mais alguma coisa, por favor, me comuniquem.</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 19867,
+   "author": "Manoel Netto",
+   "date": "2009-07-19T20:16:53-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 18934,
+   "source": "wordpress",
+   "html": "<p>Vladymi,</p>\n<p>Todos os meus blogs já foram atualizados e em nenhum deles esse erro apareceu. A linha 13 do plugin é a inicialização do cURL, utilizado para efetuar a transação com o Twitter. Seu hosting não deve ter dado permissão ao cURL. Abre um chamado com eles.</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 19868,
+   "author": "Manoel Netto",
+   "date": "2009-07-19T20:17:18-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 19050,
+   "source": "wordpress",
+   "html": "<p>Marcio,</p>\n<p>Verifique com o seu provedor se o acesso ao cURL está habilitado.</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 19869,
+   "author": "Manoel Netto",
+   "date": "2009-07-19T20:18:17-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 19025,
+   "source": "wordpress",
+   "html": "<p>Matheus,</p>\n<p>Se o seu problema for também o erro na linha 13, verifique com seu provedor o acesso ao cURL pelo PHP. É provável que esteja desabilitado.</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 20477,
+   "author": "Bruno",
+   "date": "2009-08-18T20:55:58-03:00",
+   "url": "http://pushtheredbutton.wordpress.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Não tem como utilizar o plugin no próprio wordpress, né?<br />\nEu não tenho nenhum servidor pra subir o plugin.</p>\n<p>Abs</p>"
+  },
+  {
+   "id": 20742,
+   "author": "Ricardo Oliveira",
+   "date": "2009-09-04T15:16:13-03:00",
+   "url": "http://www.diversita.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Amigo, estou voltando para repassar + feedback sobre o plugin. Detectei agora há pouco que ele manda pra o Twitter tbm novas páginas, opção que não está escolhida nas configurações&#8230;isso não é bom =)</p>\n<p>Segunda coisa, o Fábio Bracht do Continue pediu pra avisar que ele dá erro quando se insere o caractere &#8220;&amp;&#8221;.</p>\n<p>Terceiro: quando coloca aspas num tí­tulo ele põe assim: &#8220;Palavra&#8221; com as barras&#8230;sem sentido. Dá uma checada.</p>\n<p>Quando sair novidade, me avisa, blz? <a href=\\\"mailto:[e-mail removido]\\\" rel=\\\"nofollow ugc\\\">[e-mail removido]</a> ou @diversita</p>\n<p>abraço&#8217;s</p>"
+  },
+  {
+   "id": 20757,
+   "author": "Manoel Netto",
+   "date": "2009-09-04T23:59:57-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 20742,
+   "source": "wordpress",
+   "html": "<p>Ricardo,</p>\n<p>Obrigado por seu retorno. Vou considerar suas observações na próxima versão que liberar.</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 20761,
+   "author": "Maxwel Leite",
+   "date": "2009-09-05T11:10:52-03:00",
+   "url": "http://maxwelleite.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Queria perguntar se tem como colocar ele no diretório official de plugins do Wordpress?</p>\n<p>E obrigado pelo plugin. É super!</p>"
+  },
+  {
+   "id": 20762,
+   "author": "Manoel Netto",
+   "date": "2009-09-05T11:48:08-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 20761,
+   "source": "wordpress",
+   "html": "<p>Oi Maxwel,</p>\n<p>Obrigado. Estou preparando uma nova versão dele, com umas funcionalidades um pouquinho mais interessantes e planejo colocar no diretório. Valeu a dica.</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 21066,
+   "author": "Raphael Melo",
+   "date": "2009-09-26T14:15:25-03:00",
+   "url": "http://www.ejnsbrasil.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Foi lindo isso! Funcionou perfeitamente! Muito obrigado&#8230;</p>"
+  },
+  {
+   "id": 21192,
+   "author": "Leandro Bassili",
+   "date": "2009-10-04T18:07:11-03:00",
+   "url": "http://www.smileepg.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Tem como fazer ocm que apareça o link no twitter igual a url do meu site, ou é sempre o tiny ou migre?</p>\n<p>Mto obrigado e parabéns!</p>"
+  },
+  {
+   "id": 21320,
+   "author": "F3rn4nd0",
+   "date": "2009-10-14T20:10:38-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Vei, tem como dar uma previsão pra sair a versão final ?</p>\n<p>Abraços</p>"
+  },
+  {
+   "id": 21466,
+   "author": "Eduardo Fernando",
+   "date": "2009-10-23T16:01:20-03:00",
+   "url": "http://www.allseries.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Nossa adorei este plugin agora não preciso entrar toda hora no twitter para falar das atualizações.</p>"
+  },
+  {
+   "id": 23170,
+   "author": "Túlio Medeiros",
+   "date": "2009-12-13T14:16:41-03:00",
+   "url": "http://www.vinateve.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá Manoel,</p>\n<p>Parabéns pelo plugin, é o melhor que encontramos até hoje para integrar o Wordpress ao Twitter.<br />\nNós utilizamos o Twittaí­ no @ViNaTevê, site relacionado í  televisão.<br />\nPorém estamos com um probleminha quanto ao tí­tulo de algumas palavras que recebem o apóstrofo. Por exemplo no tí­tulo desta notí­cia:</p>\n<p>\\\\Os Caras de Pau\\\\ estreia com boa audiência</p>\n<p>No Twitter aparece com duas barras inversas .</p>\n<p>&#8217;Os Caras de Pau&#8217; estreia com boa audiência</p>\n<p>O que pode ser?</p>"
+  },
+  {
+   "id": 23924,
+   "author": "signorini klerk",
+   "date": "2010-01-20T00:32:23-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Sim o plugin, é muito bom para falar era o que realmente estava procurando, queria agradecer pelo bom, trabalho e agora é só ajusta e configura de acordo com as necessidades. Parabens</p>"
+  },
+  {
+   "id": 24319,
+   "author": "Giancarlo Zer0",
+   "date": "2010-02-06T11:52:13-03:00",
+   "url": "http://www.notazero.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá. Voltando aqui pra mais uma vez elogiar o seu plugin Twittaí­, que ficou ainda melhor desde a última vez que usei. Parabéns.</p>\n<p>Gostaria apenas de dizer que ainda tenho um problema com ele: infelizmente o Twittaí­ não está publicando posts agendados. Somente quando eu escrevo um post e publico imediatamente ele funciona direitinho, mas quando eu agendo o post, na hora de publicar ele não publica direito. Só publica uma mensagem: &#8220;Novo post: 1-&#8220;. Eu acabo tendo que apagar o post e reescrevê-lo pra ele poder publicar corretamente.</p>\n<p>Poderia verificar esse probleminha, meu caro? Grande abraço e sucesso!</p>"
+  },
+  {
+   "id": 25126,
+   "author": "Lucas",
+   "date": "2010-03-12T00:49:02-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Tem como além de postar o nome da postagem no Twitter, também postar uma parte da descrição do post?</p>\n<p>Obrigado</p>"
+  },
+  {
+   "id": 25384,
+   "author": "Manoel Netto",
+   "date": "2010-03-21T22:38:53-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 25126,
+   "source": "wordpress",
+   "html": "<p>Lucas, estou trabalhando em algumas atualizações para o plugin, mas vai demorar um pouco.<br />\nAbs</p>"
+  },
+  {
+   "id": 25557,
+   "author": "Erik",
+   "date": "2010-04-01T13:35:21-03:00",
+   "url": "http://www.publicitariovirtual.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Instalei o Twittai, mas ianda está duplicando&#8230; cada mensagem que eu posto geram 3 no twitter cada uma com uma URL diferente&#8230; tem idéia de como resolver isso&#8230;</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 27336,
+   "author": "Ivanberg Moreira",
+   "date": "2010-07-31T16:40:55-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Ops&#8230;</p>\n<p>Olah!<br />\nO Twittaí­ não está funcionando legal na Versão 3.0.1 do WordPress&#8230; alguma atualização do plugin para esta versão?!?</p>\n<p>Teh+</p>"
+  },
+  {
+   "id": 27716,
+   "author": "Jônata Marcelino",
+   "date": "2010-08-28T11:21:43-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Amigo&#8230; Gostaria de saber se a versão corrigida já esta pronta para ser baixada, pois estou apostando muito nele, vai ser muito útil para os blogueiros assim como eu, obrigado!</p>"
+  },
+  {
+   "id": 27865,
+   "author": "Pedruh",
+   "date": "2010-09-08T22:47:42-03:00",
+   "url": "http://frutoproibido.org/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Infelizmente o plugin tb não está funcionando aqui.<br />\nUma pena</p>"
+  },
+  {
+   "id": 27980,
+   "author": "tadeu",
+   "date": "2010-09-17T17:36:54-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Twittaí­ não esta funcionando no Wordpress 3.0??</p>"
+  },
+  {
+   "id": 28012,
+   "author": "Manolo Nerd",
+   "date": "2010-09-19T18:19:40-03:00",
+   "url": "http://www.manolonerd.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Não esta dando certo eu preencho tudo que esta pedindo la , mais quando eu publico eu não vejo ele no twitter. Pode me falar um tutorial mais claro , me falando passo a passo ? um abraço muito sucesso.</p>"
+  },
+  {
+   "id": 28048,
+   "author": "Zé Mario",
+   "date": "2010-09-22T13:27:37-03:00",
+   "url": "http://www.clubedascamisetas.com.br/blog",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Não rolou no WP 3.0, uma pena. Testei outros 3 plugins e não funcionaram tb. Estou triste, muito triste.</p>"
+  },
+  {
+   "id": 28049,
+   "author": "Manoel Netto",
+   "date": "2010-09-22T14:00:23-03:00",
+   "url": "http://manoelnetto.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Atenção pessoas,</p>\n<p>Com a mudança na autenticação da API do Twitter para OAUTH, o Tuitaí­ deixou de funcionar, mesmo em versões anteriores ao WordPress 3.0.</p>\n<p>Não sei quando terei tempo para implementar o OAUTH no plugin, portanto, desaconselho o download.</p>\n<p>Obrigado a todos que usaram.</p>"
+  },
+  {
+   "id": 44580,
+   "author": "Fábio",
+   "date": "2011-10-16T11:32:35-03:00",
+   "url": "http://ameipatinga.org.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>O twittaí­ não funciona no meu blog versão 3.2.1</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 18040,
+   "author": "Dicas de 25.5.2009 a 30.5.2009 — QueroTerUmBlog.com!",
+   "date": "2009-05-29T23:04:21-03:00",
+   "url": "http://queroterumblog.com/dicas-de-2552009-a-3052009/"
+  },
+  {
+   "id": 18057,
+   "author": "O melhor da semana em 10 links (30 de maio) | Alejandro Suárez blog profissional",
+   "date": "2009-05-30T06:59:29-03:00",
+   "url": "http://www.alejandrosuarez.com.br/2009/05/o-melhor-da-semana-em-10-links-30-de-maio/"
+  },
+  {
+   "id": 18305,
+   "author": "Geek Links | Geek Chic",
+   "date": "2009-06-06T11:54:26-03:00",
+   "url": "http://geekchic.com.br/2009/06/geek-links-5.html"
+  },
+  {
+   "id": 19779,
+   "author": "O Twittaí publica seus posts novos no Twitter e avisa a galera Â» Winnext",
+   "date": "2009-07-15T16:52:01-03:00",
+   "url": "http://www.winnext.com.br/artigos/programas/o-twitta-publica-seus-posts-novos-no-twitter-e-avisa-a-galera"
+  },
+  {
+   "id": 20614,
+   "author": "Twitter Trackbacks for Twittaí­ - um plugin WordPress que publica seus posts no Twitter Â» Tecnocracia : Estado Tecnológico [tecnocracia.com.br] on Topsy.com",
+   "date": "2009-08-30T13:25:22-03:00",
+   "url": "http://topsy.com/tb/tecnocracia.com.br/arquivos/twittai"
+  },
+  {
+   "id": 20983,
+   "author": "Para os blogueiros de plantão – Twittaí­, parceiro inseparável do Wordpress- Vitamina Digital",
+   "date": "2009-09-21T21:15:58-03:00",
+   "url": "http://www.vitaminadigital.com/?p=183"
+  },
+  {
+   "id": 21190,
+   "author": "Twittaí­ - um plugin WordPress que publica seus posts no Twitter …",
+   "date": "2009-10-04T14:52:00-03:00",
+   "url": "http://wp-popular.com/popular-word-press-websites/twittai-%e2%80%93-um-plugin-wordpress-que-publica-seus-posts-no-twitter/"
+  },
+  {
+   "id": 21472,
+   "author": "Como ganhar dinheiro com o Twiter? | Lucrando na Rede",
+   "date": "2009-10-23T20:07:15-03:00",
+   "url": "http://lucrandonarede.com.br/como-ganhar-dinheiro-com-o-twiter/"
+  },
+  {
+   "id": 21629,
+   "author": "Novidades do blog, agora no Twitter « Datas Comemorativas e Outros Badulaques, por Antonio Cezar, olocutor.com",
+   "date": "2009-10-27T23:18:05-03:00",
+   "url": "http://www.blog.olocutor.com/2009/10/novidades-do-blog-agora-no-twitter/"
+  },
+  {
+   "id": 22292,
+   "author": "BrSeek | Twittai – Plugin brasileiro que integra o wordpress ao twitter",
+   "date": "2009-11-08T11:12:52-03:00",
+   "url": "http://www.brseek.com/2009/11/08/twittai-plugin-brasileiro-que-integra-o-wordpress-ao-twitter/"
+  },
+  {
+   "id": 27195,
+   "author": "Tweets that mention Twittaí­ - um plugin WordPress que publica seus posts no Twitter Â» Tecnocracia -- Topsy.com",
+   "date": "2010-07-18T23:23:12-03:00",
+   "url": "http://topsy.com/tecnocracia.com.br/630/twittai/?utm_source=pingback&amp;utm_campaign=L2"
+  },
+  {
+   "id": 27528,
+   "author": "O Japão mais perto de você! » testae2",
+   "date": "2010-08-13T10:57:22-03:00",
+   "url": "http://japaonline.com.br/pt/?p=360"
+  },
+  {
+   "id": 36880,
+   "author": "Lista de plugins – Site em construção",
+   "date": "2011-06-29T05:23:36-03:00",
+   "url": "http://igrejabatistaliberdade.com.br/?p=22"
+  },
+  {
+   "id": 39851,
+   "author": "GataPlus.net » Twittaí­ - Plugin do WordPress que publica seus posts no Twitter",
+   "date": "2011-08-31T19:46:05-03:00",
+   "url": "http://www.gataplus.net/twittai-plugin-do-wordpress-que-publica-seus-posts-no-twitter/"
+  }
+ ]
+}

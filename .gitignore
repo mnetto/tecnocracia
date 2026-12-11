@@ -1,0 +1,10 @@
+/public/
+/resources/_gen/
+.hugo_build.lock
+.DS_Store
+
+# Export antigo do WordPress (2007) com e-mails e IPs de comentaristas: nunca versionar.
+static/wp-content/uploads/2007/12/wordpress2007-12-11xml
+
+# Lista de validação: inclui URLs de logs do servidor (termos de busca de visitantes).
+tools/generated/url-checks.tsv

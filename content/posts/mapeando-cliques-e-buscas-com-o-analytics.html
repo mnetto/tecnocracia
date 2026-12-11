@@ -1,0 +1,30 @@
+---
+title: "Mapeando cliques e buscas com o Analytics"
+slug: "mapeando-cliques-e-buscas-com-o-analytics"
+date: 2007-03-15T14:43:29-03:00
+lastmod: 2007-04-30T12:40:33-03:00
+description: "Quase todo mundo que tem um blog ou site e está antenado nos produtos Google usa o Analytics . O analisador de tráfego da empresa de Internet mais…"
+categories: ["internet"]
+tags: []
+wpId: 57
+comments: false
+---
+<p>Quase todo mundo que tem um blog ou site e está antenado nos produtos Google usa o <a href="http://www.google.com/analytics" title="Google Analytics">Analytics</a>. O analisador de tráfego da empresa de Internet mais conhecida da atualidade tem muitas facetas pouco exploradas por seus usuários, ou por falta de experiência, curiosidade ou tempo mesmo.  Uma delas, muito interessante na minha opinião, é o comando javascript urchinTracker().</p>
+<p>Muita gente não sabe, mas o urchinTracker pode ser usado em qualquer parte do seu site, para mapear páginas, eventos e cliques. Isso mesmo, você pode mapear até os cliques que saem do seu site (banners e trackbacks, por exemplo) com o Analytics. Como? Assim:</p>
+<ol class="code">
+<li>&lt;a href=&#8221;http://site.com&#8221; onClick=&#8221;urchinTracker(&#8216;/externo/site.com&#8217;);&#8221;&gt;Site.com&lt;/a&gt;</li>
+</ol>
+<p>O evento onClick capturará o &#8220;clique&#8221; do seu usuário sobre o link indicado e contará como um &#8220;acesso&#8221; ao site.com na &#8220;pasta&#8221; externo. Você acessa os dados relatados na seção Content Performancing -&gt; Top Content (ou Content Drill Down). O termo &#8220;externo&#8221; aparecerá como um folder, um diretório, e clicando nele você terá a relação detalhada de todos os sites que foram clicados.</p>
+<p>Como você pode mapear qualquer coisa, pense em mapear por exemplo, onde (em que parte do seu layout) o usuário clica mais. Para acessar uma determinada categoria, ele clica mais na lista principal de categorias do site, ou na lista de categorias a qual um post pertence? Basta você criar termos especí­ficos que serão utilizados em cada caso.</p>
+<p><strong>Mapeando buscas</strong></p>
+<p>Ok, você sabe os termos mais pesquisados pelos seus usuários que chegam ao seu site através de um mecanismo de busca como o Google ou o Yahoo. Mas se alguém lhe perguntar quais os termos mais pesquisados em seu site, você sabe informar? Tem como cruzar esses dados com &#8220;de onde ele veio&#8221; ou &#8220;qual o sistema operacional utilizado&#8221; ?</p>
+<p>Se você usa o WordPress como CMS, basta inserir essas linhas logo após ter chamado o script do Google:</p>
+<ol class="code">
+<li>&lt;? if ($_GET[&#8216;s&#8217;]&amp;&amp;!$_GET[&#8216;paged&#8217;]) { ?&gt;</li>
+<li>&lt;script language=&#8221;javascript&#8221;&gt;</li>
+<li>urchinTracker(&#8216;/busca/&lt;?=urlencode($_GET[&#8216;s&#8217;]);?&gt;&#8217;);</li>
+<li>&lt;/script&gt;</li>
+<li>&lt;? } ?&gt;</li>
+</ol>
+<p>Dessa forma, em toda busca realizada dentro do seu site ( $_GET[s] ) e sem repetir a análise nas páginas anteriores ( !$_GET[paged] ), o urchinTracker será chamado capturando o termo pesquisado (com urlencode para evitar problemas com espaços e outros caracteres) para o Analytics.</p>
+<p>Você tem alguma dica do Analytics? Compartilha com a gente!</p>

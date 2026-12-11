@@ -1,0 +1,126 @@
+{
+ "comments": [
+  {
+   "id": 18584,
+   "author": "Diário de Tecnologia",
+   "date": "2009-06-15T22:36:44-03:00",
+   "url": "http://diariodetecnologia.blogspot.com/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>PQP, que palhaçada hein.<br />\nputa sacanagem!</p>"
+  },
+  {
+   "id": 18586,
+   "author": "Lairson",
+   "date": "2009-06-16T00:09:39-03:00",
+   "url": "http://www.rbw.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Uma forma de resolver também pode ser mudar sua senha do twitter. O serviço tentará autenticar pela senha antiga e não funcionará mais.</p>"
+  },
+  {
+   "id": 18587,
+   "author": "Alex Rodrigues",
+   "date": "2009-06-16T00:15:12-03:00",
+   "url": "http://technodia.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Agora me pergunto&#8230;</p>\n<p>Pra que usar esses serviços? Apenas para aumentar o número de followers? Que coisa mais miguxa!</p>"
+  },
+  {
+   "id": 18595,
+   "author": "Alex Anunciato",
+   "date": "2009-06-16T02:50:21-03:00",
+   "url": "http://www.anunciato.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Netto, valeu por compartilhar a experiência ruim (e a solução!) com a galera!<br />\narrivederci</p>"
+  },
+  {
+   "id": 18606,
+   "author": "Julio Cesar Bitencourt",
+   "date": "2009-06-16T10:25:17-03:00",
+   "url": "http://www.juliobitencourt.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Os caras acham que só existe usuário leigo no mundo. FDPs!</p>\n<p>Valeu pela dica!</p>"
+  },
+  {
+   "id": 18607,
+   "author": "Manoel Netto",
+   "date": "2009-06-16T10:26:19-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 18586,
+   "source": "wordpress",
+   "html": "<p>Lairson,</p>\n<p>Não sei se funcionaria. Você chegou a testar? Pela lógica do funcionamento do OAuth, você autoriza o acesso í  sua conta e isso fica registrado. Como no caso do Flickr, por exemplo. Se você troca a senha do Flickr, seu Flickr Uploadr não deixa de funcionar.</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 18608,
+   "author": "Manoel Netto",
+   "date": "2009-06-16T10:27:20-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 18587,
+   "source": "wordpress",
+   "html": "<p>Alex,<br />\nDa forma como é feito esse esquema, sim, pura perda de tempo. Infla o número de seguidores artificialmente, com pessoas que você sequer sabe quem são.<br />\nAbraço</p>"
+  },
+  {
+   "id": 18609,
+   "author": "Manoel Netto",
+   "date": "2009-06-16T10:27:53-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 18595,
+   "source": "wordpress",
+   "html": "<p>Anunciato,<br />\nAlguém tem que se f##$&amp;^ primeiro, né? ;-)<br />\nAbraço</p>"
+  },
+  {
+   "id": 18614,
+   "author": "Rodrigo Capilé",
+   "date": "2009-06-16T12:47:26-03:00",
+   "url": "http://www.pinmeup.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Tem uma seguida minha que toda hora aparece um spam desse naipe. Não é o mesmo site, mas deve ser do mesmo golpe. o site é <a href=\\\"http://needfollowers.com/\\\" rel=\\\"nofollow ugc\\\">http://needfollowers.com/</a>, pelos horarios enviam o SPAM a cada 2 horas</p>"
+  },
+  {
+   "id": 19107,
+   "author": "Lucho",
+   "date": "2009-06-28T10:41:33-03:00",
+   "url": "http://blog-do-lucho.blogspot.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Em resumo: &#8220;É uma cilada, Bino!&#8221;</p>"
+  },
+  {
+   "id": 19671,
+   "author": "Laura Bernardes",
+   "date": "2009-07-13T16:09:22-03:00",
+   "url": "http://informistica.wordpress.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Essas coisas são boas para quem prefere quantidade ao invés de qualidade.</p>"
+  },
+  {
+   "id": 20026,
+   "author": "Rael B. Riolino",
+   "date": "2009-07-26T18:33:00-03:00",
+   "url": "http://www.techzine.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Cara, que filhadaputagem hein&#8230; Só vamos torcer para que o próprio Twitter tome alguma providência né (se é que isso é possí­vel). Afinal, se lá não tinha nada avisando que iria usar a sua conta para fazer propaganda, ou algo do tipo, eles agiram de forma ILEGAL.</p>\n<p>Não sou advogado, mas imagino eu que tenha como dar uma ferradinha de leve neles por conta disso. Pelomenos um puxão na orelha pelo Twitter já era um bom começo!</p>\n<p>Valeu pelo relato&#8230; infelizmente alguém tem sempre que rodar primeiro.</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 18765,
+   "author": "Achados na Web | Ladybug Brasil",
+   "date": "2009-06-20T10:18:45-03:00",
+   "url": "http://www.ladybugbrazil.com/2009/06/20/achados-na-web-55/"
+  },
+  {
+   "id": 18972,
+   "author": "Geek Links | Geek Chic",
+   "date": "2009-06-25T07:16:28-03:00",
+   "url": "http://geekchic.com.br/2009/06/geek-links-6.html"
+  }
+ ]
+}

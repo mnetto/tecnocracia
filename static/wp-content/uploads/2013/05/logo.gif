@@ -1,0 +1,1236 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xml:lang="pt-br" lang="pt-br" xmlns="http://www.w3.org/1999/xhtml" >
+    <head>
+        <title>JáCotei - Ocorrência de Erro | JáCotei</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+                    <meta name="title" content="JáCotei - Cotação e Comparação de Precos de "/>
+        
+        
+        <meta name="author" content="DND Desenvolvimento de Negocios Digitais"/>
+        <meta name='copyright' content='Jácotei'/>
+        <meta name='Generator' content='http://www.jacotei.com.br'/>
+
+                
+            <meta name="robots" content="index, follow"/>
+        
+                    <meta name="keywords" content="procurar, buscar, comparar, precos, produto, barato, caro, preco, custa, "/>
+        
+                    <meta name="description" content="Pesquise, Compare e Encontre Menor Preço Para "/>
+        
+        
+        <!-- Codigo temporario para validar cache -->
+        <meta http-equiv="UsoCache" content=""/>
+        <meta http-equiv="NaoUsouCache" content=""/>
+        <meta http-equiv="TempoLogs" content=""/>
+        <meta http-equiv="TempoCache" content=""/>
+        <meta http-equiv="TempoBanco" content=""/>
+
+        <meta name="jacoteiwebserver" content="DNDIDCWEB04"/>
+        <meta name="cachedate" content="20130530013608"/>
+
+        <link rel="shortcut icon" href="/imgs/layout_2012/favicon.ico"/>
+
+                 	
+
+        <script type="text/javascript" charset="utf-8">
+            var ckfrgname = '';
+            var track_dominio = 'track.jacotei.com.br'
+        </script>
+
+        <script src="/js/jacotei/jactrack.js?jc=20110316"></script>
+<script>
+	try{
+		t=new jactrk();
+		if ( m = window.location.href.match('(.*#.*af=)(.*)') ) {
+			t.af = m[2];
+		}
+		if ( m = window.location.href.match('(.*#.*pid=)(.*)') ) {
+			t.pid = m[2];
+		}
+		t.track();
+	} catch ( e ) {
+		if ( typeof console != 'undefined' ) {
+			console.log(e);
+		}
+	}
+</script>
+<link rel="stylesheet" type="text/css" href="/css/jacotei/novo_layout/jacotei.css?20121113" /><link rel="stylesheet" type="text/css" href="/css/jacotei/2012/reset.css?20121113" /><link rel="stylesheet" type="text/css" href="/css/jacotei/2012/layout.css?20130419" /><link rel="stylesheet" type="text/css" href="/css/jacotei/2012/busca_flutuante?20130206" /><link rel="stylesheet" type="text/css" href="/css/jacotei/ui/base/jquery.ui.core.css?20121113" /><link rel="stylesheet" type="text/css" href="/css/jacotei/ui/base/jquery.ui.core.css?20121113" /><link rel="stylesheet" type="text/css" href="/css/jacotei/ui/base/ui.theme.css?20121113" /><script type="text/javascript" src="/js/ajax/user_ajax_request?20121113"></script><script type="text/javascript" src="/js/fav.js"></script><script type="text/javascript" src="/js/jquery.js"></script><script type="text/javascript" src="/js/plugins/jquery.ui.core.js"></script><script type="text/javascript" src="/js/plugins/jquery.ui.position.js"></script><script type="text/javascript" src="/js/plugins/jquery.ui.widget.js"></script><script type="text/javascript" src="/js/date.format.js"></script><script type="text/javascript" src="/js/clock.js"></script><script type="text/javascript" src="/js/plugins/jquery.ui.autocomplete.js"></script><link rel="stylesheet" type="text/css" href="/css/jacotei/ui/base/jquery.ui.autocomplete.css?20121113" /><script type="text/javascript" src="/js/jacotei/jacotei.js?20130502"></script><script type="text/javascript" src="http://www.google.com/jsapi"></script>
+	<script type="text/javascript">
+//<![CDATA[
+google.load('ads', '1', {packages: ['search']});
+//]]>
+</script>    </head>
+
+    <body onload="load_top(); initTime();">
+
+        <!-- Google Tag Manager -->
+        <noscript>
+            <iframe src="//www.googletagmanager.com/ns.html?id=GTM-2GT2" height="0" width="0" style="display:none;visibility:hidden"></iframe>
+        </noscript>
+
+        <script>
+            (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+            new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+            '//www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+            })(window,document,'script','dataLayer','GTM-2GT2');
+        </script>
+        <!-- End Google Tag Manager -->
+ 
+        
+        <div class="topo"><!-- Início: Topo -->
+            <div class="box_conteudo_topo">
+                <a href="/" title="JáCotei - O comparador de preços">
+                                       	 	<strong><img src="/imgs/layout_2012/jacotei.gif" alt="JáCotei - O comparador de preços" border="0" /></strong>
+                                        
+                </a>
+                <div class="grid-topo">
+                    <div id="menu_topo"></div>
+		            	<div class="relogio">
+                               <span class="link-relogio-publicidade">Publicidade</span>          
+		                    <p class="relogio-container">
+		                    	<a href="http://www.jacotei.com.br/jacomprei-jaganhei" target="_blank">
+			                   		<strong id="timer"></strong><br />
+		                    	</a>
+		                    </p>
+                            <span class="link-relogio">É hora de economizar!</span>
+		            	</div>
+                    <div class="boxBusca">
+                        <form action="http://www.jacotei.com.br/filtros/lista" method="get" id='mainsearch'>
+                            <div class="campo_busca">
+                                                                    <input name="texto" id="texto" type="text" maxlength="200" placeholder="Digite o produto, marca ou modelo" class="busca"/>
+                                                            </div>
+                            <div class="botao_busca">
+                                <input type="image" src="/imgs/layout_2012/botao_cotar.png" />
+                            </div>
+                        </form>	
+                    </div>	
+                </div>
+            </div>	
+        </div><!-- Fim: Topo  -->
+
+        <!--Barra de Busca Flutuante-->
+        <div class="boxBusca_flutuante" style="display:none;">
+            <div class="busca_flutuante">
+                <div class="logo_busca">
+                    <a href="http://www.jacotei.com.br">
+                        <strong><img src="/imgs/layout_2012/logo_jacotei_a.png" alt="JáCotei - O comparador de preços" title="JáCotei - O comparador de preços" /></strong>
+                    </a>
+                </div>
+
+                <div class="box_geral">
+                    <div class="boxBusca_03"><!-- Início: Busca sem o relógio -->
+                        <form action="http://www.jacotei.com.br/filtros/lista" method="get" id='mainsearch_flt'>
+                            <div class="campo_busca_02">
+                                                                    <input name="texto" id="texto_flt" type="text" maxlength="200" placeholder="Digite o produto, marca ou modelo" class="busca_02_cinza" />
+                                                            </div>
+                            <div class="botao_busca_02"><input type="image" src="/imgs/layout_2012/botao_cotar_search.png" /></div>
+                        </form>	
+                    </div><!-- Fim: Busca sem o relógio -->
+
+                    <div class="boxBusca_02" style="display:none;">
+                        <form>
+                            <div class="campo_busca_02"><input name="" type="text" maxlength="50" placeholder="Digite o produto, marca ou modelo" id="" class="busca_02" /></div>
+                            <div class="botao_busca_02"><input type="image" src="/imgs/layout_2012/botao_cotar_search.png" /></div>	
+                        </form>
+                    </div>
+
+                    <div class="relogio-busca-flutuante relogio">
+                        <span class="link-relogio-publicidade">Publicidade</span>          
+	                    <p class="relogio-container">
+	                    	<a href="http://www.jacotei.com.br/jacomprei-jaganhei" target="_blank">
+		                   		<strong id="timerBarra"></strong><br />
+		                        
+	                    	</a>
+	                    </p>    
+                        <span class="link-relogio">É hora de economizar!</span>
+                    </div>
+                </div>	
+            </div>
+        </div>
+		
+		
+		
+        <!-- Fim: Busca Flutuante -->
+        <div class="back_clock" id="btn_controle" style="display:none;">
+            <div class="bt_search">
+                <a href="javascript:;" onclick="change_box_busca()">
+                    <strong><img src="/imgs/layout_2012/search.png" id="img_ativo" alt="JáCotei - O comparador de preços" title="JáCotei - O comparador de preços" /></strong>
+                </a>
+            </div>
+        </div>
+        <script type="text/javascript" src="/js/jacotei/busca_topo.js?20130502"></script>	
+        <!-- Fim: Botão ativo -->
+
+                    <div id="conteudo_geral_novo_layout">
+                <link rel="stylesheet" type="text/css" href="/css/jacotei/novo_layout/busca.css" /><script type="text/javascript" src="/js/jquery.ui.js"></script><script type="text/javascript" src="/js/jquery.collapser.js"></script><script type="text/javascript">
+
+jQuery(document).ready(function(){
+	
+	jQuery('.lista_categorias_nova_busca').hide();
+
+	jQuery('#trocarimagem,#trocarimagem2').collapser({
+		target: '.lista_categorias_nova_busca',
+		effect: 'slide',
+		changeText: 0,
+		expandClass: 'expIco',
+		collapseClass: 'collIco'
+		}, function(){
+		$('.lista_categorias_nova_busca').slideUp();
+	});
+	
+	jQuery("#texto_pesquisa").bind('focus' , function () {
+			if ( this.value == 'Faça uma nova busca' ) {
+				this.value = '';
+				jQuery(this).addClass('input_nova_busca_focus').removeClass('input_nova_busca');
+			}
+	}).bind('blur' , function () {
+			if ( this.value == '' ) {
+				this.value = 'Faça uma nova busca';
+				jQuery(this).addClass('input_nova_busca').removeClass('input_nova_busca_focus');
+			}
+	});
+	
+}); 
+
+		function mostraimagem(){		
+			jQuery('#mostrar_categorias').attr('className','esconde');
+			jQuery('#ocultar_categorias').attr('className','mostra');
+		}
+	
+		function ocultaimagem(){
+			jQuery('#ocultar_categorias').attr('className','esconde');
+			jQuery('#mostrar_categorias').attr('className','mostra');
+		}
+		
+ 
+		
+</script>
+
+<h2>URL inválida no JACOTEI</h2>
+<p class="error">
+	<strong>Erro: </strong>
+	O endereço <strong>'/lib/jacotei/imgs/logo.gif'</strong> não foi localizado.</p>
+
+<!--<h1>Não foram encontrados resultados para "<span>produto_inexistente</span>"</h1>-->
+<div class="box_nova_busca">
+	<p>Faça uma busca:</p>
+	<div class="nova_busca_container">
+		<div class="barra_box_nova_busca">
+			<form  method="get" action="/filtros/lista">
+				<input name="texto" id="texto_pesquisa" type="text" class="input_nova_busca" value="Faça uma nova busca"  />
+				
+				<!-- <input name="nova_busca" type="text" class="input_nova_busca_focus" value=""  />   -->
+				<input type="image" src="http://images.jacotei.com.br/imgs/imgs_novo_layout/nova_busca/buscar.gif" name="botao_buscar" align="absmiddle" />
+			</form>
+		</div>
+		<div class="info_box_nova_busca">
+			<ul class="dicas_nova_busca">
+				<li>- Verifique se a palavra foi digitada corretamente</li>
+				<li>- Tente usar outras palavras semelhantes e que tenham o mesmo significado</li>
+				<li>- Evite usar muitas palavras</li>
+			</ul>
+		</div>
+		<div style="clear:both"></div>
+	</div>
+</div>
+<h2><b>Ou Navegue pelas categorias:</b></h2>
+
+<div id="box_categoria_nova_busca">
+	<div id='box_categoria_nova_busca_moldura'>
+         <div id="zone197">
+         	
+				<div class='openx' style='';> 
+					<script type='text/javascript'><!--//<![CDATA[
+					   var m3_u = (location.protocol=='https:'?'https://adserver.jacotei.com.br/www/delivery/ajs.php':'http://adserver.jacotei.com.br/www/delivery/ajs.php');
+					   var m3_r = Math.floor(Math.random()*99999999999);
+					   if (!document.MAX_used) document.MAX_used = ',';
+					   document.write ('<scr'+"ipt type='text/javascript' src='"+m3_u);
+					   document.write ('?zoneid=197&amp;target=_blank');
+					   document.write ('&amp;cb=' + m3_r);
+					   document.write ('&amp;source=');
+					   if (document.MAX_used != ',') document.write ('&amp;exclude=' + document.MAX_used);
+					   document.write (document.charset ? '&amp;charset='+document.charset : (document.characterSet ? '&amp;charset='+document.characterSet : ''));
+					   document.write ('&amp;loc=' + escape(window.location));
+					   if (document.referrer) document.write ('&amp;referer=' + escape(document.referrer));
+					   if (document.context) document.write ('&context=' + escape(document.context));
+					   if (document.mmm_fo) document.write ('&amp;mmm_fo=1');
+					   document.write ("'><\/scr"+'ipt>');
+						//]]>-->
+					</script>
+					<noscript>
+						<a href='http://adserver.jacotei.com.br/www/delivery/ck.php?n=a3415297&amp;cb=INSERT_RANDOM_NUMBER_HERE' target='_blank'><img src='http://adserver.jacotei.com.br/www/delivery/avw.php?zoneid=180&amp;cb=INSERT_RANDOM_NUMBER_HERE&amp;n=a3415297' border='0' alt='' /></a>
+					</noscript>
+				</div>
+				
+				         </div>
+        <div class="categorias_nova_busca">
+            <ul class="ul_categorias_lista">
+                 
+                    <li>
+                        <a href="/bolsa-esportiva.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/2056494.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Bolsa Esportiva</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/tanquinho.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/2035192.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Tanquinho</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/poster.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/"/></p>
+                            <p class="descricao_produto_lista_categorias">Pôster</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/acessorios-de-jardinagem.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/2041584.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Acessórios de Jardinagem</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/cortadores-de-grama.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/2049077.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Cortador de Grama</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/duchas-chuveiros.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/2028934.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Chuveiro e Ducha</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/bebedouros-purificador-de-agua.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/279290.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Bebedouro e Purificador de Água</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/perfumes-feminino.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/2056871.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Perfume Feminino</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/placas-controladoras.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/753146.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Placas Controladoras</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/geradores.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/1721586.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Geradores</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/apresentacoes.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/1720137.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Apresentações</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/identificador-bloqueador-de-chamadas.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/707777.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Identificador / Bloqueador de Chamadas</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/coletes-salva-vidas.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/2041965.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Coletes Salva-Vidas</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/cartoes-de-memoria.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/2015480.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Cartão de Memória</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/binoculos-e-telescopios.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/2042325.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Binóculos e Telescópios</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/headsets.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/2014245.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Headsets</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/equipamentos-de-seguranca.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/2045895.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Equipamentos de Segurança</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/acessorios.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/2044668.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Acessórios</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/patins.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/2038691.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">Patins</p>
+                        </a> 
+                    </li>
+                 
+                    <li>
+                        <a href="/gps.html"> 
+                            <p class="imagem_lista_categorias"><img border="0" align="absmiddle" src="http://images.jacotei.com.br/peq/1963803.jpg"/></p>
+                            <p class="descricao_produto_lista_categorias">GPS Esportivo</p>
+                        </a> 
+                    </li>
+                            </ul>
+        </div>
+    </div>
+</div>
+
+
+<div style="clear:both"></div>
+<div class="todas_categorias_nova_busca">
+	<p id="mostrar_categorias" class="mostra"><a href="javascript:;" onclick="mostraimagem();" id="trocarimagem"><img src="http://images.jacotei.com.br/imgs/imgs_novo_layout/nova_busca/mostrar_categorias.gif" alt="" border="0" /></a></p>
+	<p id="ocultar_categorias" class="esconde"><a href="javascript:;" onclick="ocultaimagem();" id="trocarimagem2"><img src="http://images.jacotei.com.br/imgs/imgs_novo_layout/nova_busca/ocultar_categorias.gif" alt="" border="0" /></a></p>
+	<div class="todas_categorias_nova_busca_listagem">
+		<div class="lista_categorias_nova_busca">
+			<p class="todas_categoras_spacer"><img src="http://images.jacotei.com.br/imgs/imgs_novo_layout/nova_busca/full_categorias_topo.gif" alt="" border="0" /></p>
+			 
+				<ul>
+					<li><span><a href="/pascoa.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/cartoes-de-pascoa.html"></a></li>
+					 
+						<li><a href="/chocolates-finos.html"></a></li>
+					 
+						<li><a href="/coelhos.html"></a></li>
+					 
+						<li><a href="/ovos-de-pascoa.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/servicos.html"></a></span></li>
+					<br/>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/alimentos-e-bebidas.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/bebidas-alcoolicas.html"></a></li>
+					 
+						<li><a href="/bomboniere.html"></a></li>
+					 
+						<li><a href="/cesta-basica.html"></a></li>
+					 
+						<li><a href="/cestas-de-cafe-da-manha.html"></a></li>
+					 
+						<li><a href="/congelados-e-pratos-prontos.html"></a></li>
+					 
+						<li><a href="/frios.html"></a></li>
+					 
+						<li><a href="/sobremesas.html"></a></li>
+					 
+						<li><a href="/matinais.html"></a></li>
+					 
+						<li><a href="/mercearia.html"></a></li>
+					 
+						<li><a href="/alimentos-e-bebidas.html">e mais</a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/autos-pecas-e-acessorios.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/limpeza.html"></a></li>
+					 
+						<li><a href="/motos-novas.html"></a></li>
+					 
+						<li><a href="/motos-usadas.html"></a></li>
+					 
+						<li><a href="/pecas-para-motos.html"></a></li>
+					 
+						<li><a href="/pecas-para-autos.html"></a></li>
+					 
+						<li><a href="/pecas-para-caminhoes.html"></a></li>
+					 
+						<li><a href="/servicos-em-veiculos.html"></a></li>
+					 
+						<li><a href="/tuning.html"></a></li>
+					 
+						<li><a href="/veiculos-novos.html"></a></li>
+					 
+						<li><a href="/veiculos-usados.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/bebes.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/acessorios-para-bebes.html"></a></li>
+					 
+						<li><a href="/alimentacao-para-bebes.html"></a></li>
+					 
+						<li><a href="/aparelhos-musicais.html"></a></li>
+					 
+						<li><a href="/cadeiras-de-refeicao-balanco.html"></a></li>
+					 
+						<li><a href="/cadeiras-para-auto-bebe-conforto.html"></a></li>
+					 
+						<li><a href="/cuidados-com-o-bebe.html"></a></li>
+					 
+						<li><a href="/decoracao-do-quarto.html"></a></li>
+					 
+						<li><a href="/espelhos-retrovisor.html"></a></li>
+					 
+						<li><a href="/esterilizadores-aquecedores-de-mamadeira.html"></a></li>
+					 
+						<li><a href="/lencois-para-bebes.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/brinquedos-jogos-e-games.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/autoramas-e-pistas.html"></a></li>
+					 
+						<li><a href="/brinquedos-educativos.html"></a></li>
+					 
+						<li><a href="/cartas-bingo.html"></a></li>
+					 
+						<li><a href="/construir-e-montar.html"></a></li>
+					 
+						<li><a href="/futebol-de-botao.html"></a></li>
+					 
+						<li><a href="/instrumentos.html"></a></li>
+					 
+						<li><a href="/jogos-de-memoria.html"></a></li>
+					 
+						<li><a href="/massa-de-modelar.html"></a></li>
+					 
+						<li><a href="/outros-brinquedos.html"></a></li>
+					 
+						<li><a href="/outros-jogos.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/cama-mesa-e-banho.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/cobertores-e-mantas.html"></a></li>
+					 
+						<li><a href="/colchas-de-casal.html"></a></li>
+					 
+						<li><a href="/colchas-de-solteiro.html"></a></li>
+					 
+						<li><a href="/colchas-infantil.html"></a></li>
+					 
+						<li><a href="/fronhas.html"></a></li>
+					 
+						<li><a href="/jogos-americanos-e-guardanapos.html"></a></li>
+					 
+						<li><a href="/jogos-para-mesa.html"></a></li>
+					 
+						<li><a href="/kit-coordenado.html"></a></li>
+					 
+						<li><a href="/lencois.html"></a></li>
+					 
+						<li><a href="/protetores-de-colchao-sofa.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/casa-e-jardim.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/aparadores-de-cerca.html"></a></li>
+					 
+						<li><a href="/bombas-d-agua.html"></a></li>
+					 
+						<li><a href="/compressores.html"></a></li>
+					 
+						<li><a href="/controle-de-pragas.html"></a></li>
+					 
+						<li><a href="/geradores.html"></a></li>
+					 
+						<li><a href="/iluminacao-de-emergencia.html"></a></li>
+					 
+						<li><a href="/medidores-de-temperatura.html"></a></li>
+					 
+						<li><a href="/motores-eletrico.html"></a></li>
+					 
+						<li><a href="/piscinas-e-acessorios.html"></a></li>
+					 
+						<li><a href="/redes-de-descanso.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/cd-dvd-e-blu-ray.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/download-de-musicas-livros.html"></a></li>
+					 
+						<li><a href="/dvds-semi-novos.html"></a></li>
+					 
+						<li><a href="/vhs.html"></a></li>
+					 
+						<li><a href="/cds.html"></a></li>
+					 
+						<li><a href="/dvds.html"></a></li>
+					 
+						<li><a href="/lps.html"></a></li>
+					 
+						<li><a href="/blu-ray-disc.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/cine-e-foto.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/adaptadores-para-cameras.html"></a></li>
+					 
+						<li><a href="/baterias-e-carregadores.html"></a></li>
+					 
+						<li><a href="/bolsas-e-capas-para-cameras.html"></a></li>
+					 
+						<li><a href="/cameras-digitais.html"></a></li>
+					 
+						<li><a href="/filmes-fotografico.html"></a></li>
+					 
+						<li><a href="/flash-fotografico.html"></a></li>
+					 
+						<li><a href="/lentes-para-cameras.html"></a></li>
+					 
+						<li><a href="/tripes.html"></a></li>
+					 
+						<li><a href="/filmadora.html"></a></li>
+					 
+						<li><a href="/cartoes-de-memoria.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/industria-e-comercio.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/betoneiras.html"></a></li>
+					 
+						<li><a href="/carrinho-de-mao.html"></a></li>
+					 
+						<li><a href="/cooler-p-maquinas.html"></a></li>
+					 
+						<li><a href="/equipamentos-anti-incendio.html"></a></li>
+					 
+						<li><a href="/equipamentos-comerciais.html"></a></li>
+					 
+						<li><a href="/placas-de-sinalizacao.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/natal.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/arvore-de-natal.html"></a></li>
+					 
+						<li><a href="/cartao-de-natal.html"></a></li>
+					 
+						<li><a href="/panetones.html"></a></li>
+					 
+						<li><a href="/decoracao-de-natal.html"></a></li>
+					 
+						<li><a href="/enfeites-de-natal.html"></a></li>
+					 
+						<li><a href="/guirlanda.html"></a></li>
+					 
+						<li><a href="/acessorios-para-natal.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/construcao.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/acabamentos.html"></a></li>
+					 
+						<li><a href="/iluminacao.html"></a></li>
+					 
+						<li><a href="/cone.html"></a></li>
+					 
+						<li><a href="/materiais-eletricos.html"></a></li>
+					 
+						<li><a href="/materiais-hidraulicos.html"></a></li>
+					 
+						<li><a href="/materiais-para-construcao.html"></a></li>
+					 
+						<li><a href="/tintas-e-produtos-quimicos.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/eletrodomesticos.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/acessorios.html"></a></li>
+					 
+						<li><a href="/aquecedores-de-agua.html"></a></li>
+					 
+						<li><a href="/balancas-p-cozinha.html"></a></li>
+					 
+						<li><a href="/centrifuga.html"></a></li>
+					 
+						<li><a href="/chocolateiras.html"></a></li>
+					 
+						<li><a href="/chopeiras.html"></a></li>
+					 
+						<li><a href="/churrasqueiras-eletrica.html"></a></li>
+					 
+						<li><a href="/cortadores-de-frios.html"></a></li>
+					 
+						<li><a href="/desodorizador-eletrico.html"></a></li>
+					 
+						<li><a href="/enceradeiras.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/eletronicos.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/acessorios-dvdoke-videoke.html"></a></li>
+					 
+						<li><a href="/acessorios-eletronicos.html"></a></li>
+					 
+						<li><a href="/acessorios-p-mp3.html"></a></li>
+					 
+						<li><a href="/antenas-e-decodificadores.html"></a></li>
+					 
+						<li><a href="/caixas-acusticas.html"></a></li>
+					 
+						<li><a href="/caixas-amplificadas.html"></a></li>
+					 
+						<li><a href="/controle-remoto-universal.html"></a></li>
+					 
+						<li><a href="/conversor-digital.html"></a></li>
+					 
+						<li><a href="/equipamentos-para-iluminacao-profissional.html"></a></li>
+					 
+						<li><a href="/fones-de-ouvido.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/esporte-e-lazer.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/acessorios-nautico.html"></a></li>
+					 
+						<li><a href="/artigos-terapeutico.html"></a></li>
+					 
+						<li><a href="/binoculos-e-telescopios.html"></a></li>
+					 
+						<li><a href="/bumerangue.html"></a></li>
+					 
+						<li><a href="/coletes-salva-vidas.html"></a></li>
+					 
+						<li><a href="/corrida.html"></a></li>
+					 
+						<li><a href="/frescobol.html"></a></li>
+					 
+						<li><a href="/golfe.html"></a></li>
+					 
+						<li><a href="/gps.html"></a></li>
+					 
+						<li><a href="/monitores-cardiacos.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/farmacia-e-saude.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/cuidados-e-terapias.html"></a></li>
+					 
+						<li><a href="/dilatador-nasal.html"></a></li>
+					 
+						<li><a href="/diversos.html"></a></li>
+					 
+						<li><a href="/emagrecedores.html"></a></li>
+					 
+						<li><a href="/equipamentos-medicos.html"></a></li>
+					 
+						<li><a href="/estufas-de-esterilizacao.html"></a></li>
+					 
+						<li><a href="/fraldas-geriatricas.html"></a></li>
+					 
+						<li><a href="/homeopatia.html"></a></li>
+					 
+						<li><a href="/lentes-de-contato.html"></a></li>
+					 
+						<li><a href="/materiais-para-nebulizadores-inaladores.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/flores-e-cestas.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/arranjos.html"></a></li>
+					 
+						<li><a href="/cestas.html"></a></li>
+					 
+						<li><a href="/coroas.html"></a></li>
+					 
+						<li><a href="/flores.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/informatica-e-escritorio.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/acessorios-diversos.html"></a></li>
+					 
+						<li><a href="/acessorios-para-palmtop.html"></a></li>
+					 
+						<li><a href="/apresentacoes.html"></a></li>
+					 
+						<li><a href="/artigos-para-grafica-impressao.html"></a></li>
+					 
+						<li><a href="/barebone.html"></a></li>
+					 
+						<li><a href="/caixas-de-som-p-pc.html"></a></li>
+					 
+						<li><a href="/computadores.html"></a></li>
+					 
+						<li><a href="/conversores-digitais-p-pc.html"></a></li>
+					 
+						<li><a href="/cooler.html"></a></li>
+					 
+						<li><a href="/copiadoras.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/instrumentos-musicais.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/acessorios-musicais.html"></a></li>
+					 
+						<li><a href="/equipamentos-de-audio.html"></a></li>
+					 
+						<li><a href="/partituras-e-livros.html"></a></li>
+					 
+						<li><a href="/pedais-e-pedaleiras.html"></a></li>
+					 
+						<li><a href="/replicas.html"></a></li>
+					 
+						<li><a href="/instrumentos-de-corda.html"></a></li>
+					 
+						<li><a href="/instrumentos-de-percussao.html"></a></li>
+					 
+						<li><a href="/instrumentos-de-teclas.html"></a></li>
+					 
+						<li><a href="/instrumentos-de-sopro.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/joalheria-tabacaria-e-presentes.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/chaveiros.html"></a></li>
+					 
+						<li><a href="/porta-joias.html"></a></li>
+					 
+						<li><a href="/relogios.html"></a></li>
+					 
+						<li><a href="/joias-e-bijuterias.html"></a></li>
+					 
+						<li><a href="/canetas-finas.html"></a></li>
+					 
+						<li><a href="/tabacaria.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/livraria.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/apostilas.html"></a></li>
+					 
+						<li><a href="/livros.html"></a></li>
+					 
+						<li><a href="/jornais-e-assinaturas.html"></a></li>
+					 
+						<li><a href="/revistas-e-assinaturas.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/moda-e-acessorios.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/acessorios-de-viagem.html"></a></li>
+					 
+						<li><a href="/biquinis-e-maios.html"></a></li>
+					 
+						<li><a href="/blazers.html"></a></li>
+					 
+						<li><a href="/boleros.html"></a></li>
+					 
+						<li><a href="/bolsas.html"></a></li>
+					 
+						<li><a href="/bones.html"></a></li>
+					 
+						<li><a href="/cachecol.html"></a></li>
+					 
+						<li><a href="/calcas.html"></a></li>
+					 
+						<li><a href="/camisas.html"></a></li>
+					 
+						<li><a href="/cangas.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/papelaria.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/adesivos.html"></a></li>
+					 
+						<li><a href="/agendas.html"></a></li>
+					 
+						<li><a href="/agulhas.html"></a></li>
+					 
+						<li><a href="/albuns.html"></a></li>
+					 
+						<li><a href="/apontadores.html"></a></li>
+					 
+						<li><a href="/arquivos.html"></a></li>
+					 
+						<li><a href="/avental-escolar.html"></a></li>
+					 
+						<li><a href="/barbantes.html"></a></li>
+					 
+						<li><a href="/blocos.html"></a></li>
+					 
+						<li><a href="/bobinas.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/perfumaria-e-cosmeticos.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/aromatizantes.html"></a></li>
+					 
+						<li><a href="/desodorantes.html"></a></li>
+					 
+						<li><a href="/perfumes-feminino.html"></a></li>
+					 
+						<li><a href="/perfumes-unissex.html"></a></li>
+					 
+						<li><a href="/banho.html"></a></li>
+					 
+						<li><a href="/corpo-e-pele.html"></a></li>
+					 
+						<li><a href="/maquiagem.html"></a></li>
+					 
+						<li><a href="/perfumes-masculino.html"></a></li>
+					 
+						<li><a href="/cosmeticos-masculinos.html"></a></li>
+					 
+						<li><a href="/infantil.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/pet-shop.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/animais-de-estimacao.html"></a></li>
+					 
+						<li><a href="/artigos-p-peixes.html"></a></li>
+					 
+						<li><a href="/artigos-diversos-de-pet-shop.html"></a></li>
+					 
+						<li><a href="/artigos-p-aves.html"></a></li>
+					 
+						<li><a href="/artigos-p-caes.html"></a></li>
+					 
+						<li><a href="/artigos-p-cavalos.html"></a></li>
+					 
+						<li><a href="/artigos-p-gatos.html"></a></li>
+					 
+						<li><a href="/cama-colchonete.html"></a></li>
+					 
+						<li><a href="/coleira-diversos.html"></a></li>
+					 
+						<li><a href="/racao-p-aves.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/sex-shop-eroticos.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/afrodisiacos.html"></a></li>
+					 
+						<li><a href="/aneis-peniano.html"></a></li>
+					 
+						<li><a href="/bocas.html"></a></li>
+					 
+						<li><a href="/bombas-peniana-extensores.html"></a></li>
+					 
+						<li><a href="/brincadeiras-eroticas.html"></a></li>
+					 
+						<li><a href="/capas.html"></a></li>
+					 
+						<li><a href="/cartoes-erotico.html"></a></li>
+					 
+						<li><a href="/comestiveis.html"></a></li>
+					 
+						<li><a href="/diversos-sexy.html"></a></li>
+					 
+						<li><a href="/dvds-vhs-erotico.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/telefonia.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/acessorios-de-comunicacao.html"></a></li>
+					 
+						<li><a href="/celular.html"></a></li>
+					 
+						<li><a href="/centrais-telefonica.html"></a></li>
+					 
+						<li><a href="/chips-pos-e-pre-pago.html"></a></li>
+					 
+						<li><a href="/identificador-bloqueador-de-chamadas.html"></a></li>
+					 
+						<li><a href="/telefones-fixo-sem-fio.html"></a></li>
+					 
+						<li><a href="/acessorios-para-celular.html"></a></li>
+					 
+						<li><a href="/voip.html"></a></li>
+					 
+						<li><a href="/headsets.html"></a></li>
+					 
+						<li><a href="/fax.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/utilidades-domesticas.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/carrinho-de-compra.html"></a></li>
+					 
+						<li><a href="/utensilios-de-banheiro.html"></a></li>
+					 
+						<li><a href="/utensilios-de-cozinha.html"></a></li>
+					 
+						<li><a href="/utensilios-do-lar.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/artigos-diversos.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/arte-e-antiguidade.html"></a></li>
+					 
+						<li><a href="/esotericos.html"></a></li>
+					 
+						<li><a href="/festas.html"></a></li>
+					 
+						<li><a href="/religiosos.html"></a></li>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/imoveis.html"></a></span></li>
+					<br/>
+									</ul>
+			 
+				<ul>
+					<li><span><a href="/turismo.html"></a></span></li>
+					<br/>
+					 
+						<li><a href="/cruzeiros.html"></a></li>
+					 
+						<li><a href="/passagens-aereas.html"></a></li>
+					 
+						<li><a href="/passagens-rodoviarias.html"></a></li>
+					 
+						<li><a href="/pacotes-turisticos.html"></a></li>
+									</ul>
+						<p class="todas_categoras_spacer"><img src="http://images.jacotei.com.br/imgs/imgs_novo_layout/nova_busca/full_categorias_rodape.gif" alt="" border="0" /></p>
+		</div>
+	</div>
+</div>
+<div id="adcontainer"></div>
+<script type="text/javascript" charset="utf8">
+	var options = {
+		'pubId' : 'pub-9800914189866912',
+		'query' : '/lib/jacotei/imgs/logo.gif',
+		'container' : 'adcontainer',
+		'format' : 'wide',
+		'colorBackground' : '#ffffff',
+		'colorTitleLink' : '#008000',
+		'colorDomainLink' : '#000000',
+		'number' : 4
+		};
+	dynamicAd = new google.ads.search.Ad(options);
+</script>
+
+            </div>
+        
+        <br/>
+        <br clear="all"/>
+        <div class="rodape"><!-- Início: Rodapé -->
+            <div class="box_conteudo_rodape">
+				<nav>
+	                <ul class='itensRodape'>
+	                    <li class='itemRodape'>
+	                        <p class="tituloItem_menu">JáCotei</p>
+	                        <ul class="listaMenu_rodape">
+	                            <li class="bg_item_menu"><img src="/imgs/layout_2012/bg_itemMenu.gif" width="116" height="6" alt="linha item menu" /></li>
+	                            <li><a href="/condicoesdeuso" target="_blank" class="item_menu">Condições de Uso</a></li>
+	                            <li><a href="http://www.jacotei.com.br/guia/" target="_blank" class="item_menu">Guia de Produtos</a></li>
+	                            <li><a href="/assessoria-de-imprensa" class="item_menu">Assessoria de Imprensa</a></li> 
+                                <li><a href="/jacomprei-jaganhei" class="item_menu"><strong>Programa Jácotei JáGanhei</strong></a></li> 
+	                        </ul>	
+	                    </li>
+	                    <li class='itemRodape'>
+	                        <p class="tituloItem_menu">Usuário</p>
+	                        <ul class="listaMenu_rodape">
+	                            <li class="bg_item_menu"><img src="/imgs/layout_2012/bg_itemMenu.gif" width="116" height="6" alt="linha item menu" /></li>
+	                            <li><a href="/cadastro" target="_blank" class="item_menu">Cadastre-se</a></li>
+	                            <li><a href="/recursosexclusivos" target="_blank" class="item_menu">Recursos Exclusivos</a></li>
+	                            <li><a href="/recursosexclusivos" target="_blank" class="item_menu">Indique o JáCotei</a></li>
+	                        </ul>	
+	                    </li>
+	                    <li class='itemRodape'>
+	                        <p class="tituloItem_menu">Afiliados</p>
+	                        <ul class="listaMenu_rodape">
+	                            <li class="bg_item_menu"><img src="/imgs/layout_2012/bg_itemMenu.gif" width="116" height="6" alt="linha item menu" /></li>
+	                            <li><a href="http://afiliados.jacotei.com.br/" class="item_menu">Seja um Afiliado</a></li>
+	                        </ul>	
+	                    </li>
+	                    <li class='itemRodape'>
+	                        <p class="tituloItem_menu">Para Empresas</p>
+	                        <ul class="listaMenu_rodape">
+	                            <li class="bg_item_menu"><img src="/imgs/layout_2012/bg_itemMenu.gif" width="116" height="6" alt="linha item menu" /></li>
+	                            <li><a href="/sualoja/" class="item_menu">Anuncie Conosco</a></li>
+	                            <li><a href="/faleconosco/relatoriosempresas/" class="item_menu">Venda de relatórios</a></li>
+	                        </ul>	
+	                    </li>
+	                    <li class='itemRodape'>
+	                        <p class="tituloItem_menu">Fale Conosco</p>
+	                        <ul class="listaMenu_rodape">
+	                            <li class="bg_item_menu"><img src="/imgs/layout_2012/bg_itemMenu.gif" width="116" height="6" alt="linha item menu" /></li>
+	                            <li><a href="/faleconosco" class="item_menu">Dúvidas frequentes</a></li>
+	                            <li><a href="/faleconosco/email" class="item_menu">Fale com o JáCotei</a></li>
+	                            <li><a href="/trabalheconosco" class="item_menu">Trabalhe conosco</a></li>
+	                        </ul>		
+	                    </li>
+                        <!--<div class="selo_trust_sign"><a href="https://seals.trustsign.com.br/certificate.php?id=492&site=seguro.jacotei.com.br&lang=pt" target="_blank"><img name="trustseal" alt="Site Autêntico" src="//seals.trustsign.com.br/cache/492/site_autentico-seguro.jacotei.com.br-105x45.png" border="0" title="Clique para Validar" /></a></div>-->
+	                </ul>
+                </nav>
+            </div>
+        </div>
+        <div id="copyright">
+            <strong>JáCotei - O comparador de preços. JáCotei ® É uma marca registrada.</strong>
+            <p class="redes_sociais_">
+                <a href="http://www.youtube.com/user/JacoteiTV?feature=watch" target="_blank">
+                    <img src="http://www.jacotei.com.br/imgs/layout_2012/youtube.jpg" width="27" height="27" alt="Youtube" />
+                </a>
+                
+                <a href="http://www.facebook.com/JaCoteiBR" target="_blank">
+                    <img src="/imgs/layout_2012/facebook_.jpg" width="27" height="27" alt="Facebook" />
+                </a>
+                
+                <a href="http://www.twitter.com/jacotei/" target="_blank">
+                    <img src="/imgs/layout_2012/twitter_.jpg" width="27" height="27" alt="Twitter" />
+                </a>
+                <a href="https://plus.google.com/u/0/103742161871651660625/posts" target="_blank">
+                    <img src="/imgs/layout_2012/google_plus_.jpg" width="27" height="27" alt="Google plus" />
+                </a>
+            </p>
+        </div><!-- Fim: Rodapé -->
+
+        <div class="fixed-jaganhei dnone">
+            <a onclick="$('.fixed-jaganhei').hide();" class="close-fancy button-close-fancybox">close</a>
+            <script type='text/javascript'><!--//<![CDATA[
+                if( location.protocol == 'http' ){
+                    var m3_u = (location.protocol=='https:'?'https://adserver.jacotei.com.br/www/delivery/ajs.php':'http://adserver.jacotei.com.br/www/delivery/ajs.php');
+                    var m3_r = Math.floor(Math.random()*99999999999);
+                    if (!document.MAX_used) document.MAX_used = ',';
+                    document.write ("<scr"+"ipt type='text/javascript' src='"+m3_u);
+                    document.write ("?zoneid=233");
+                    document.write ('&amp;cb=' + m3_r);
+                    if (document.MAX_used != ',') document.write ("&amp;exclude=" + document.MAX_used);
+                    document.write (document.charset ? '&amp;charset='+document.charset : (document.characterSet ? '&amp;charset='+document.characterSet : ''));
+                    document.write ("&amp;loc=" + escape(window.location));
+                    if (document.referrer) document.write ("&amp;referer=" + escape(document.referrer));
+                    if (document.context) document.write ("&context=" + escape(document.context));
+                    if (document.mmm_fo) document.write ("&amp;mmm_fo=1");
+                    document.write ("'><\/scr"+"ipt>");
+                }//]]>-->
+            </script>
+            <noscript><a href='http://adserver.jacotei.com.br/www/delivery/ck.php?n=a0e6e7e6&amp;cb=32453453771' target='_blank'><img src='http://adserver.jacotei.com.br/www/delivery/avw.php?zoneid=233&amp;cb=32453453771&amp;n=a0e6e7e6' border='0' alt='' /></a></noscript>
+            <script type='text/javascript'>
+                $(document).ready(function(){
+                    if(typeof(flutuante_lateral) == "undefined"){
+                        $(".button-close-fancybox").click();
+                    }
+                })
+            </script>
+        </div>
+
+        <!-- comScore Tag -->
+        <script type="text/javascript">
+            var _comscore = _comscore || [];
+            _comscore.push({ c1: "2", c2: "16041219" });
+            (function() {
+                var s = document.createElement("script");
+                var el = document.getElementsByTagName("script")[0]; 
+
+                s.async = true;
+                s.src = "//sb.scorecardresearch.com/beacon.js";
+                el.parentNode.insertBefore(s, el);
+            })();
+        </script>
+        <noscript>
+          <img src="//sb.scorecardresearch.com/p?c1=2&c2=16041219&cv=2.0&cj=1" />
+        </noscript>
+
+        <script type="text/javascript">
+            var _gaq = _gaq || [];
+            _gaq.push(['_setAccount', 'UA-5439073-5']);
+        _gaq.push(['_trackPageview']);
+
+    function trackEventGA (v_category, v_action, v_label) {
+        _gaq.push(['_setAccount', 'UA-5439073-5']);
+        _gaq.push(['_setDomainName', '.jacotei.com.br']);
+        _gaq.push(['_setAllowLinker', true]);
+        _gaq.push(['_setAllowHash', false]);
+        _gaq.push(['_trackEvent', v_category, v_action, v_label]);
+    }
+		
+    (function() {
+        var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+        ga.src = '//www.google-analytics.com/ga.js';
+        var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+    })();		  
+        </script>
+    </body>
+</html>

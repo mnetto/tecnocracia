@@ -1,0 +1,143 @@
+{
+ "comments": [
+  {
+   "id": 282,
+   "author": "Thiago Arraes",
+   "date": "2007-03-25T16:30:00-03:00",
+   "url": "http://http//www.thiagoarraes.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Muito bom! Já estive procurando algo parecido, mas esse tuto é bem melhor. Com certeza irei usar pra uns projetos meus em que uso images próprias em campanhas.</p>\n<p>valeu Manoel, abraços!</p>"
+  },
+  {
+   "id": 284,
+   "author": "Rafagd",
+   "date": "2007-03-26T10:11:45-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Em ambos os casos, você pode colocar no lugar da imagem que o cara queria, uma imagem hospedada em um imageshack da vida&#8230; assim você continua tendo o gostinho de sacanear com o cara que copiou&#8230; =]</p>"
+  },
+  {
+   "id": 298,
+   "author": "Alexandre Fugita",
+   "date": "2007-03-28T07:05:03-03:00",
+   "url": "http://www.techbits.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Pergunta: se o usuário acessar via agregador, qualquer que seja, online ou off line, o que acontece?</p>"
+  },
+  {
+   "id": 299,
+   "author": "Manoel Netto",
+   "date": "2007-03-28T07:56:03-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Alexandre,</p>\n<p>Após implementar no Tecnocracia, eu tive essa dúvida e testei. Em agregadores offline a imagem aparece normalmente pois não há referer (linha 3 do htaccess acima), já nos online você deve inserir os domí­nios da mesma forma que a linha 4. Eu verifiquei as estatí­sticas do FeedBurner e adicionei 6 agregadores, sendo que mais de 90% dos meus usuários usam os primeiros 3.</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 336,
+   "author": "Fabrix",
+   "date": "2007-04-04T08:30:15-03:00",
+   "url": "http://webmais.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Tenho uma idéia melhor, Você contrata um Host de verdade com 2TB de trafico, e deixa suas imagens com sua logo, fazendo propaganda sua, que copia não deve ser sites com muito movimento&#8230;.</p>"
+  },
+  {
+   "id": 349,
+   "author": "Galileu",
+   "date": "2007-04-05T16:44:08-03:00",
+   "url": "http://7place.blogspot.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Todos nós estamos cheios da grana para alugar um HOST com 2TB de tráfico :P<br />\nahahahha!</p>"
+  },
+  {
+   "id": 350,
+   "author": "Manoel Netto",
+   "date": "2007-04-05T16:47:05-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Galileu,</p>\n<p>Nem é caro. Dá um saque em <a href=\\\"http://new.tecnocracia.com.br/hospedagem\\\" rel=\\\"nofollow ugc\\\">http://new.tecnocracia.com.br/hospedagem</a><br />\nMas a questão nem é essa. Eu não quero pagar um host para servir imagens para os outros de grátis ;-)</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 694,
+   "author": "Viní­cius",
+   "date": "2007-04-28T16:04:36-03:00",
+   "url": "http://www.leituradiaria.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Adoprei essa dica, muito interessante e importante, principalmente para blog&#8217;s que têm uma alta visitação gerando bastante taxa de transferência.</p>\n<p>Parabéns!</p>"
+  },
+  {
+   "id": 757,
+   "author": "Vitor Hugo",
+   "date": "2007-04-30T13:00:03-03:00",
+   "url": "http://aleatorio.semjuizo.com/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Dica muito bem-vinda, e já coloquei em prática!</p>"
+  },
+  {
+   "id": 2983,
+   "author": "Francisco Bischoff",
+   "date": "2007-08-21T09:37:20-03:00",
+   "url": "http://www.cirurgiaplastica.pro.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Muito boa dica! É duro ver que existem pessoas que além de não ter a capacidade de criar seus próprios textos chegam ainda a utilizar recursos do site fonte&#8230;</p>\n<p>Realmente uma boa matéria que me será de muita utilidade!</p>\n<p>Parabéns!</p>"
+  },
+  {
+   "id": 3069,
+   "author": "Cab",
+   "date": "2007-08-24T06:32:24-03:00",
+   "url": "http://www.portalcab.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Era isso que eu estava procurando minha vida toda! =D</p>\n<p>Uma verdadeira mão na massa, mas não é pra poupar banda, na verdade é pra tornar uma atividade minha mais prática!</p>\n<p>Muito obrigado. =]</p>"
+  },
+  {
+   "id": 8366,
+   "author": "Canha",
+   "date": "2008-04-28T08:54:29-03:00",
+   "url": "http://www.digitalpaperweb.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Me tira uma dúvida,<br />\nEntão se o cara copiar no site/blog dele, qdo alguém acessar um post que tenha minha imagem, a pessoa vai ser redirecionada para esse showpic.php ou vai apenas aparecer a imagem dentro?<br />\nNo mais, excelente artigo. Vou recomendar no meu blog ;D<br />\nAbraços Manoel!</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 324,
+   "author": "InterNey.Net",
+   "date": "2007-03-31T22:38:48-03:00",
+   "url": "http://www.interney.net/?p=9758019"
+  },
+  {
+   "id": 8368,
+   "author": "Rapidinhas III | Digital Paper Design",
+   "date": "2008-04-28T10:27:51-03:00",
+   "url": "http://digitalpaperweb.com.br/ezine/web/rapidinhas-iii"
+  },
+  {
+   "id": 12013,
+   "author": "Plágio II - hotlinks | Digital Paper Web",
+   "date": "2008-10-21T22:59:43-03:00",
+   "url": "http://digitalpaperweb.com.br/ezine/web/plagio-ii-hotlinks"
+  },
+  {
+   "id": 17676,
+   "author": "O que é hotlink e como impedir que façam isso com você » Winnext",
+   "date": "2009-05-21T18:19:02-03:00",
+   "url": "http://thewinnext.com/artigos/tutoriais/o-que-e-hotlink-e-como-impedir-que-facam-isso-com-voce/"
+  },
+  {
+   "id": 17679,
+   "author": "O que é hotlink e como impedir que façam isso com você » Winnext",
+   "date": "2009-05-21T18:38:39-03:00",
+   "url": "http://thewinnext.com/artigos/dicas/o-que-hotlink-e-como-impedir-que-faam-isso-com-voc/"
+  }
+ ]
+}

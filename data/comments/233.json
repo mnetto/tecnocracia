@@ -1,0 +1,56 @@
+{
+ "comments": [
+  {
+   "id": 3830,
+   "author": "Felipe Diesel",
+   "date": "2007-09-26T22:39:02-03:00",
+   "url": "http://felipediesel.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>E o medo? E se o host sumir e se forem tudo que tinha criado?</p>\n<p>Eu acho melhor pagar pra ter uma coisa confiável&#8230;</p>"
+  },
+  {
+   "id": 3838,
+   "author": "Evandro Nunes",
+   "date": "2007-09-27T12:34:09-03:00",
+   "url": "http://evandronunes.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>É sempre um risco hospedar um site em host pago, lógico o site sendo sério, mas há bons serviços free, um dos melhores que acho e já usei, é o <a href=\\\"http://www.pandela.net\\\" rel=\\\"nofollow ugc\\\">http://www.pandela.net</a>, serve para sites pequenos, pois o BD do php é de apenas 2 MB muito pouco&#8230;</p>\n<p>Estes serviços free, podem ser uteis até para uma possí­vel problema com sua hospedagem paga, um help na hora H.</p>\n<p>Pra manter um site ou blog, num serviço free, é indispensável, a atualização diária do BD, no caso do WP é fácil, assim qualquer problema, host fora do ar, tu não perca nada do trabalho realizado.</p>\n<p>Abraços.</p>"
+  },
+  {
+   "id": 3839,
+   "author": "Aguinelo Pedroso",
+   "date": "2007-09-27T14:18:23-03:00",
+   "url": "http://www.aguinelopedroso.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Muito bom, já tinha ouvido falar bem deste host, mas ainda não pude testar, mas valew a dica.</p>"
+  },
+  {
+   "id": 3849,
+   "author": "Daniel Accorsi",
+   "date": "2007-09-28T09:46:55-03:00",
+   "url": "http://blog.ciin.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Você perguntou o que eles ganham com isso? pior (melhor), para completar, se eles verem que você está tentando fazer a confirmação por celular mas está tendo problemas, eles te ligam para confirmar o cadastro. Detalhe, é internacional.</p>"
+  },
+  {
+   "id": 3868,
+   "author": "Samuel",
+   "date": "2007-09-30T18:57:03-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Não dá pra acreditar muito nisso.</p>\n<p>Enquanto o host é novo ele é ótimo, veloz, GRíTIS, sem banners e etc. Com o passar do tempo vai começando as coisas caóticas, até que ele ou fica pago ou ele some.</p>\n<p>O único host free que eu conheço e confio é o <a href=\\\"http://www.alojagratis.org\\\" rel=\\\"nofollow ugc\\\">http://www.alojagratis.org</a>, pra mim ele é o melhor, pena que ele oferece muito poucos recursos em questão de espaço e banda de transferência.</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 3836,
+   "author": "Dica do dia: Hospedagem de graça! | Produzindo.net",
+   "date": "2007-09-27T09:42:41-03:00",
+   "url": "http://www.produzindo.net/dica-do-dia-hospedagem-de-graca/"
+  }
+ ]
+}

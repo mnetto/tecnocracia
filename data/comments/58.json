@@ -1,0 +1,30 @@
+{
+ "comments": [
+  {
+   "id": 231,
+   "author": "Rodrigo Maia",
+   "date": "2007-03-16T00:48:44-03:00",
+   "url": "http://videotutoriais.blogspot.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>SEO é a maneira de você economizar com publicidade, se bem que além de código limpo ter vários links apontados para seu site ajuda no pagerank e seu site tem mais chances de aparecer em primeiro nos sites de busca.</p>\n<p>Gostaria de dar 2 dicas:</p>\n<p>1- Image-replacement em h1 trocando um texto de acordo com os dados da página pela logo do seu site.</p>\n<ol>\n<li>#topo h1 {</li>\n<li>width:300px; height:80px;</li>\n<li>text-indent:-9999px; overflow:hidden;</li>\n<li>background:url(&#8220;../img/logo_final.jpg&#8221;) no-repeat;</li>\n<li>margin:15px 0px 0px 25px; }</li>\n</ol>\n<p>2- E a outra na verdade é você usar o <a href=\\\"http://www.google.com/analytics/pt-BR/\\\" rel=\\\"nofollow ugc\\\">google analytics</a> onde você tem várias informações que podem ajudar nas escolhas de palavras além de ver se seu site está tendo sucesso.</p>\n<p>Abraços.</p>"
+  },
+  {
+   "id": 285,
+   "author": "Paulo Rodrigo Teixeira",
+   "date": "2007-03-26T13:22:05-03:00",
+   "url": "http://www.marketingdebusca.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Gostei do artigo principalmente a parte de &#8220;Não há receitas prontas e milagrosas&#8221;. </p>\n<p>Grande abraço,</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 5214,
+   "author": "A “Bolha AdSense” vai estourar » Tecnocracia : Estado Tecnológico",
+   "date": "2007-12-12T22:40:31-02:00",
+   "url": "http://new.tecnocracia.com.br/arquivos/a-bolha-adsense-vai-estourar"
+  }
+ ]
+}

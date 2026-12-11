@@ -1,0 +1,89 @@
+# .htaccess do Tecnocracia (Hugo).
+# GERADO por tools/wp2hugo.py a partir de tools/htaccess.base. Edite o .base, não este arquivo.
+# Mapa de URLs: PLANO-MIGRACAO-HUGO.md, seção 3.
+
+Options -Indexes
+AddDefaultCharset UTF-8
+AddType image/webp .webp
+AddType application/rss+xml .xml
+
+ErrorDocument 404 /404.html
+ErrorDocument 410 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+
+  # --- WordPress não existe mais: 410 para os endpoints que os bots procuram ---
+  RewriteRule ^(xmlrpc\.php|wp-login\.php|wp-cron\.php|wp-comments-post\.php|wp-trackback\.php|wp-signup\.php|wp-activate\.php)$ - [G,L]
+  RewriteRule ^(wp-admin|wp-json|wp-includes)(/.*)?$ - [G,L]
+  RewriteRule ^wp-content/(plugins|themes)/ - [G,L]
+  RewriteRule \.(env|ini|log|bak|sql|conf|php)$ - [G,L,NC]
+
+  # --- Loja: mudou para garimpamos.com.br ---
+  # Enquanto shopping/ existir, o .htaccess de lá responde (ele tem precedência).
+  RewriteRule ^shopping/shopping/(.*)$ /shopping/$1 [R=301,L]
+  RewriteRule ^shopping(/.*)?$ https://garimpamos.com.br$1 [R=301,L,NE]
+
+  # --- Busca do WordPress (?s=) → busca estática ---
+  RewriteCond %{QUERY_STRING} (?:^|&)s=([^&]*)
+  RewriteRule ^$ /busca/?q=%1 [R=301,L,NE]
+
+  # --- Redirects gerados a partir do conteúdo (?p=ID, slugs antigos, anexos, tags) ---
+# @@REDIRECTS@@
+
+  # --- Sitemaps e feeds ---
+  RewriteRule ^(wp-sitemap.*|sitemap_index|post-sitemap|page-sitemap)\.xml$ /sitemap.xml [R=301,L]
+  RewriteRule ^feed/?$ /feed.xml [L]
+  RewriteRule ^(feed/)?(rss2?|atom|rdf)/?$ /feed/ [R=301,L]
+  RewriteRule ^comments/feed/?$ /feed/ [R=301,L]
+  RewriteRule ^(categoria|tag)/([^/]+)/feed/?$ /$1/$2/feed.xml [L]
+  RewriteRule ^[0-9]+/([^/]+)/feed/?$ /$1/ [R=301,L]
+  RewriteRule ^([^/]+)/feed/?$ /$1/ [R=301,L]
+
+  # --- Arquivos por data: removidos (decisão de 10/12/2026) ---
+  RewriteRule ^[0-9]{4}(/[0-9]{1,2}){0,2}(/page/[0-9]+)?/?$ - [G,L]
+
+  # --- Estruturas antigas de permalink ---
+  RewriteRule ^arquivos/?$ / [R=301,L]
+  RewriteRule ^arquivos/([^/]+)/?$ /$1/ [R=301,L]
+  RewriteRule ^[0-9]{4}/[0-9]{2}(/[0-9]{2})?/([^/]+)/?$ /$2/ [R=301,L]
+  RewriteRule ^[0-9]+/([^/]+)/?$ /$1/ [R=301,L]
+  RewriteRule ^(author|autor)(/.*)?$ /sobre/ [R=301,L]
+  RewriteRule ^get/(.+)$ /wp-content/uploads/downloads/2013/08/$1 [R=301,L]
+  RewriteRule ^categoria/?$ / [R=301,L]
+  RewriteRule ^tag/?$ / [R=301,L]
+  RewriteRule ^palavra-chave/([^/]+)/?$ /tag/$1/ [R=301,L]
+
+  # --- Sufixos do WP que não existem mais (embed, AMP, trackback) ---
+  RewriteRule ^(?:arquivos/|[0-9]+/)?([^/]+)/(embed|amp|trackback)/?$ /$1/ [R=301,L]
+
+  # --- Endereços que o WP "adivinhava" e ainda recebem acesso ---
+  RewriteRule ^(search|busca)$ /busca/ [R=301,L]
+  RewriteRule ^blog/?$ / [R=301,L]
+  RewriteRule ^info/?$ /sobre/ [R=301,L]
+  RewriteRule ^publicidade/?$ /anuncie/ [R=301,L]
+</IfModule>
+
+# --- Cache (o Cloudflare respeita estes cabeçalhos) ---
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 10 minutes"
+  ExpiresByType text/html "access plus 10 minutes"
+  ExpiresByType application/rss+xml "access plus 1 hour"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/gif "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/x-icon "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType application/pdf "access plus 1 month"
+</IfModule>
+
+# Arquivos enviados ao site nunca executam como script.
+<FilesMatch "\.(php|phtml|cgi|pl|py|sh)$">
+  Require all denied
+</FilesMatch>

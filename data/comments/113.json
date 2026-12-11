@@ -1,0 +1,68 @@
+{
+ "comments": [
+  {
+   "id": 1082,
+   "author": "Alexandre Rauta",
+   "date": "2007-05-21T16:56:29-03:00",
+   "url": "http://www.blogadao.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Manoel, dicas muito boas, não sabia disso, até tinha te perguntado sobre estes números que vinham depois das palavras.</p>\n<p>O problema é que no Jacotei depois das palavras, está aparecendo virgulas que não fazem parte do texto, é estranho, parece que escrevi o texto errado, dá para me entender?</p>\n<p>Fiz um teste durante o dia todo ontem com o Jacotei e obtive 2 cliques apenas, isso não é nem 0,01% do que recebo no Buscapé. Será que estou fazendo algo errado?</p>\n<p>Aguardo contato.</p>\n<p>abração</p>"
+  },
+  {
+   "id": 1083,
+   "author": "Tonobohn",
+   "date": "2007-05-21T21:46:02-03:00",
+   "url": "http://www.oitopassos.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Manoel, seja sincero. O Jacotei está rendendo mais que o Buscapé?</p>"
+  },
+  {
+   "id": 1084,
+   "author": "Manoel Netto",
+   "date": "2007-05-21T21:54:28-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>No meu caso especí­fico, está. Alguns colegas blogueiros que migraram estão satisfeitos, outros ainda estão esperando a coisa andar, mas acredito que seja mais vantagem justamente por conta dos &#8220;cliques de baixa qualidade&#8221;.</p>"
+  },
+  {
+   "id": 1085,
+   "author": "Rodrigo Lopes",
+   "date": "2007-05-21T22:32:23-03:00",
+   "url": "http://anokz.info",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá manoel&#8230;</p>\n<p>Eu arrumei um bug, que já foi dito ai em cima&#8230;</p>\n<p>dá ví­rgula depois do texto no link inline!</p>\n<p>na linha 142:<br />\n$bpLink .= JC_doURL(trim($mtags[$i]), $categ) . &#8220;, &#8220;;</p>\n<p>Ai a ví­rgula é adicionada, então eu tirei ela dai&#8230;<br />\n$bpLink .= JC_doURL(trim($mtags[$i]), $categ);</p>\n<p>e coloquei na linha 145:<br />\n$bptags .= $bpLink. &#8220;, &#8220;;</p>\n<p>Sem mais problemas em relação a isso!<br />\nValeu!</p>"
+  },
+  {
+   "id": 1095,
+   "author": "Manoel Netto",
+   "date": "2007-05-22T11:31:05-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p><b>Olá Rodrigo,</b></p>\n<p>Sua implementação funciona na forma tradicional de uso, mas acarreta num outro problema. O script permite que a tag BP também seja uma lista, ou seja, [BP]termo1, termo2[/BP] e nesse caso a ví­rgula não seria implementada no meio da lista. </p>\n<p>A correção apropriada (que estou subindo para download) é a seguinte:</p>\n<p><b>Linha 142:</b><br />\n$bpLink .= JC_doURL(trim($mtags[$i]), $categ) . (($i&lt;count($mtags)-1)?&#8221;, &#8220;:&#8221;&#8221;);</p>\n<p><b>Linha 145:</b><br />\n$bptags .= $bpLink . (($m&lt;count($matches[0])-1)?&#8221;, &#8220;:&#8221;&#8221;);</p>\n<p>De qualquer forma, obrigado pelo empenho.</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 1192,
+   "author": "David F. Santos",
+   "date": "2007-05-28T16:35:38-03:00",
+   "url": "http://www.info-mundo.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Tu tem um exemplo de css? Pois como jacotei EW aparece no template sem nenhuma modificação fica dificil saber o nome do elemento.</p>"
+  },
+  {
+   "id": 1587,
+   "author": "Eduardo",
+   "date": "2007-06-20T20:35:10-03:00",
+   "url": "http://www.casodepolicia.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá, estou enfrentando um problema, se puder auxiliar fico grato.<br />\nEu coloquei as palavras-chave seguidas de &#8220;:&#8221; e o número da categoria, e selecionei produtos que tenham a ver com meu blog direto no buscador. Só que para alguns produtos aparece que nada foi encontrado após a busca, entretanto é só digitar novamente exatamente o termo colocado no plugin que o Jacotei encontra, e na categoria certa.<br />\nE isso só para alguns produtos que coloquei lá, como &#8220;Dicas de Concurso&#8221; ou &#8220;Memorização&#8221;, que não mostra resultado algum, ou &#8220;Câmera Fotográfica Digital&#8221;, que leva prum resultado de apenas 3 produtos &#8220;chulés&#8221;, enquanto o mesmo termo digitado, na mesma categoria, mostra os resultados que eu pretendia mostrar.<br />\nOnde estou errando ? Acho que estou perdendo muito, pois só vi esse problema semanas após ter configurado, pois não sabia que era permitido checar os links clicando e não entrando na loja.<br />\nObrigado de antemão só pela disponibilização do plugin ;)</p>"
+  }
+ ],
+ "mentions": []
+}

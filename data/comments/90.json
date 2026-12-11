@@ -1,0 +1,32 @@
+{
+ "comments": [
+  {
+   "id": 373,
+   "author": "José Oliveira",
+   "date": "2007-04-08T14:53:35-03:00",
+   "url": "http://http//semqueijo.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Como fazer para que os feeds sejam exibidos apenas no rss?</p>"
+  },
+  {
+   "id": 377,
+   "author": "Lu",
+   "date": "2007-04-09T18:03:14-03:00",
+   "url": "http://diadefolga.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Manoel, o feed está resumido&#8230; desse jeito, não dá pra ler nem no agregador, nem aqui. :P</p>"
+  },
+  {
+   "id": 381,
+   "author": "Michel Costa",
+   "date": "2007-04-10T23:55:27-03:00",
+   "url": "http://www.miscwebsite.net/blog/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá&#8230;</p>\n<p>Poderia dizer como se faz isso?? De escrever só para os &#8220;feedelizados&#8221;!?</p>"
+  }
+ ],
+ "mentions": []
+}

@@ -1,0 +1,49 @@
+{
+ "comments": [
+  {
+   "id": 7,
+   "author": "Wagner Rodrigues",
+   "date": "2006-12-03T13:10:42-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Decisão coerente. Não faço coro para aqueles que querem impor a qualquer custo o uso de uma resolução. Estão na contra-mão. Parabéns pelo blog.</p>"
+  },
+  {
+   "id": 42,
+   "author": "Assunção Jr.",
+   "date": "2006-12-14T15:52:10-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Ótimo ponto de vista sobre a questão, 1024&#215;768 ainda tá longe de ser padrão no Brasil, mesmo com a crescente venda de menlres monitores.<br />\nTenho até uma experiência engraçada: ajudei um amigo a comprar um micro e ele veio configurda para resolução de 800&#215;600 e num belo domingo ele me apareceu em minha casa exclamanda &#8220;aquele monitor é uma mer*@, em menos de duas semanas já dei defeito&#8221;, e eu logo fui na casa dele verificar o problema, quando vi o problema fiquei p da vida e dei logo um &#8220;sabão&#8221; nele e expliquei que aquilo &#8211; mudar a resolução de tela 800&#215;600 pra 1024 não é defeito é recurso, uma vantagem&#8230; Moral da história &#8220;3. Por falta de habilidade ou mesmo de conhecimento, muitos usuários nunca mudam a resolução padrão do monitor ao comprar seu computador, mantendo-o daquela forma ou porque não sabem mudar ou porque não sabem que pode-se mudar.&#8221;. :D</p>"
+  },
+  {
+   "id": 46,
+   "author": "André",
+   "date": "2006-12-16T18:59:09-03:00",
+   "url": "http://coridora.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Achei muito bom seu ponto de vista. Acho que ignorar uma boa navegação a usuários de uma resolução (no caso, 800&#215;600) contraria as idéias de acessibilidade.. ignorar uma quantia significativa de usuários (no caso do BrunoTorres, por exemplo, 20% dos usuários) seria como voltar í  sites que só funcionam em um browser, ao meu ver.</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 6,
+   "author": "O que você acha de esquecer 800 x 600? » Revolução Etc - Web Standards em uma casca de noz!",
+   "date": "2006-12-03T10:38:08-03:00",
+   "url": "http://www.revolucao.etc.br/archives/o-que-voce-acha-de-esquecer-800-x-600/"
+  },
+  {
+   "id": 72,
+   "author": "Tecnocracia : Estado Tecnológico » Estatí­sticas 2006",
+   "date": "2007-01-02T16:49:35-03:00",
+   "url": "http://tecnocracia.com.br/32/estatisticas-2006/"
+  },
+  {
+   "id": 12661,
+   "author": "Estatí­sticas 2006 » Tecnocracia : Estado Tecnológico",
+   "date": "2008-11-22T21:22:45-03:00",
+   "url": "http://tecnocracia.com.br/arquivos/estatisticas-2006"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "comments": [
+  {
+   "id": 56,
+   "author": "Lucas Castro",
+   "date": "2006-12-19T11:48:20-03:00",
+   "url": "http://above.wordpress.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>O meu assim que eu tiver um tempo sai hehe</p>\n<p>Sobre compartilhar, apesar de ser óbvio, muitos não se dão o trabalho. Adoram as vantagens da wikipedia, mas quantos já contribuiram de alguma forma?</p>"
+  },
+  {
+   "id": 4201,
+   "author": "Thiago",
+   "date": "2007-10-16T11:04:26-02:00",
+   "url": "http://www.pevermelho.net/thiago/2007/10/16/opml-rss-e-afins/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá! Manoel, não podia também ficar de fora&#8230; Resolvi compartilhar meus feeds. [&#8230;] Manoel Netto [&#8230;]</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 52,
+   "author": "Compartilhando seus feeds e blogroll com OPML » Revolução Etc - Web Standards em uma casca de noz!",
+   "date": "2006-12-18T12:34:53-03:00",
+   "url": "http://www.revolucao.etc.br/archives/compartilhando-seus-feeds-e-blogroll-com-opml/"
+  },
+  {
+   "id": 57,
+   "author": "Rafael Oliveira | Blog » Rapidinhas…",
+   "date": "2006-12-20T09:04:23-03:00",
+   "url": "http://blog.dies-irae.us/arquivo/2006/12/20/rapidinhas/"
+  }
+ ]
+}

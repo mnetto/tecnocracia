@@ -1,0 +1,31 @@
+{
+ "comments": [
+  {
+   "id": 1798,
+   "author": "Bruno Alves",
+   "date": "2007-07-01T06:25:51-03:00",
+   "url": "http://www.brpoint.net/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Deixar o nofollow nos textos que estão chegando eu concordo, não concordava, mesmo era na home.</p>\n<p>Explico: Eles ou a comunidade não têm qualquer controle sobre os links que estão chegando e o follow poderia ser um grande estí­mulo ao spam (mesmo sem ele já existe muito, imagine com).</p>\n<p>Já os textos que chegaram a home, foram votados e confirmados como textos confiáveis e/ou relevantes pela comunidade do site, portanto não haveria sentido serem tratados como links desconhecidos.</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 1849,
+   "author": "Assunção Júnior",
+   "date": "2007-07-01T20:56:14-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Acho que os camaradas da via6 estão dando a mesma mancada da wikipedia ao inserir o atributo &#8216;rel=&#8221;nofallow&#8221;&#8216; nos links, não sei bem o porquê disso, mas acredito que isso é uma baita sacanagem conosco, afinal se não produzirmos conteúdo &#8216;eles&#8217; não exitirão mais&#8230;</p>"
+  },
+  {
+   "id": 1863,
+   "author": "Manoel Netto",
+   "date": "2007-07-01T21:54:00-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Brunão, entendo esse lado do spam mas ainda discordo do nofollow. Eles deveriam implementar uma deleção automática depois de X tempos sem votos. Da mesma forma já existe o &#8220;marcar item como duplicado&#8221; que faz um trabalho bom. Filtro dado pelo usuário, melhor ferramenta.</p>\n<p>Assunção, é isso aí­. Acho sacanagem.</p>\n<p>Pessoal, obrigado pela força e participação ativa nos artigos. Não seria possí­vel sem o apoio de vocês.</p>"
+  }
+ ],
+ "mentions": []
+}

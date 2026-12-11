@@ -1,0 +1,38 @@
+{
+ "comments": [
+  {
+   "id": 75,
+   "author": "Felipe Diesel",
+   "date": "2007-01-04T17:21:49-03:00",
+   "url": "http://felipediesel.net",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Podiam até comprar uma ilha e fazer o que quiserem na beira da praia! Não entendo como isso chegou até esse ponto&#8230;</p>"
+  },
+  {
+   "id": 76,
+   "author": "Orlando Ferreira",
+   "date": "2007-01-05T08:47:42-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>hehe&#8230; fica bravo não, fião&#8230; acontece&#8230;<br />\ncomo diz o meu, velho e sábio, pai: Gente boba e estrada torta não acabam nunca.</p>\n<p>o Sr. Desesmbragador que assinou, e o técnico que escreveu laudo que embasou esse impropério, são de um tempo em que haviam meios de se controlar as pessoas através da filtragem e manipulação da informação. Uma época que o sonho de todo megalomaní­aco era ser um ditador e vestir uma farda verde, mesmo que fosse de algum paizinho no meio do nada e esquecido por Deus.</p>\n<p>E como eles teriam ficado famosos e felizes, como nos tempos em que tinham ereções, se fosse possí­vel controlar, mesmo que minimamente, a vida de um paí­s continental inteiro.</p>\n<p>É, realmente, todo esse barulho por causa de uma banalidade colossal&#8230; (e falando da fama que se foi)nem a Carla Peres conseguiria superar esses dois com essa ideia de bloquear conteúdo.</p>\n<p>Eles e o senhor Eduardo Azeredo, com a sua brilhante ideia de identificar todos os internautas e monitorar seus passos, depois da enchorrada de crí­ticas de toda espécie, devem estar pensando que seria melhor que tivessem ficado dormindo.</p>\n<p>Viva a Internet e a era da informação sem controle!</p>"
+  },
+  {
+   "id": 16429,
+   "author": "Associação Abusando",
+   "date": "2009-03-27T00:03:07-03:00",
+   "url": "http://www.abusando.info",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Todos falam em liberdade na rede, mas sequer perceberam que TODOS os e-mails no Brasil estão grampeados. Todas as pessoas que te encaminharam e-mails nos últimos meses estão logados. </p>\n<p>A técnica é simples: ao encaminhar um e-mail ao Governador do seu Estado ou para o CyberCrimes o servidor do governo (ou provedor)  irá verificar se você é ou não é um spanner em um centro de anti-spam chamado TQMCube que juridicamente fica na Geórgia / USA. Na prática tudo acontece aqui no Brasil em um servidor espelho, que contém log de TODOS que mandaram e-mails no Brasil e ainda podem bloquear somente o seu por SPAM. Além do governo, TODOS os provedores no Brasil receberam o kit anti-spam do Comitê Gestor Internet do Brasil (CGI.br/NIC.br/CERT.br), portanto ninguém escapa do grampo nos e-mails brasileiros.</p>\n<p>Até TODAS as visitas web de TODOS no Brasil estão sendo grampeados e ainda podem bloquear somente ex. para os juí­zes alegando &#8220;site supostamente com ví­rus&#8221;. </p>\n<p>Nos servidores da Justiça instalaram filtros que analisam o conteúdo do e-mail e bloqueiam alegando SPAM. Quem vai ser maluco a ponto de enviar centenas de e-mails vendendo produtos para a Justiça? E-mails contendo palavras como abusando.info são negados imediatamente pela Justiça.</p>\n<p>Ninguém escapa, nem governador, nem parlamentar, nem o governo, nem a Justiça e muito menos nós pobres internautas. </p>\n<p>Veja detalhes em <a href=\\\"http://www.abusando.info/denuncias/grampo.pdf\\\" rel=\\\"nofollow ugc\\\">http://www.abusando.info/denuncias/grampo.pdf</a><br />\ne salve uma copia em seu site. </p>\n<p>Mas mude antes o seu DNS (veja em <a href=\\\"http://www.internetprotegida.org.br\\\" rel=\\\"nofollow ugc\\\">http://www.internetprotegida.org.br</a>) para evitar que você seja o próximo a ser monitorado.</p>\n<p>Abusando<br />\n<a href=\\\"http://www.abusando.info\\\" rel=\\\"nofollow ugc\\\">http://www.abusando.info</a><br />\n<a href=\\\"mailto:[e-mail removido]\\\" rel=\\\"nofollow ugc\\\">[e-mail removido]</a></p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 3972,
+   "author": "Processos judiciais em tempos de Web 2.0 » Tecnocracia : Estado Tecnológico",
+   "date": "2007-10-05T10:24:21-03:00",
+   "url": "http://new.tecnocracia.com.br/arquivos/processos-judiciais-em-tempos-de-web-20"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "comments": [
+  {
+   "id": 317,
+   "author": "isaque.vieira",
+   "date": "2007-03-30T00:02:28-03:00",
+   "url": "http://www.opinabrasil.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Interessante.<br />\nIsso mostra que a missão dos prestadores de serviço e muito dificil.<br />\nDo que adianta existir mais e mais recursos de segurança se os usuarios são a maior falha de qualquer sistema.</p>"
+  },
+  {
+   "id": 318,
+   "author": "Ataliba",
+   "date": "2007-03-30T11:07:27-03:00",
+   "url": "http://www.ataliba.eti.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Na realidade, isto mostra o quanto os brasileiros, no geral, estão se tornando preguiçosos no quesito pensar/ler &#8230;</p>"
+  },
+  {
+   "id": 319,
+   "author": "Fagner Souza",
+   "date": "2007-03-30T14:55:12-03:00",
+   "url": "http://cavanhascavanhas.com/2007/03/30/meme-blog-escrevo-por-paixo-ou-por-dinheiro/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Olá Manoel,<br />\nVenho ti convidar a participar de um meme.<br />\nGostaria muito que participasse,<br />\nabração</p>"
+  },
+  {
+   "id": 321,
+   "author": "Emanuel Felipe",
+   "date": "2007-03-30T23:16:17-03:00",
+   "url": "http://emanuelfelipe.net/blog/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Muito interessante o experimento, parabéns pela idéia e por colocá-la em prática. Mas vejo um problema: acho que o principal motivo de &#8220;nenhum&#8221; paraquedista ler o conteúdo se dá pelo seguinte fato: ele deduz pelo tí­tulo que trata-se de uma ferramenta para roubar senhas, e como a maioria das pessoas, tenta usá-la sem ler as instruções.</p>\n<p>Steve Krug em seu livro fala um pouco sobre esse fato de que as pessoas tendem a tentar usar sistemas por conta própria e só procuram ajuda quando não sabem mais o que fazer.</p>\n<p>Não desmerecendo o experimento e muito menos o resultado obviamente (inclusive concordo com ele), mas acredito que seria mais fiel se tivessemos por exemplo apenas um link destacado do texto.</p>"
+  },
+  {
+   "id": 340,
+   "author": "j. noronha",
+   "date": "2007-04-04T16:08:25-03:00",
+   "url": "http://www.ofimdavarzea.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Mesmo os que lêem são uma piada, escrevi um post &#8220;como roubar senha do msn&#8221;, que basicamente dizia para pegar a senha quando ninguém estivesse olhando e sair correndo. Teve um que me xingou dizendo que não funcionava! Fico pensando como ele tentou fazer isso,</p>"
+  },
+  {
+   "id": 393,
+   "author": "Aluisio Saboya",
+   "date": "2007-04-12T01:56:49-03:00",
+   "url": "http://www.aluisiosaboya.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>ahhhhhh eu sou um paraquedista.. mas eu leio, concordo com você e o cardoso , o numero de blogs cada vez mais aumentando creio eu que também a preguiça de muitos, pos a tentação parar crescer rapido sem muito esforço é fácil, tem muito que depois de 1 unico comenentário diz no final, ta linkado ae valeu?! como assim! parece aqueles fakes de orkut que lhe adicionam do nada! mas enfim.. espero que um dia isso melhore, abraço!</p>"
+  },
+  {
+   "id": 3658,
+   "author": "José Alves",
+   "date": "2007-09-17T16:39:24-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Boa tarde,</p>\n<p>Gostaria de saber se tenho como recuperar meu e-mail do hotmail que foi roubado. Eu não me lembro do e-mail alternativo.<br />\nAgora o ladrão está usando meu e-mail ([e-mail removido])roubado para anunciar em um site (quebarato)e trair pessoas para uma loja virtual falsa por nome de &#8220;precobom.net</p>\n<p>Se houver uma solução me ajudem por favor porque este e-mail é de trabalho.</p>\n<p>Ficarei agradecido.</p>"
+  },
+  {
+   "id": 19715,
+   "author": "Max",
+   "date": "2009-07-14T10:24:12-03:00",
+   "parent": 340,
+   "source": "wordpress",
+   "html": "<p>Hilário. Também fiquei imaginando como ele tentou fazer isso&#8230; vai entender.</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 14602,
+   "author": "O usuário é a maior falha de segurança que existe » Tecnocracia : Estado Tecnológico",
+   "date": "2009-02-01T15:42:30-03:00",
+   "url": "http://tecnocracia.com.br/arquivos/o-usuario-e-a-maior-falha-de-seguranca-que-existe"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "comments": [
+  {
+   "id": 50587,
+   "author": "Lucho",
+   "date": "2009-12-10T14:08:42-03:00",
+   "url": "http://blog-do-lucho.blogspot.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Já recebi esse golpe tanto como uma mensagem do Bradesco, como uma mensagem do Banco do Brasil.</p>\n<p>E o pior é que eu tenho conta nesses dois bancos.</p>"
+  },
+  {
+   "id": 50588,
+   "author": "Samix",
+   "date": "2009-12-15T08:11:11-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Faltou tambem comentar o e-mail do remetente. Eles não são do domínio do banco bradesco e sim de outras empresas sérias que efetivamente existem no brasil. Me parece que os administradores desdes servidores de email de onde partiram os mesmos desconhecem o envio irregular, e estes emails gerados e enviados automaticamente por um worm que se instala na rede de empresas, infecta o micro onde está instalado o servidor de emails e envia a vários destinatários as mensagens de golpe.</p>"
+  },
+  {
+   "id": 50591,
+   "author": "ANONIMO",
+   "date": "2010-06-03T08:38:23-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>VEJA SÓ O QUE EU RECEBI:EU QUASE ACREDITEI SEM TER CONTA BANCARIA&#8230;<br />\n |</p>\n<p> Exibição completa</p>\n<p> Os anexos, as imagens e os links desta mensagem foram bloqueados para sua segurança. Mostrar conteúdo<br />\nBradesco Internet Banking‏<br />\nDe:  <a href=\\\"mailto:[e-mail removido]\\\" rel=\\\"nofollow ugc\\\">[e-mail removido]</a><br />\n Você pode não conhecer este remetente.Marcar como confiável|Marcar como lixo<br />\nEnviada: terça-feira, 1 de junho de 2010 20:28:08<br />\nPara:  <a href=\\\"mailto:[e-mail removido]\\\" rel=\\\"nofollow ugc\\\">[e-mail removido]</a> </p>\n<p>Bradesco S/A</p>\n<p>ID do Cliente:</p>\n<p>BR008953</p>\n<p>Prezado Cliente, <a href=\\\"mailto:[e-mail removido]\\\" rel=\\\"nofollow ugc\\\">[e-mail removido]</a><br />\nPor motivos de segurança comunicamos a todos os clientes que, visando barrar o constante aumento de fraudes no Internet Banking Bradesco será obrigatório<br />\nrealizar a Atualização do seu Cartão de Chaves de Segurança. </p>\n<p>Caso não efetue a sua Atualização obrigatória com urgência, o acesso via Caixas-Eletrônicos<br />\ne Internet-Banking será suspenso.</p>\n<p>Utilize o botão abaixo para efetuar a atualização:</p>\n<p>Atualizar Dados<br />\nAgora </p>\n<p>Atenção: A Atualização obrigatória é de responsabilidade do cliente. O Banco Bradesco S/A não se responsabilizará por danos sofridos caso as chaves não sejam atualizadas.</p>\n<p>| Bradesco Notícias | Fale Conosco | Oportunidades de Carreira | Politica de Qualidade | Política de RH | Rede de Atendimento |<br />\n© Bradesco S/A 2010</p>"
+  },
+  {
+   "id": 50592,
+   "author": "Susana Araújo",
+   "date": "2010-09-13T20:05:24-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Tem graça que eu, estando em Portugal tambem recebi um email desses&#8230; (loool) Como se em Portugfal existisse Bradesco e como se eu me desse ao trabalho de ir ao Brasil para abrir uma conta no Bradesco&#8230; Mas realmente começam a ficar chatos, ja é o 15o email que recebo com conteudo semelhante&#8230; Sorte que o meu antivirus detecta sites falsos&#8230; Abram a pestana, os lampiões andam ai a tentar pilhar o que é nosso, fruto do nosso trabalho.. Atenção, pessoal!</p>"
+  },
+  {
+   "id": 50593,
+   "author": "/jonas",
+   "date": "2012-01-23T12:24:04-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Tambem recebi um presentinho destes, mas desconfiei e procurei me inteirar mais, e dei de cara com asta declarações. Peço a todos que se atentem. Por melhor que sejam as aparências, podemos nos enganar.<br />\nVamos no &#8220;ANTENAR&#8221;, como dizem os jovens por ai.</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 50589,
+   "author": "Dia da Internet Segura 2010. « Phobos e Deimos",
+   "date": "2010-02-09T12:21:40-03:00",
+   "url": "http://phobosedeimos.wordpress.com/2010/02/09/dia-da-internet-segura-2010/"
+  },
+  {
+   "id": 50590,
+   "author": "E-GOV Blog» Arquivo do Blog » Dia da Internet Segura 2010: 9 de fevereiro",
+   "date": "2010-02-10T06:09:41-03:00",
+   "url": "http://egovblog.ciasc.gov.br/2010/02/10/dia-da-internet-segura-2010-9-de-fevereiro/"
+  }
+ ]
+}

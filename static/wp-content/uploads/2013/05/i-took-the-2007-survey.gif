@@ -1,0 +1,324 @@
+
+
+<!doctype html>
+
+<!--[if lt IE 7]> <html class="no-js ie ie6 lt-ie10 lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js ie ie7 lt-ie10 lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js ie ie8 lt-ie10 lt-ie9" lang="en"> <![endif]-->
+<!--[if IE 9]>    <html class="no-js ie ie9 lt-ie10" lang="en"> <![endif]-->
+<!--[if gt IE 9]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+
+<head>
+
+	<meta charset="utf-8">
+	
+	<link rel="dns-prefetch" href="//assets.aneventapart.com" />
+	
+	<link rel="alternate" type="application/rss+xml" title="An Event Apart News Feed (RSS)" href="/news/rss2" />
+	
+	<meta http-equiv="imagetoolbar" content="false" />
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+	<link rel="stylesheet" href="http://assets.aneventapart.com/cache/131163c614a51ddf69a90c5f2daadbeea55a3767.1366228026.css" /><link rel="stylesheet" href="http://assets.aneventapart.com/cache/65ef86e12b26149ec13dde6cd16ca3be1d3684bf.0000000000.css" />
+
+	<script src="//assets.aneventapart.com/_/js/libs/modernizr-custom.js?v1"></script>
+	
+	<script src="//use.typekit.net/efh6ywz.js"></script>
+	<script>try{Typekit.load();}catch(e){}</script>
+	
+	<title></title>
+	<meta name="description" content="" />
+	
+	<meta property="og:title" content="" />
+	<meta property="og:description" content="" />
+	<meta property="og:image" content="" />
+
+</head>
+
+<body>
+	
+	
+	<div class="full-width-wrapper">
+
+				<header id="top" class="main-header" role="banner">
+		
+			<h1><a class="main-logo" href="/" tabindex="1">An Event Apart</a></h1>
+
+			<a class="go-to-nav" href="#main-nav" title="skip to nav" tabindex="-1">☰ Menu</a>
+			
+		</header>
+			
+		
+		
+		<article role="article" class="complex-page dotted-title-page">
+		
+			<h1>Dagnabbit: 404.</h1>
+			
+			<p>For reasons passing understanding, the page you were looking for doesn't seem to exist. Perhaps you were looking for one of the events on our schedule?</p>
+			
+			<p>We've recently rebuilt our site, and while we tried to redirect old pages to the right place, maybe we missed some. The old site is located at <a href="http://archive.aneventapart.com">archive.aneventapart.com</a>; try looking there — and feel free to let us know if you can't find what you're looking for.</p>
+			
+			<ul class="event-thumbnails">
+				
+				<li>
+					
+					<figure class="event-image-thumb limited-availability conference-sold-out">
+						<a href="/event/boston-2013" aria-hidden="true" role="presentation" tabindex="-1"><img src="http://assets.aneventapart.com/images/made/images/uploads/cities/boston_216_122_c1.jpg" width="216" height="122" alt="" /></a>
+						
+								
+							<a class="flag" href="/event/boston-2013" title="Order tickets from the store" tabindex="-1"><span>Workshop Only</span></a>
+
+		
+					</figure>
+					
+					<h2><a href="/event/boston-2013">Boston</a></h2>
+					
+					<p>Boston Marriott Copley Place</p>
+					
+					<time class="hero-date" datetime="2013-06-24T01:00:01-05:00">
+	June 24-26, 2013</time>
+					
+										
+				</li><!--
+			
+				--><li>
+					
+					<figure class="event-image-thumb on-sale">
+						<a href="/event/washington-dc-2013" aria-hidden="true" role="presentation" tabindex="-1"><img src="http://assets.aneventapart.com/images/made/images/uploads/cities/dc_216_122_c1.jpg" width="216" height="122" alt="" /></a>
+						
+								
+							<a class="flag" href="/event/washington-dc-2013" title="Order tickets from the store" tabindex="-1"><span>Register Now!</span></a>
+
+		
+					</figure>
+					
+					<h2><a href="/event/washington-dc-2013">Washington DC</a></h2>
+					
+					<p>Westin Alexandria</p>
+					
+					<time class="hero-date" datetime="2013-08-05T01:00:01-05:00">
+	August 5-7, 2013</time>
+					
+										
+				</li><!--
+			
+				--><li>
+					
+					<figure class="event-image-thumb limited-availability conference-sold-out">
+						<a href="/event/chicago-2013" aria-hidden="true" role="presentation" tabindex="-1"><img src="http://assets.aneventapart.com/images/made/images/uploads/cities/aea_chicago_1188x360_216_122_c1.jpg" width="216" height="122" alt="" /></a>
+						
+								
+							<a class="flag" href="/event/chicago-2013" title="Order tickets from the store" tabindex="-1"><span>Workshop Only</span></a>
+
+		
+					</figure>
+					
+					<h2><a href="/event/chicago-2013">Chicago</a></h2>
+					
+					<p>Westin Chicago River North</p>
+					
+					<time class="hero-date" datetime="2013-08-26T01:00:01-05:00">
+	August 26-28, 2013</time>
+					
+										
+				</li><!--
+			
+				--><li>
+					
+					<figure class="event-image-thumb on-sale">
+						<a href="/event/austin-2013" aria-hidden="true" role="presentation" tabindex="-1"><img src="http://assets.aneventapart.com/images/made/images/uploads/cities/austin_216_122_c1.jpg" width="216" height="122" alt="" /></a>
+						
+								
+							<a class="flag" href="/event/austin-2013" title="Order tickets from the store" tabindex="-1"><span>Register Now!</span></a>
+
+		
+					</figure>
+					
+					<h2><a href="/event/austin-2013">Austin</a></h2>
+					
+					<p>The Hilton Austin</p>
+					
+					<time class="hero-date" datetime="2013-09-30T01:00:01-05:00">
+	September 30-October 2, 2013</time>
+					
+										
+				</li><!--
+			
+				--><li>
+					
+					<figure class="event-image-thumb on-sale">
+						<a href="/event/san-francisco-2013" aria-hidden="true" role="presentation" tabindex="-1"><img src="http://assets.aneventapart.com/images/made/images/uploads/cities/sf_216_122_c1.jpg" width="216" height="122" alt="" /></a>
+						
+								
+							<a class="flag" href="/event/san-francisco-2013" title="Order tickets from the store" tabindex="-1"><span>Register Now!</span></a>
+
+		
+					</figure>
+					
+					<h2><a href="/event/san-francisco-2013">San Francisco</a></h2>
+					
+					<p>The Palace Hotel</p>
+					
+					<time class="hero-date" datetime="2013-12-09T02:00:01-05:00">
+	December 9-11, 2013</time>
+					
+										
+				</li><!--
+			
+				-->
+			
+			</ul>
+			
+			
+			
+			<blockquote class="testimonial">
+			
+				<p>&ldquo;The passion the presenters have for their work is evident and it makes me proud to be in the same&nbsp;field.&rdquo;</p>
+				
+				<footer><b class="name">Anne C. Fowler</b> </footer>
+			
+			</blockquote>
+			
+		
+		</article>
+		
+				<aside class="page-breaker" role="list">
+		
+			<h1 class="dot-thru-header"><span>Sponsored by:</span></h1>
+		
+			<ul class="sponsor-list">
+				
+				<li><a href="http://mailchimp.com"><img src="http://assets.aneventapart.com/images/uploads/sponsors/logo_mailchimp_139x34.png" alt="Mailchimp" width="139" height="34" /></a></li><!--
+				-->
+				<li><a href="http://mediatemple.net/"><img src="http://assets.aneventapart.com/images/uploads/sponsors/logo_sponsor_media-temple.png" alt="(mt) Media Temple" width="101" height="40" /></a></li><!--
+				-->
+				<li><a href="http://squarespace.com/"><img src="http://assets.aneventapart.com/images/uploads/sponsors/logo_sponsor_squarespace_st_96.png" alt="Squarespace" width="96" height="66" /></a></li><!--
+				-->
+				<li><a href="http://vitamintalent.com"><img src="http://assets.aneventapart.com/images/uploads/sponsors/logo_sponsor_vitamin-t.png" alt="Vitamin T" width="86" height="86" /></a></li><!--
+				-->
+			</ul>
+		
+		</aside>
+	
+	</div><!-- /full-width-wrapper -->
+		
+		<nav id="main-nav" class="main-nav" role="navigation">
+	
+		<ul>
+			<li><a href="/about" tabindex="2">About</a></li><!--
+			--><li><a href="/news" tabindex="3">News</a></li><!--
+			--><li><a href="/events" tabindex="4">Events</a></li><!--
+			--><li><a href="/who-attends" tabindex="5">Should You Attend?</a></li><!--
+			--><li><a href="/registration-information" tabindex="6">Registration Info</a></li><!--
+			--><li class="register-nav-item"><a href="https://store.aneventapart.com/" tabindex="7">Register</a></li><!--
+			--><li class="backtotop-nav-item"><a href="#top" tabindex="-1">⇪ Back to Top</a></li>
+		</ul>
+	
+	</nav>
+	
+		<footer id="global-footer" class="global-footer">
+	
+		<div class="full-width-wrapper">
+	
+			<section class="footer-section">
+				
+				<h1>Learn about AEA</h1>
+				
+				<ul>
+					<li><a href="/">Home</a></li>
+					<li><a href="/about">About Us</a></li>
+					<li><a href="/news">News</a></li>
+				</ul>
+			
+			</section><!--
+		
+			--><section class="footer-section">
+				
+				<h1>Attend an Event</h1>
+				
+				<ul>
+					<li><a href="/events">Events</a></li>
+					<li><a href="/registration-information">Registration Info</a></li>
+					<li><a href="/events">Register</a></li>
+				</ul>
+			
+			</section><!--
+		
+			--><section class="footer-section">
+				
+				<h1>Connect with AEA</h1>
+				
+				<ul>
+					<li><a href="/contact">Contact Us</a></li>
+					<li><a href="/subscribe">Newsletter</a></li>
+					<li><a href="/news/rss2">RSS</a></li>
+					<li><a href="http://twitter.com/aneventapart">Twitter</a></li>
+					<li><a href="http://facebook.com/An.Event.Apart">Facebook</a></li>
+				</ul>
+			
+			</section><!--
+		
+			--><section class="footer-section far-right">
+				
+				<h1>Credits</h1>
+				
+				<h2>Fonts:</h2>
+				<ul class="credits">
+					<li><cite>Freight Sans Pro</cite> from <a href="https://typekit.com/fonts/freight-sans-pro">Typekit</a></li>
+					<li><cite>Pacifico</cite> from <a href="http://www.google.com/webfonts/specimen/Pacifico">Google Fonts</a></li>
+				</ul>
+				
+				<hr>
+				
+				<h2 class="image-credits">Photos:</h2>
+				<ul id="image-credits" class="credits image-credits"></ul>
+			
+			</section><!--
+		
+			--><section class="footer-section full-width">
+			
+				<ul class="partnerLogos">
+					<li><a href="http://abookapart.com" title="Associated with A Book Apart"><span class="logo-sprite ABA"></span></a></li>
+					<li><a href="http://happycog.com" title="Associated with Happy Cog"><span class="logo-sprite HC"></span></a></li>
+					<li><a href="http://enginehosting.com" title="Hosting provided by EngineHosting"><span class="logo-sprite EH"></span></a></li>
+				</ul>
+			
+				<p class="copyright"><b>For People Who Make Websites.</b> Copyright &copy; 2005-2013 An Event Apart LLC</p>
+			
+			</section>
+		
+		</div>
+	
+	</footer>
+
+	<!-- Prompt IE 6 users to install Chrome Frame. Remove this if you support IE 6.
+		 chromium.org/developers/how-tos/chrome-frame-getting-started -->
+	<!--[if lt IE 7]><p class="chromeframe">Your browser is <em>ancient!</em> <a href="http://browsehappy.com/">We highly suggest upgrading to a different browser</a>, or maybe try <a href="http://www.google.com/chromeframe/?redirect=true">installing Google Chrome Frame</a> to make everyday web surfing a better experience.</p><![endif]-->	
+
+	<!-- Follow the action!
+			   _  _           ______          
+			 _| || |_   /\   |  ____|   /\    
+			|_  __  _| /  \  | |__     /  \   
+			 _| || |_ / /\ \ |  __|   / /\ \  
+			|_  __  _/ ____ \| |____ / ____ \ 
+			  |_||_|/_/    \_\______/_/    \_\
+	
+	-->
+	
+
+	<!-- Grab Google CDN's jQuery, with a protocol relative URL; fall back to local if offline -->
+	<script src="//ajax.googleapis.com/ajax/libs/jquery/1.8.2/jquery.min.js"></script>
+	<script>window.jQuery || document.write('<script src="http://assets.aneventapart.com/_/js/libs/jquery-1.8.2.min.js"><\/script>')</script>
+	
+	<script src="http://assets.aneventapart.com/cache/fc411c010e174e1db091183372d4fa1653699605.1354387098.js"></script>
+	
+	<script>
+	var _gaq=[['_setAccount','UA-15024261-2'],['_trackPageview']];
+	(function(d,t){var g=d.createElement(t),s=d.getElementsByTagName(t)[0];
+	g.src=('https:'==location.protocol?'//ssl':'//www')+'.google-analytics.com/ga.js';
+	s.parentNode.insertBefore(g,s)}(document,'script'));
+	</script>
+
+</body>
+</html>

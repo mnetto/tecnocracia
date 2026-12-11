@@ -1,0 +1,46 @@
+{
+ "comments": [
+  {
+   "id": 21634,
+   "author": "Bruno Aguiar",
+   "date": "2009-10-28T01:06:08-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>O site da Symantec tem o preço de R$79,00</p>\n<p><a href=\\\"http://shop.symantecstore.com/servlet/ControllerServlet?Action=DisplayPage&amp;Locale=pt_BR&amp;SiteID=symanbr&amp;id=ProductDetailsPage&amp;productID=152584700&amp;resid=sny3oAoHAigAADDNMacAAAAI&amp;rests=1256701831547\\\" rel=\\\"nofollow ugc\\\">http://shop.symantecstore.com/servlet/ControllerServlet?Action=DisplayPage&#038;Locale=pt_BR&#038;SiteID=symanbr&#038;id=ProductDetailsPage&#038;productID=152584700&#038;resid=sny3oAoHAigAADDNMacAAAAI&#038;rests=1256701831547</a></p>"
+  },
+  {
+   "id": 21635,
+   "author": "Hélder Almeida",
+   "date": "2009-10-28T01:12:32-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Possuo o Kaspersky Internet Security 2010 e até agora só me surpreendo positivamente. Rápido, completo, simples e muitos outros adjetivos. Mas algo neste post realmente me chamou a atenção, sobre o desempenho do NIS&#8230; terá mesmo uma performance tão boa?!</p>"
+  },
+  {
+   "id": 21680,
+   "author": "Rafael Arcanjo",
+   "date": "2009-10-28T19:19:59-03:00",
+   "url": "http://arcanjo.org",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Eu meio que traumatizei com os nortons do passado. Lentos, MUITO lentos.</p>\n<p>O preço tá convidativo, mas estou satisfeito com meu Avira.</p>"
+  },
+  {
+   "id": 22799,
+   "author": "Estêvão Macedo",
+   "date": "2009-11-29T06:43:39-03:00",
+   "url": "http://temaswindowsxp.blogspot.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>É complicado, qualquer assunto que envolva antivirus é extremamente complicado. Eu fiquei 2 anos pra encontrar um antivirus que não me desse problema, que seja eficiente prático e que funcione. Esse ano eu passei a usar vários e vários antiví­rus pra chegar em um que eu me adaptasse, finalmente cheguei: Panda Cloud Antivirus Beta. Já usei o norton aqui, mais uma versão antiga. E todas as pessoas em que conheço e já tiveram experiencias com o Norton, falam muito mal dele.. por isso criei uma repulssa pelo Norton. Espero que essa versão do Norton possa mudar esse meu pensamento.</p>"
+  }
+ ],
+ "mentions": [
+  {
+   "id": 22669,
+   "author": "Symantec Opens Public Beta of Norton 360 Version 4 | Neotech-r3",
+   "date": "2009-11-23T07:03:31-03:00",
+   "url": "http://neotech-r3.com/symantec-opens-public-beta-of-norton-360-version-4"
+  }
+ ]
+}

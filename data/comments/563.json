@@ -1,0 +1,141 @@
+{
+ "comments": [
+  {
+   "id": 15797,
+   "author": "jonathan",
+   "date": "2009-03-01T14:04:57-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>não gosto do captcha do registro .br, porque além de ser muito simples  de &#8220;quebrar&#8221; &#8211; provavelmente por culpa de alguém que manda fazer mas nao saber pra que serve. Ele torna não é muito usável para quem é daltonico.</p>\n<p>já usei a solução inteligentemente nomeada como captcha reverso, mas eu acredito que não funcionaria para um site grande, visto que quebrar o captcha é uma questão de custo beneficio e caso um google começasse a usar provavelmente isso se tornaria um &#8220;item&#8221; comum nos robôs</p>"
+  },
+  {
+   "id": 15800,
+   "author": "Danillo Nunes",
+   "date": "2009-03-01T16:04:55-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>A ideia parece ser boa a princí­pio, mas pensando como um spammer que já fez um bot capaz de quebrar imagens de CAPTCHAS simples, deve ser bem fácil fazê-los identificar os campos escondidos e, consequentemente, não preenchê-los.</p>"
+  },
+  {
+   "id": 15801,
+   "author": "Manoel Netto",
+   "date": "2009-03-01T17:03:46-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 15800,
+   "source": "wordpress",
+   "html": "<p>@Danillo,</p>\n<p>E o que você me diz se o campo tiver que ser preenchido com um valor padrão (sabido pelo sistema), aleatório e variável, e fazer isso com JavaScript (coisa que bot não executa)?</p>\n<p>A idéia do CAPTCHA reverso é mudar a visão de &#8220;identificar humanos&#8221; para &#8220;identificar robôs&#8221;, sacou?</p>\n<p>Porém, você está certo em um ponto: TODA e QUALQUER solução é passí­vel de quebra. Tudo é uma questão de tempo, apenas. ;-)</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 15802,
+   "author": "Manoel Netto",
+   "date": "2009-03-01T17:05:16-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 15797,
+   "source": "wordpress",
+   "html": "<p>@Jonathan,</p>\n<p>Eu acho o CAPTCHA do RegistroBR criativo, porém, tem seus problemas (como o fato de ignorar os color blinds). Outra coisa: como pode ter um link DIRETO para pular o CAPTCHA? Isso é FAIL total. Basta colocar o link (que é padrão) no seu robô e pronto ;-)</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 15805,
+   "author": "Junior",
+   "date": "2009-03-01T18:00:43-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>A versão sem desafio de imagem no Registro.BR oculta as informações de contato, ou seja, telefones e endereços, acredito que CAPTCHA foi colocado para proteger esta informação,  ou seja, não há nenhum FAIL no sistema do Registro.br</p>"
+  },
+  {
+   "id": 15812,
+   "author": "Fernando",
+   "date": "2009-03-02T00:39:31-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Corrige esse FAIL#2 pois pega mal&#8230; é óbvio que a versão sem o captcha oculta informações de contato.</p>"
+  },
+  {
+   "id": 15824,
+   "author": "Manoel Netto",
+   "date": "2009-03-02T11:55:45-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 15812,
+   "source": "wordpress",
+   "html": "<p>Fernando,<br />\nO CAPTCHA não é feito exclusivamente para evitar SPAM, como você pode ler no texto. Ele é feito principalmente para evitar consultas automatizadas ao seu serviço. A omissão das informações de contato não evitam a consulta automatizada. Eu sei quem registrou um domí­nio e quais os IDs responsáveis e posso fazer uma nova consulta só pelos IDs e saber quem é cada uma dessas pessoas.<br />\nSim, ainda é #FAIL, pois o CAPTCHA é apenas um meio termo limitador dos dados de contato, mas eu ainda consigo saber o principal do WHOIS: Who Is the registrant. ;-)<br />\nAbraço</p>"
+  },
+  {
+   "id": 15825,
+   "author": "Manoel Netto",
+   "date": "2009-03-02T11:57:47-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 15805,
+   "source": "wordpress",
+   "html": "<p>Júnior,<br />\nLeia a resposta ao Fernando.<br />\nPS: Pelo e-mail dos dois, presumo que sejam a mesma pessoa e o e-mail seja FAKE. Qual o problema em aparecer? Eu não desvalorizo comentários contrários í  minha opinião, pelo contrário.<br />\nAbraço</p>"
+  },
+  {
+   "id": 15835,
+   "author": "Tiago Bugarin",
+   "date": "2009-03-02T19:53:57-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Li ontem esse texto e hoje, bem por acaso, topei com isso aqui hoje. Acho que é o que buscava, Manoel.</p>\n<p><a href=\\\"http://wordpress.org/extend/plugins/js-antispam/\\\" rel=\\\"nofollow ugc\\\">http://wordpress.org/extend/plugins/js-antispam/</a></p>"
+  },
+  {
+   "id": 15871,
+   "author": "Diego Teixeira",
+   "date": "2009-03-04T04:43:04-03:00",
+   "url": "http://www.diegoteixeira.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>O registro.br não é #FAIL&#8230;</p>\n<p>ele libera algumas consultas pelo link direto sim, mas após isso, ele só libera informações do dominio, e para informações das Entidades ele só deixa passar se for pelo CAPTCHA.</p>\n<p>[]&#8217;s</p>"
+  },
+  {
+   "id": 15872,
+   "author": "Diego Teixeira",
+   "date": "2009-03-04T04:45:43-03:00",
+   "url": "http://www.diegoteixeira.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>opa, esqueci de uma coisa, o captcha do registro.br é #FAIL sim, por conta dos color blinds&#8230; =]</p>"
+  },
+  {
+   "id": 15908,
+   "author": "Felipe Cepriano",
+   "date": "2009-03-04T19:30:14-03:00",
+   "url": "http://felipecn.com/wp/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Há algum tempo eu fiz um <a href=\\\"http://felipecn.com/wp/anticaptcha/\\\" rel=\\\"nofollow ugc\\\">plugin/hack sujo</a> pro Wordpress pra fazer um captcha negativo. Tem funcionado no meu blog, mas é bem simples e qualquer um que analise um pouco faz um bot que consiga enviar spam..</p>"
+  },
+  {
+   "id": 15960,
+   "author": "Meajude",
+   "date": "2009-03-06T17:00:37-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Dos captcha que vi, os que achei interessantes são os feitos em gifs animados, onde as letras são iluminadas como no caso de uma lanterna passando sobre elas&#8230; imagino como fariam para quebrá-las..</p>"
+  },
+  {
+   "id": 16668,
+   "author": "Anna",
+   "date": "2009-04-07T18:07:29-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Meajude e demais pessoas,<br />\nNunca vi esses captchas feitos com gifs animados conforme vc citou. Poderia enviar algum link com exemplo?<br />\nQunato ao site do Registro.br, testei acessar as informações de cadastro das 2 formas, com e sem o captcha. Tudo bem, sem o captcha, as informações de endereço e telefone são ocultadas, mas não oculta o que eu acho que seria o fundamental: os e-mails das pessoas cadastradas como ID, pois para um spammer um e-mail é muito mais útil do que um endereço e um telefone.</p>"
+  },
+  {
+   "id": 20073,
+   "author": "Felipe",
+   "date": "2009-07-28T14:23:50-03:00",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Acredito que o caso do registro.br ocultar endereço deve ter algo a ver com boletos de cobrança falsos que as pessoas recebiam pelo correio em nome do registro.br, no mí­nimo quem fazia isso coletava milhares de endereços para tentar enganar um bom número&#8230;</p>"
+  },
+  {
+   "id": 27283,
+   "author": "Artjazz_ru",
+   "date": "2010-07-27T11:40:12-03:00",
+   "url": "http://polprav.blogspot.com/2010/02/blog-post_4524.html",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>it was very interesting to read.<br />\nI want to quote your post in my blog. It can?<br />\nAnd you et an account on Twitter?</p>"
+  }
+ ],
+ "mentions": []
+}

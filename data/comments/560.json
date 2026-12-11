@@ -1,0 +1,77 @@
+{
+ "comments": [
+  {
+   "id": 15712,
+   "author": "Jackson",
+   "date": "2009-02-24T12:59:04-03:00",
+   "url": "http://www.profissionaisti.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Cara, no Gmail está parte da minha vida&#8230;acho que eles até sabem, pois não tive problemas na minha conta..hehe.</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 15713,
+   "author": "Daniel Becher",
+   "date": "2009-02-24T14:51:07-03:00",
+   "url": "http://danielbecher.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Grande Manoel,<br />\né a segunda vez que você fala sobre esse backup, pelo menos que eu tenha lido aqui no Tecnocracia, e a segunda vez que eu tremo na base.</p>\n<p>Só uma retificação: o Google Apps não é pago. O Google Apps é gratuito e os &#8220;adicionais&#8221; para ele é que são pagos, como mais caixas de e-mail e suporte, por exemplo.</p>"
+  },
+  {
+   "id": 15719,
+   "author": "Manoel Netto",
+   "date": "2009-02-24T21:08:23-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 15713,
+   "source": "wordpress",
+   "html": "<p>Becher,</p>\n<p>É vero, foi uma falha de definição. O Google Apps tem serviços mesmo gratuitos e pagos. Eles deveriam pelo menos mudar o nome né? :P</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 15742,
+   "author": "Bruno Rodrigues",
+   "date": "2009-02-26T10:01:57-03:00",
+   "url": "http://www.tecnocrata.com.br",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Estou num esforço recente de migrar muitos dos meus arquivos para a &#8220;nuvem&#8221;, para facilitar o acesso entre casa e trabalho, mas sempre fico com uma pulga atrás da orelha: posso confiar nesses repositórios de dados? O que acontece se amanhã temos um problema de energia, uma grande mudança na internet, ou até mesmo um incidente entre paí­ses?</p>"
+  },
+  {
+   "id": 15793,
+   "author": "Manoel Netto",
+   "date": "2009-03-01T11:16:22-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 15742,
+   "source": "wordpress",
+   "html": "<p>Bruno,</p>\n<p>Catástrofes são passí­veis de acontecer e ocasionar muitas outras coisas, inclusive queimar seu servidor local e todo seu backup.  O que vale avaliar é a probabilidade de um problema ocorrer com a solução escolhida (remoto, local, nuvem) e escolher a menos perigosa, ou optar por backup distribuí­do. Ah, vale pesar também os custos envolvidos, claro.</p>\n<p>PS: Gostei do nome do seu blog ;-)</p>\n<p>Abraço</p>"
+  },
+  {
+   "id": 15809,
+   "author": "Gabiru",
+   "date": "2009-03-01T21:21:51-03:00",
+   "url": "http://gabiru.info/",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Tenho dúvidas se vale a pena manter tantas informações preciosas online, seja no GMail ou em algum outro lugar. É difí­cil, por outro lado, não manter parte importante das informações online. Tento manter online somente o que não é imprescindí­vel.</p>\n<p>E aí­ eu penso: será que não está na hora de eu arrumar um jeito de backupear meu GMail? Talvez eu deva fazer uma bela duma faxina antes. Vou agendar essa ação para o próximo feriado.</p>\n<p>Abraço!</p>"
+  },
+  {
+   "id": 15811,
+   "author": "Manoel Netto",
+   "date": "2009-03-01T22:12:15-03:00",
+   "url": "http://tecnocracia.com.br",
+   "parent": 15809,
+   "source": "wordpress",
+   "html": "<p>Gabiru,<br />\nDemorou. Do jeito que as coisas andam caindo por lá e usuários perdendo dados (mais raro), um backup é necessário se os dados são relevantes.<br />\nDepois comenta aqui sobre a solução utilizada e se deu resultado.<br />\nAbraço</p>"
+  },
+  {
+   "id": 16028,
+   "author": "Marco Mugnatto",
+   "date": "2009-03-08T13:01:15-03:00",
+   "url": "http://mugnatto.blogspot.com",
+   "parent": 0,
+   "source": "wordpress",
+   "html": "<p>Aqui em casa falta mais luz do que Internet. Isso eu posso dizer. E do que Google também. Então isso eÂ´tudo muito relativo.</p>"
+  }
+ ],
+ "mentions": []
+}

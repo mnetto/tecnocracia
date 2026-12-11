@@ -1,0 +1,55 @@
+# Tecnocracia: configuração do Hugo.
+# As URLs reproduzem exatamente as do WordPress (ver PLANO-MIGRACAO-HUGO.md, seção 3).
+baseURL = "https://tecnocracia.com.br/"
+locale = "pt-BR"
+defaultContentLanguage = "pt-br"
+title = "Tecnocracia"
+timeZone = "America/Sao_Paulo"
+
+# Slugs de tag iguais aos do WordPress (sem acentos) e títulos sem capitalização automática.
+removePathAccents = true
+capitalizeListTitles = false
+
+# Posts com publishDate no futuro só saem no build agendado depois da data.
+buildFuture = false
+buildDrafts = false
+
+enableRobotsTXT = false   # robots.txt próprio em static/
+
+[pagination]
+  pagerSize = 10
+  path = "page"
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[permalinks.page]
+  posts = "/:slug/"
+  pages = "/:slug/"
+
+[permalinks.term]
+  categories = "/categoria/:slug/"
+  tags = "/tag/:slug/"
+
+[permalinks.taxonomy]
+  categories = "/categoria/"
+  tags = "/tag/"
+
+[frontmatter]
+  lastmod = ["lastmod", "date"]
+
+[markup.goldmark.renderer]
+  unsafe = true   # posts novos em Markdown podem conter HTML
+
+[outputFormats.rss]
+  baseName = "feed"   # /feed.xml; o .htaccess serve /feed/ a partir dele
+
+[params]
+  # Giscus só em posts com comments: true E data igual ou posterior a esta (dia da virada).
+  commentsSince = "2099-01-01"
+
+[security]
+  # Posts migrados do WordPress ficam em .html (HTML preservado). O Hugo bloqueia
+  # conteúdo HTML por padrão; aqui todo conteúdo vem do próprio repositório.
+  allowContent = ['! ^text/org$']
