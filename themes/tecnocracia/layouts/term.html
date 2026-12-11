@@ -1,11 +1,44 @@
+{{- /* Categoria e tag: faixa com título, descrição, contagem e busca; filtros por assunto (as tags mais
+       usadas nos posts desta lista); 1º post em destaque; anúncio "lista" depois do 3º. */ -}}
+{{ define "top" }}
+{{- $pag := partial "list-pages.html" . }}
+{{- $isCat := eq .Data.Plural "categories" }}
+{{- $alert := and $isCat (eq .RelPermalink site.Params.golpe.url) }}
+{{- $pages := .Pages.ByDate }}
+<section class="archive-band{{ if $alert }} is-alert{{ end }}">
+  <div class="wrap">
+    {{ partial "breadcrumb.html" . }}
+    <p class="archive-label">{{ cond $isCat "Categoria" "Assunto" }}</p>
+    <h1 class="archive-title">{{ .Title }}{{ if gt $pag.PageNumber 1 }} <span class="screen-reader-text">, página {{ $pag.PageNumber }}</span>{{ end }}</h1>
+    {{- with .Description }}{{ if eq $pag.PageNumber 1 }}<p class="archive-description">{{ . }}</p>{{ end }}{{ end }}
+    <p class="archive-count">{{ len $pages }} {{ cond (eq (len $pages) 1) "post" "posts" }}{{ with $pages }}{{ $a := (index . 0).Date.Year }}{{ $b := (index . (sub (len .) 1)).Date.Year }} · {{ if eq $a $b }}em {{ $a }}{{ else }}de {{ $a }} a {{ $b }}{{ end }}{{ end }}{{ if gt $pag.PageNumber 1 }} · página {{ $pag.PageNumber }} de {{ $pag.TotalPages }}{{ end }}</p>
+    <form class="search-form" role="search" method="get" action="/busca/">
+      <label class="screen-reader-text" for="q-arquivo">Buscar no site</label>
+      <input id="q-arquivo" type="search" name="q" placeholder="{{ if $alert }}Recebeu uma mensagem estranha? Busque aqui{{ else }}Buscar no Tecnocracia{{ end }}">
+      <button type="submit">Buscar</button>
+    </form>
+  </div>
+</section>
+{{ end }}
+
 {{ define "main" }}
 {{- $pag := partial "list-pages.html" . }}
-{{- $label := cond (eq .Data.Plural "categories") "Categoria" "Tag" }}
-<header class="archive-header">
-  {{ partial "breadcrumb.html" . }}
-  <h1 class="archive-title"><span class="archive-label">{{ $label }}:</span> {{ .Title }}</h1>
-  {{- if gt $pag.PageNumber 1 }}<p class="archive-page">Página {{ $pag.PageNumber }} de {{ $pag.TotalPages }}</p>{{ end }}
-  {{- with .Description }}{{ if eq $pag.PageNumber 1 }}<p class="archive-description">{{ . }}</p>{{ end }}{{ end }}
-</header>
-{{ partial "post-list.html" (dict "pag" $pag "page" .) }}
+{{- /* Filtros: as 6 tags mais frequentes nesta lista (ao menos 3 posts), sem repetir o próprio termo. */}}
+{{- if eq $pag.PageNumber 1 }}
+{{- $count := dict }}{{ $pagesOf := dict }}
+{{- range .Pages }}{{ range .GetTerms "tags" }}
+  {{- $k := .RelPermalink }}
+  {{- $count = merge $count (dict $k (add (index $count $k | default 0) 1)) }}
+  {{- $pagesOf = merge $pagesOf (dict $k .) }}
+{{- end }}{{ end }}
+{{- $rank := slice }}
+{{- range $k, $n := $count }}{{ if and (ge $n 3) (ne $k $.RelPermalink) }}{{ $rank = $rank | append (dict "n" $n "page" (index $pagesOf $k)) }}{{ end }}{{ end }}
+{{- with first 6 (sort $rank "n" "desc") }}
+<nav class="filters" aria-label="Filtrar por assunto">
+  <a class="chip" href="{{ $.RelPermalink }}" aria-current="page">Todos</a>
+  {{- range . }}<a class="chip" href="{{ .page.RelPermalink }}">{{ .page.Title }}</a>{{ end }}
+</nav>
+{{- end }}
+{{- end }}
+{{ partial "post-list.html" (dict "pag" $pag "page" . "lead" true) }}
 {{ end }}

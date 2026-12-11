@@ -1,11 +1,15 @@
-{{- /* Compartilhamento com links simples: sem scripts nem contadores de terceiros. */ -}}
+{{- /* Compartilhar: WhatsApp em destaque e "Copiar link" (assets/js/share.js); sem scripts de terceiros. */ -}}
 {{- $url := .Permalink | urlquery -}}
 {{- $title := .Title | urlquery -}}
-<div class="post-share">
-  <span class="share-label">Compartilhe:</span>
-  <a href="https://wa.me/?text={{ $title }}%20{{ $url }}" rel="noopener nofollow" target="_blank">WhatsApp</a>
-  <a href="https://www.facebook.com/sharer/sharer.php?u={{ $url }}" rel="noopener nofollow" target="_blank">Facebook</a>
-  <a href="https://x.com/intent/post?url={{ $url }}&amp;text={{ $title }}" rel="noopener nofollow" target="_blank">X</a>
-  <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ $url }}" rel="noopener nofollow" target="_blank">LinkedIn</a>
-  <a href="mailto:?subject={{ $title }}&amp;body={{ $url }}" rel="nofollow">E-mail</a>
+<div class="share">
+  <p class="share-label">Compartilhe com quem precisa saber:</p>
+  <p class="share-links">
+    <a class="share-whatsapp" href="https://wa.me/?text={{ $title }}%20{{ $url }}" rel="noopener nofollow" target="_blank">Enviar no WhatsApp</a>
+    <a class="share-copy" href="{{ .Permalink }}" data-copy>Copiar link</a>
+    <a href="https://www.facebook.com/sharer/sharer.php?u={{ $url }}" rel="noopener nofollow" target="_blank">Facebook</a>
+    <a href="https://x.com/intent/post?url={{ $url }}&amp;text={{ $title }}" rel="noopener nofollow" target="_blank">X</a>
+    <a href="mailto:?subject={{ $title }}&amp;body={{ $url }}" rel="nofollow">E-mail</a>
+  </p>
 </div>
+{{- $js := resources.Get "js/share.js" | minify | fingerprint "sha384" }}
+<script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>

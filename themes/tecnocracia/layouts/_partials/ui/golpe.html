@@ -1,0 +1,13 @@
+{{- /* true quando o post é sobre golpe (selo "Golpe" e seção "É golpe?" da home).
+       Critério em hugo.toml, [params.golpe]: front matter "golpe" (true/false) decide primeiro;
+       senão, alguma tag da lista params.golpe.tags; senão, a palavra "golpe" no título. */ -}}
+{{- $p := . -}}
+{{- $is := false -}}
+{{- if isset $p.Params "golpe" -}}
+  {{- $is = $p.Params.golpe -}}
+{{- else -}}
+  {{- $list := site.Params.golpe.tags | default slice -}}
+  {{- range $p.GetTerms "tags" }}{{ if in $list (lower .Title) }}{{ $is = true }}{{ end }}{{ end -}}
+  {{- if findRE `(?i)\bgolpe` $p.Title 1 }}{{ $is = true }}{{ end -}}
+{{- end -}}
+{{- return $is -}}

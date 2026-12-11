@@ -1,0 +1,5 @@
+{{- /* Links do Markdown: os externos abrem em nova aba, como no HTML que veio do WordPress (rel noopener). */ -}}
+{{- $u := urls.Parse .Destination -}}
+{{- $ext := and $u.IsAbs (not (in (slice "tecnocracia.com.br" "www.tecnocracia.com.br") $u.Host)) (ne $u.Scheme "mailto") -}}
+<a href="{{ .Destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if $ext }} target="_blank" rel="noopener"{{ end }}>{{ .Text }}</a>
+{{- /* sem espaço depois */ -}}

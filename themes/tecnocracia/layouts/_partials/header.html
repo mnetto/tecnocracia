@@ -1,35 +1,39 @@
-{{- $menus := hugo.Data.menus.menus -}}
-<div id="top-bar">
-  <nav class="boxed-wrapper" aria-label="Links do autor">
-    <ul id="top-menu">
-      {{- range index $menus "about" }}
-      <li><a href="{{ .url }}"{{ if hasPrefix .url "http" }} rel="noopener"{{ end }}>{{ .title }}</a></li>
-      {{- end }}
-    </ul>
+{{- /* Cabeçalho: wordmark, menu (desktop), busca e gaveta do celular em <details> (sem JavaScript).
+       Itens em hugo.toml, params.design.menu. */ -}}
+{{- $menu := site.Params.design.menu -}}
+{{- $cur := .RelPermalink -}}
+<header class="site-header">
+  <div class="wrap">
+    {{- /* Um único h1 por página: na home é o nome do site; nas demais, o título do conteúdo. */}}
+    {{ partial "ui/wordmark.html" (dict "h1" .IsHome) }}
+    <nav class="nav-main" aria-label="Principal">
+      {{- range $menu }}{{ if not .drawer }}
+      <a href="{{ .url }}"{{ if .alert }} class="is-alert"{{ end }}{{ if eq .url $cur }} aria-current="page"{{ end }}>{{ .title }}</a>
+      {{- end }}{{ end }}
+    </nav>
+    <div class="header-actions">
+      <form class="search-form header-search" role="search" method="get" action="/busca/">
+        <label class="screen-reader-text" for="q-topo">Buscar no site</label>
+        <input id="q-topo" type="search" name="q" placeholder="Buscar">
+        <button type="submit" aria-label="Buscar">{{ partial "ui/icon.html" "search" }}</button>
+      </form>
+      <a class="icon-btn header-search-link" href="/busca/" aria-label="Buscar no site">{{ partial "ui/icon.html" "search" }}</a>
+      <details class="menu">
+        <summary class="icon-btn" aria-label="Menu">{{ partial "ui/icon.html" "menu" }}{{ partial "ui/icon.html" "close" }}</summary>
+        <nav class="menu-panel" aria-label="Menu">
+          <ul>
+            {{- range $menu }}{{ if ne .url "/#arquivo" }}
+            <li><a href="{{ .url }}"{{ if .alert }} class="is-alert"{{ end }}>{{ .title }}</a></li>
+            {{- end }}{{ end }}
+          </ul>
+          <p class="menu-secondary"><a href="/#arquivo">Arquivo {{ site.Params.since }}–{{ now.Year }}</a><a href="/sobre/">Sobre</a><a href="/contato/">Contato</a></p>
+        </nav>
+      </details>
+    </div>
+  </div>
+  <nav class="chips-nav" aria-label="Assuntos">
+    {{- range $menu }}{{ if and (not .drawer) (ne .url "/#arquivo") }}
+    <a class="chip{{ if .alert }} is-alert{{ end }}" href="{{ .url }}"{{ if eq .url $cur }} aria-current="page"{{ end }}>{{ .short | default .title }}</a>
+    {{- end }}{{ end }}
   </nav>
-</div>
-<header class="entry-header">
-  <div class="header-logo">
-    {{- /* Um único h1 por página: na home é o nome do site; nas demais, o título do conteúdo. */ -}}
-    {{- if .IsHome }}
-    <h1 class="site-title"><a href="/" rel="home">{{ site.Title }}</a></h1>
-    {{- else }}
-    <p class="site-title"><a href="/" rel="home">{{ site.Title }}</a></p>
-    {{- end }}
-    <p class="site-description">{{ site.Params.tagline }}</p>
-  </div>
 </header>
-<nav id="main-nav" aria-label="Principal">
-  <div class="boxed-wrapper">
-    <ul id="main-menu">
-      {{- $current := .RelPermalink }}
-      {{- range index $menus "main-menu" }}
-      {{- $active := or (eq .url $current) (and (ne .url "/") (hasPrefix $current .url)) }}
-      <li{{ if $active }} class="current"{{ end }}><a href="{{ .url }}"{{ if $active }} aria-current="page"{{ end }}>{{ .title }}</a></li>
-      {{- end }}
-    </ul>
-    <a class="main-nav-search" href="/busca/" aria-label="Buscar no site">
-      <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M10 2a8 8 0 0 1 6.32 12.9l5.39 5.4-1.42 1.4-5.39-5.38A8 8 0 1 1 10 2m0 2a6 6 0 1 0 0 12 6 6 0 0 0 0-12"/></svg>
-    </a>
-  </div>
-</nav>

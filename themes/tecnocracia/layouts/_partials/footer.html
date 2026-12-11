@@ -1,17 +1,15 @@
-<footer id="page-footer">
-  <div class="page-footer-inner boxed-wrapper">
-    <p class="copyright-info">
-      &copy; {{ site.Title }} é um blog de tecnologia para todas as pessoas &ndash; todos os direitos reservados {{ site.Params.since }}&ndash;{{ now.Year }}.
-      <a href="/alguns-direitos-reservados/">Alguns direitos reservados</a> &middot;
-      <a href="/privacidade/">Privacidade</a> &middot;
-      <a href="/contato/">Contato</a>
-    </p>
-    <a class="signature" href="{{ site.Params.author.url }}" rel="author noopener">
-      <img src="/wp-content/uploads/2024/07/manoelnetto-bk.png" alt="{{ site.Params.author.name }}" width="169" height="32" loading="lazy" decoding="async">
-    </a>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-brand">
+      {{ partial "ui/wordmark.html" (dict) }}
+    </div>
+    <p class="footer-tagline">Tecnologia para todos, desde {{ site.Params.since }}. Escrito por <a href="{{ site.Params.author.page }}" rel="author">{{ site.Params.author.name }}</a>.</p>
+    <ul class="footer-links">
+      {{- range site.Params.design.footer }}
+      <li><a href="{{ .url }}"{{ if hasPrefix .url "http" }} rel="noopener"{{ end }}>{{ .title }}</a></li>
+      {{- end }}
+    </ul>
+    <p class="footer-copy">&copy; {{ site.Params.since }}&ndash;{{ now.Year }} {{ site.Title }}. <a href="/alguns-direitos-reservados/">Alguns direitos reservados</a>.</p>
   </div>
-  <a class="scrolltop" href="#top-bar" aria-label="Voltar ao topo">
-    <svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24"><path fill="currentColor" d="M7.4 15.4 12 10.8l4.6 4.6L18 14l-6-6-6 6z"/></svg>
-  </a>
 </footer>
 {{- partial "scripts.html" . }}

@@ -1,16 +1,16 @@
 {{- $pag := . -}}
 {{- if gt $pag.TotalPages 1 }}
-<nav class="blog-pagination numeric" aria-label="Paginação">
-  {{- with $pag.Prev }}<a class="numeric-prev-page" href="{{ .URL }}" rel="prev" aria-label="Página anterior">&larr;</a>{{ end }}
+<nav class="pagination" aria-label="Paginação">
+  {{- with $pag.Prev }}<a href="{{ .URL }}" rel="prev" aria-label="Página anterior">&larr;</a>{{ end }}
   {{- $cur := $pag.PageNumber }}{{ $last := $pag.TotalPages }}
   {{- range $pag.Pagers }}
     {{- $n := .PageNumber }}
-    {{- if or (eq $n 1) (eq $n $last) (and (ge $n (sub $cur 2)) (le $n (add $cur 2))) }}
+    {{- if or (eq $n 1) (eq $n $last) (and (ge $n (sub $cur 1)) (le $n (add $cur 1))) }}
       {{- if eq $n $cur }}<span aria-current="page">{{ $n }}</span>
-      {{- else }}<a href="{{ .URL }}">{{ $n }}</a>{{ end }}
-    {{- else if or (eq $n (sub $cur 3)) (eq $n (add $cur 3)) }}<span class="dots" aria-hidden="true">&hellip;</span>
+      {{- else }}<a href="{{ .URL }}" aria-label="Página {{ $n }}">{{ $n }}</a>{{ end }}
+    {{- else if or (eq $n (sub $cur 2)) (eq $n (add $cur 2)) }}<span class="dots" aria-hidden="true">&hellip;</span>
     {{- end }}
   {{- end }}
-  {{- with $pag.Next }}<a class="numeric-next-page" href="{{ .URL }}" rel="next" aria-label="Próxima página">&rarr;</a>{{ end }}
+  {{- with $pag.Next }}<a class="page-next" href="{{ .URL }}" rel="next">Próxima<span class="screen-reader-text"> página</span> &rarr;</a>{{ end }}
 </nav>
 {{- end }}

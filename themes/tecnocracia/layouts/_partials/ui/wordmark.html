@@ -1,0 +1,3 @@
+{{- /* Wordmark "tecnocracia_": texto com cursor, sem imagem. Parâmetro: h1 (bool: na home é o h1). */ -}}
+{{- $in := printf `<a href="/" rel="home" aria-label="%s, página inicial">tecnocracia<span class="wordmark-cursor" aria-hidden="true"></span></a>` site.Title | safeHTML -}}
+{{- if .h1 }}<h1 class="wordmark">{{ $in }}</h1>{{ else }}<p class="wordmark">{{ $in }}</p>{{ end -}}

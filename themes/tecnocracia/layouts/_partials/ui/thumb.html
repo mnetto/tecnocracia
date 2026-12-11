@@ -1,0 +1,8 @@
+{{- /* Miniatura de um post: a imagem destacada em WebP ou, sem imagem, um quadro escuro com o ano.
+       Parâmetros: page, class, sizes, widths, eager. */ -}}
+{{- $p := .page -}}
+{{- if $p.Params.image -}}
+<a class="{{ .class }}" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ partial "image.html" (dict "page" $p "eager" .eager "sizes" .sizes "widths" .widths) }}</a>
+{{- else -}}
+<a class="{{ .class }} is-year year-tile" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">{{ $p.Date.Year }}</a>
+{{- end -}}

@@ -127,6 +127,38 @@ enableRobotsTXT = true
       image = "images/banner-garimpamos-natal.webp"   # em themes/tecnocracia/assets/
       alt = "Noite de Natal: seleção garimpada de ofertas da Amazon para decoração, ceia e clima de festa, no Garimpamos"
 
+  # Design do tema (Fase 2, 20 anos). Detalhes em work/otimizacao/achados-ux.md.
+  [params.design]
+    anos20 = true                       # faixa (celular) e bloco com o selo (desktop) dos 20 anos, na home
+    historia = "/o-fim-do-wordpress/"   # link "Leia a história da mudança" no bloco dos 20 anos
+    # "Mais lidos" da barra lateral (nome do arquivo em content/posts). Vazio = usa params.llmsHighlights.
+    maisLidos = []
+    # Menu principal: cabeçalho no desktop, pílulas e gaveta no celular.
+    # short = rótulo curto das pílulas; alert = cor de alerta; drawer = só na gaveta do celular.
+    menu = [
+      { title = "É golpe?", short = "Golpes", url = "/categoria/sec/", alert = true },
+      { title = "Internet", url = "/categoria/internet/" },
+      { title = "Negócios", url = "/categoria/negocios/" },
+      { title = "Produtos", url = "/categoria/produtos/" },
+      { title = "Mobile", url = "/categoria/mobile/" },
+      { title = "Eventos", url = "/categoria/eventos/", drawer = true },
+      { title = "Social", url = "/categoria/social/", drawer = true },
+      { title = "Arquivo", url = "/#arquivo" },
+    ]
+    footer = [
+      { title = "Sobre", url = "/sobre/" },
+      { title = "Contato", url = "/contato/" },
+      { title = "Privacidade", url = "/privacidade/" },
+      { title = "Feed RSS", url = "/feed/" },
+      { title = "Garimpamos", url = "https://garimpamos.com.br/?utm_source=tecnocracia&utm_medium=link&utm_campaign=rodape" },
+    ]
+  # Selo "Golpe" e seção "É golpe?" da home. Um post é golpe quando:
+  #   1. o front matter tem golpe: true (golpe: false tira o selo, mesmo com as tags abaixo); ou
+  #   2. tem alguma destas tags (sem diferença de maiúsculas); ou
+  #   3. o título tem a palavra "golpe".
+  [params.golpe]
+    tags = ["golpe", "golpes", "scam", "phishing", "boato", "hoax / boato", "fraude", "estelionato", "spam", "spammers", "trojan", "alerta"]
+    url = "/categoria/sec/"             # "Ver todos" da seção da home
   # Anúncios (AdSense). O ID do publisher fica em params.google.adsense; o ads.txt está em static/.
   # Produção: script adiado (Auto ads + blocos manuais com id). Ambientes em "preview" mostram
   # caixas marcadas no lugar dos blocos. Homologação: nada. Página sem anúncio: "ads: false" no front matter.
