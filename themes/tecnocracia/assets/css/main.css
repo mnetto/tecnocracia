@@ -37,7 +37,7 @@ button, input { font: inherit; }
 .skip-link:focus { left: 1rem; color: #fff; }
 .wrap { max-width: var(--wrap); margin: 0 auto; padding-left: var(--pad); padding-right: var(--pad); }
 .kicker { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--blue); }
-.kicker a { color: inherit; text-decoration: none; }
+.kicker a { display: inline-block; padding: 5px 0; color: inherit; text-decoration: none; }  /* alvo de toque de 24 px */
 .kicker a:hover { text-decoration: underline; }
 .badge-golpe { display: inline-block; padding: 3px 8px; background: var(--alert); color: #fff; font-size: 12px; font-weight: 700;
   letter-spacing: 1.5px; text-transform: uppercase; line-height: 1.4; }
@@ -101,21 +101,23 @@ button, input { font: inherit; }
 
 /* Cards */
 .card { display: grid; grid-template-columns: minmax(0, 1fr) 96px; gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--line); align-items: start; }
-.card-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.card-body { grid-column: 1; grid-row: 1; display: flex; flex-direction: column; gap: 6px; min-width: 0; }
 .card-title { margin: 0; font-size: 19px; line-height: 1.25; }
 .card-title a { color: var(--ink); text-decoration: none; }
 .card-title a:hover { color: var(--blue); }
 .card-meta { margin: 0; font-size: 13px; color: var(--muted); }
 .card-meta strong { color: var(--alert); }
 .card-excerpt { display: none; margin: 0; font-size: 15px; line-height: 1.5; }
-.card-media { display: block; width: 96px; height: 72px; overflow: hidden; background: var(--tile); }
+.card-media { grid-column: 2; grid-row: 1; display: block; width: 96px; height: 72px; overflow: hidden; background: var(--tile); }
 .card-media img { width: 100%; height: 100%; object-fit: cover; }
 .card-media.is-year { font-size: 20px; }
 .year-tile { display: flex; align-items: center; justify-content: center; background: var(--ink); color: var(--paper);
   font: 600 22px/1 var(--serif); text-decoration: none; }
 
-.card-lead { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 12px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
-.card-lead .card-media { width: auto; height: auto; aspect-ratio: 16 / 9; }
+.card-lead { display: flex; flex-direction: column; gap: 12px; padding-bottom: 24px; border-bottom: 1px solid var(--line); }
+.card-lead .card-media { width: 100%; height: auto; aspect-ratio: 16 / 9; }  /* largura definida: a proporção vale antes da imagem chegar */
+/* A proporção vai também na imagem: sem isso o bloco fica com altura 0 até ela carregar (CLS). */
+.card-lead .card-media img { height: auto; aspect-ratio: 16 / 9; }
 .card-lead .card-media.is-year { font-size: 56px; }
 .card-lead .card-title { font-size: 30px; line-height: 1.12; }
 .card-lead .card-excerpt { display: block; font-size: 17px; line-height: 1.55; }
@@ -389,8 +391,9 @@ button, input { font: inherit; }
   .home-grid .card-lead { padding-bottom: 0; border-bottom: 0; }
   .card-lead .card-title { font-size: 36px; line-height: 1.1; }
   .tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
-  .tiles .card { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 8px; padding: 0; border: 0; }
+  .tiles .card { display: flex; flex-direction: column; gap: 8px; padding: 0; border: 0; }
   .tiles .card-media { width: 100%; height: auto; aspect-ratio: 3 / 2; }
+  .tiles .card-media img { height: auto; aspect-ratio: 3 / 2; }
   .tiles .card-media.is-year { font-size: 36px; }
   .tiles .card-title { font-size: 21px; line-height: 1.2; }
   .tiles .ad-slot { grid-column: 1 / -1; }
@@ -425,6 +428,7 @@ button, input { font: inherit; }
   .related-grid li { border: 0; }
   .related-grid .related-link { display: flex; flex-direction: column; gap: 8px; padding: 0; }
   .related-grid .related-thumb { width: 100%; height: auto; aspect-ratio: 3 / 2; }
+  .related-grid .related-thumb img { height: auto; aspect-ratio: 3 / 2; }
   .related-grid .related-thumb.year-tile { font-size: 34px; }
   .related-grid .related-title { font-size: 19px; }
   .entry-comments { padding: 20px; }

@@ -5,7 +5,7 @@
 {{- if and site.Params.design.anos20 (eq $pag.PageNumber 1) }}
 {{- $posts := where site.RegularPages "Section" "posts" }}
 {{- $first := index $posts.ByDate 0 }}
-<a class="anniv-strip" href="{{ site.Params.design.historia }}">{{ partial "ui/seal.html" (dict "size" 44) }}<span><strong>20 anos de Tecnocracia.</strong> O blog mudou de casa, não de assunto.</span></a>
+<a class="anniv-strip" href="{{ site.Params.design.historia }}">{{ partial "ui/seal.html" (dict "size" 40 "small" true) }}<span><strong>20 anos de Tecnocracia.</strong> O blog mudou de casa, não de assunto.</span></a>
 <section class="anniv-band" aria-labelledby="anos20">
   <div class="wrap">
     {{ partial "ui/seal.html" (dict "size" 150) }}

@@ -3,6 +3,8 @@
 {{- $golpe := partial "ui/golpe.html" $p -}}
 {{- $cat := index ($p.GetTerms "categories") 0 -}}
 <article class="card{{ if .lead }} card-lead{{ end }}">
+  {{- /* Imagem antes do texto no HTML: com a página chegando aos poucos, ela não empurra o texto depois (CLS). */}}
+  {{ partial "ui/thumb.html" (dict "page" $p "class" "card-media" "eager" .eager "sizes" (.sizes | default "(max-width: 979px) 96px, 360px") "widths" (.widths | default (slice 240 360 540 720))) }}
   <div class="card-body">
     {{- if or $golpe $cat }}
     <p class="kicker">{{ if $golpe }}<span class="badge-golpe">Golpe</span> {{ end }}{{ with $cat }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</p>
@@ -11,5 +13,4 @@
     <p class="card-excerpt">{{ $p.Summary | plainify | htmlUnescape | truncate (cond .lead 260 170) "…" }}</p>
     <p class="card-meta"><time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date | time.Format ":date_long" }}</time>{{ if .lead }} · {{ $p.ReadingTime }} min de leitura{{ end }}</p>
   </div>
-  {{ partial "ui/thumb.html" (dict "page" $p "class" "card-media" "eager" .eager "sizes" (.sizes | default "(max-width: 979px) 96px, 360px") "widths" (.widths | default (slice 240 360 540 720))) }}
 </article>
