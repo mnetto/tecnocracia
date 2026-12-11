@@ -6,7 +6,8 @@ Uso:
     python3 -I tools/wp2hugo.py <export.json> <raiz-do-site-hugo>
 
 Gera:
-    content/posts/<slug>.html          posts antigos (HTML preservado, front matter YAML)
+    content/posts/<slug>.html          posts antigos (HTML preservado, front matter YAML;
+                                       depois convertidos para .md por tools/html2md.py)
     content/pages/<slug>.html          páginas
     content/categories/<slug>/_index.md  título e descrição de cada categoria
     data/comments/<wp_id>.json         comentários arquivados (e menções)
