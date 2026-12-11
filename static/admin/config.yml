@@ -56,8 +56,18 @@ x-fields:
   image: &image { label: Imagem destacada, name: image, widget: image, required: false }
   imageAlt: &imageAlt { label: Texto alternativo da imagem, name: imageAlt, widget: string, required: false }
   draft: &draft { label: Rascunho, name: draft, widget: boolean, default: false, required: false }
+  resumo: &resumo
+    label: Resumo rápido
+    name: resumo
+    widget: list
+    required: false
+    hint: "Opcional. 2 a 4 frases curtas com o essencial do post; aparece num quadro no topo. Vazio = sem quadro."
+    field: { label: Frase, name: frase, widget: string }
 
 collections:
+  # Todos os posts, antigos (migrados do WordPress) e novos, em Markdown.
+  # Os posts antigos ainda têm trechos em HTML (figuras com legenda, imagens alinhadas, vídeos, tabelas):
+  # para mexer neles, prefira o modo Markdown do editor, que não reescreve esse HTML.
   - name: posts
     label: Posts
     label_singular: Post
@@ -72,32 +82,37 @@ collections:
     preview_path: "{{slug}}/"
     fields:
       - *title
-      - *slug
+      - { <<: *slug, hint: "Vira https://tecnocracia.com.br/<slug>/. Não mude em post publicado: o endereço antigo precisa continuar igual." }
       - *date
+      - { label: Última atualização, name: lastmod, widget: datetime, input_timezone: America/Sao_Paulo, required: false }
       - *categories
       - *tags
       - *image
       - *imageAlt
       - *description
       - *seoTitle
+      - *resumo
       - { label: Aceitar comentários, name: comments, widget: boolean, default: true, required: false }
       - *draft
-      - { label: Texto, name: body, widget: markdown }
+      - { label: Texto, name: body, widget: markdown, modes: [rich_text, raw] }
+      # Campos dos posts migrados: preenchidos na migração, não precisam ser mexidos.
+      - { label: Largura da imagem, name: imageWidth, widget: number, required: false, hint: "Só posts migrados." }
+      - { label: Altura da imagem, name: imageHeight, widget: number, required: false, hint: "Só posts migrados." }
+      - { label: Tamanhos da imagem (srcset), name: imageSrcset, widget: string, required: false, hint: "Só posts migrados." }
+      - { label: URL fixa, name: url, widget: string, required: false, hint: "Só posts migrados. Não altere." }
+      - { label: ID no WordPress, name: wpId, widget: number, required: false, hint: "Liga o post aos comentários arquivados. Não altere." }
 
-  # Posts migrados do WordPress (HTML). Editar só para correções.
-  - name: posts-antigos
-    label: Posts antigos (WordPress)
-    label_singular: Post antigo
-    folder: content/posts
-    extension: html
+  - name: paginas
+    label: Páginas
+    label_singular: Página
+    folder: content/pages
+    extension: md
     format: yaml-frontmatter
     create: false
     delete: false
     identifier_field: title
-    summary: "{{title}} — {{date | date('DD/MM/YYYY')}}"
-    sortable_fields: [date, title]
     preview_path: "{{slug}}/"
-    fields: &legacy
+    fields:
       - *title
       - { <<: *slug, hint: "Não altere: o endereço antigo precisa continuar igual." }
       - *date
@@ -112,18 +127,10 @@ collections:
       - *description
       - *seoTitle
       - { label: URL fixa, name: url, widget: string, required: false }
-      - { label: ID no WordPress, name: wpId, widget: number, required: false, hint: "Liga o post aos comentários arquivados. Não altere." }
+      - { label: ID no WordPress, name: wpId, widget: number, required: false }
+      # Usados só pela página de busca: mantidos como estão.
+      - { label: Layout, name: layout, widget: hidden, required: false }
+      - { label: Robots, name: robots, widget: hidden, required: false }
+      - { label: Sitemap, name: sitemap, widget: hidden, required: false }
       - { label: Aceitar comentários, name: comments, widget: boolean, default: false, required: false }
-      - { label: Texto (HTML), name: body, widget: code, default_language: html, output_code_only: true, allow_language_selection: false }
-
-  - name: paginas
-    label: Páginas
-    label_singular: Página
-    folder: content/pages
-    extension: html
-    format: yaml-frontmatter
-    create: false
-    delete: false
-    identifier_field: title
-    preview_path: "{{slug}}/"
-    fields: *legacy
+      - { label: Texto, name: body, widget: markdown, modes: [raw, rich_text] }

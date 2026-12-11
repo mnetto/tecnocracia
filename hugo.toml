@@ -45,7 +45,7 @@ enableRobotsTXT = true
   lastmod = ["lastmod", "date"]
 
 [markup.goldmark.renderer]
-  unsafe = true   # posts novos em Markdown podem conter HTML
+  unsafe = true   # os posts migrados (convertidos de HTML) mantêm figuras, vídeos e tabelas em HTML embutido
 
 [outputFormats.rss]
   baseName = "feed"   # /feed.xml; o .htaccess serve /feed/ a partir dele

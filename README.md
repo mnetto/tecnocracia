@@ -6,7 +6,7 @@ Código e conteúdo do [tecnocracia.com.br](https://tecnocracia.com.br), gerado 
 
 | Caminho | O que é |
 |---|---|
-| `content/posts/` | Posts. Os migrados do WordPress estão em `.html`, com o HTML original preservado; os novos são `.md`. |
+| `content/posts/` | Posts, todos em Markdown (`.md`). Os migrados do WordPress foram convertidos por `tools/html2md.py` e mantêm em HTML embutido o que o Markdown não expressa (figuras com legenda, imagens alinhadas, vídeos, tabelas). |
 | `content/pages/` | Páginas (sobre, contato…). |
 | `content/categories/`, `content/tags/` | Título e slug de categorias, mais as tags cujo endereço precisa ser fixado. |
 | `data/comments/<wpId>.json` | Comentários arquivados do WordPress (2006 a 2016), sem e-mail nem IP. |
