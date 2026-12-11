@@ -1,25 +1,12 @@
+{{- /* Lista de posts das categorias, tags e páginas 2+ da home. Parâmetros: pag, page, lead (bool).
+       Anúncio "lista" depois do item params.ads.slots.lista.after (só aparece preenchido). */ -}}
 {{- $pag := .pag -}}
-<div class="blog-grid">
+{{- $after := int (site.Params.ads.slots.lista.after | default 3) -}}
+<div class="cards-list">
 {{- range $i, $p := $pag.Pages }}
-  {{- /* Só a primeira imagem da primeira página entra com prioridade (LCP); as demais são lazy. */}}
-  {{- $eager := and (eq $i 0) (eq $pag.PageNumber 1) }}
-  <article class="blog-post">
-    {{- with $p.Params.image }}
-    <a class="post-media" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">
-      {{ partial "image.html" (dict "page" $p "eager" $eager "sizes" "(max-width: 768px) calc(100vw - 40px), (max-width: 979px) calc(100vw - 80px), 743px") }}
-    </a>
-    {{- end }}
-    <header class="post-header">
-      {{ partial "post-categories.html" $p }}
-      <h2 class="post-title"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h2>
-      <p class="post-meta"><time class="post-date" datetime="{{ $p.Date.Format "2006-01-02T15:04:05-07:00" }}">{{ $p.Date | time.Format ":date_long" }}</time></p>
-    </header>
-    <div class="post-content post-excerpt">
-      <p>{{ $p.Summary | plainify | htmlUnescape | truncate 420 "…" }}</p>
-    </div>
-    <p class="read-more"><a href="{{ $p.RelPermalink }}">Leia mais<span class="screen-reader-text"> sobre {{ $p.Title }}</span></a></p>
-  </article>
-  {{- if eq (add $i 1) (int (site.Params.ads.slots.lista.after | default 3)) }}{{ partial "ads/slot.html" (dict "page" $.page "name" "lista") }}{{ end }}
+  {{- $lead := and $.lead (eq $i 0) (eq $pag.PageNumber 1) }}
+  {{- partial "ui/card.html" (dict "page" $p "lead" $lead "eager" (eq $i 0) "sizes" (cond $lead "(max-width: 979px) calc(100vw - 36px), 400px" "(max-width: 979px) 96px, 160px") "widths" (cond $lead (slice 360 540 720 960) (slice 240 360))) }}
+  {{- if eq (add $i 1) $after }}{{ partial "ads/slot.html" (dict "page" $.page "name" "lista") }}{{ end }}
 {{- end }}
 </div>
 {{ partial "pagination.html" $pag }}

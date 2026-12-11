@@ -1,9 +1,78 @@
+{{- /* Home. Página 1: 20 anos, destaque + "É golpe?", mais recentes em grade, anúncio depois do 3º,
+       "Mais posts" e o arquivo por ano. Páginas 2+: lista simples. */ -}}
+{{ define "top" }}
+{{- $pag := partial "list-pages.html" . }}
+{{- if and site.Params.design.anos20 (eq $pag.PageNumber 1) }}
+{{- $posts := where site.RegularPages "Section" "posts" }}
+{{- $first := index $posts.ByDate 0 }}
+<a class="anniv-strip" href="{{ site.Params.design.historia }}">{{ partial "ui/seal.html" (dict "size" 44) }}<span><strong>20 anos de Tecnocracia.</strong> O blog mudou de casa, não de assunto.</span></a>
+<section class="anniv-band" aria-labelledby="anos20">
+  <div class="wrap">
+    {{ partial "ui/seal.html" (dict "size" 150) }}
+    <div class="anniv-band-text">
+      <p class="anniv-band-kicker">Tecnologia para todos, há 20 anos</p>
+      <h2 id="anos20">O blog mudou de casa. Não mudou de assunto.</h2>
+      <p class="anniv-band-lede">Mais de {{ mul (div (len $posts) 100) 100 }} posts desde {{ $first.Date | time.Format "January de 2006" | lower }}, agora num site mais leve. <a href="{{ site.Params.design.historia }}">Leia a história da mudança</a> ou <a href="{{ $first.RelPermalink }}">volte ao primeiro post</a>.</p>
+    </div>
+  </div>
+</section>
+{{- end }}
+{{ end }}
+
 {{ define "main" }}
 {{- $pag := partial "list-pages.html" . }}
 {{- if gt $pag.PageNumber 1 }}
-<header class="archive-header">
-  <h2 class="archive-title">Posts mais antigos &ndash; página {{ $pag.PageNumber }}</h2>
+<header class="list-page-head">
+  <h2 class="archive-title">Posts mais antigos</h2>
+  <p class="archive-count">Página {{ $pag.PageNumber }} de {{ $pag.TotalPages }}</p>
 </header>
-{{- end }}
 {{ partial "post-list.html" (dict "pag" $pag "page" .) }}
+{{- else }}
+{{- $pages := $pag.Pages }}
+{{- $golpes := slice }}
+{{- range (where site.RegularPages "Section" "posts").ByDate.Reverse }}{{ if lt (len $golpes) 3 }}{{ if partial "ui/golpe.html" . }}{{ $golpes = $golpes | append . }}{{ end }}{{ end }}{{ end }}
+<div class="home-grid">
+  {{ partial "ui/card.html" (dict "page" (index $pages 0) "lead" true "eager" true "sizes" "(max-width: 979px) calc(100vw - 36px), 520px" "widths" (slice 360 540 720 960 1200)) }}
+  {{- with $golpes }}
+  <section class="golpe-box" aria-labelledby="e-golpe">
+    <div class="golpe-box-head">
+      <h2 id="e-golpe">É golpe?</h2>
+      <a class="golpe-box-all" href="{{ site.Params.golpe.url }}">Ver todos</a>
+    </div>
+    {{- range . }}
+    <a class="golpe-item" href="{{ .RelPermalink }}"><span class="golpe-item-title">{{ .Title }}</span><span class="golpe-item-meta">{{ .Date | time.Format ":date_long" }}</span></a>
+    {{- end }}
+  </section>
+  {{- end }}
+</div>
+
+<h2 class="section-label rule-top list-head">Mais recentes</h2>
+{{- $after := int (site.Params.ads.slots.lista.after | default 3) }}
+<div class="tiles">
+  {{- range $i, $p := after 1 $pages }}
+  {{ partial "ui/card.html" (dict "page" $p "level" 3 "sizes" "(max-width: 979px) 96px, 260px") }}
+  {{- if eq (add $i 1) $after }}{{ partial "ads/slot.html" (dict "page" $ "name" "lista") }}{{ end }}
+  {{- end }}
+</div>
+{{- with $pag.Next }}<p class="home-more"><a class="btn" href="{{ .URL }}">Mais posts</a></p>{{ end }}
+
+{{- /* Arquivo por ano: cada ano leva à página da home onde ele começa. */}}
+{{- $all := (where site.RegularPages "Section" "posts").ByDate.Reverse }}
+{{- $size := $pag.PagerSize }}
+{{- $years := slice }}{{ $firstAt := dict }}{{ $counts := dict }}
+{{- range $i, $p := $all }}
+  {{- $y := string $p.Date.Year }}
+  {{- if not (isset $firstAt $y) }}{{ $years = $years | append $y }}{{ $firstAt = merge $firstAt (dict $y $i) }}{{ end }}
+  {{- $counts = merge $counts (dict $y (add (index $counts $y | default 0) 1)) }}
+{{- end }}
+<section id="arquivo" class="archive-years" aria-labelledby="arquivo-t">
+  <h2 id="arquivo-t" class="section-label rule-top list-head">Do arquivo · {{ site.Params.since }}–{{ now.Year }}</h2>
+  <p class="years">
+  {{- range $years }}
+    {{- $n := add (div (index $firstAt .) $size) 1 }}{{ $c := index $counts . }}
+    <a href="{{ if eq $n 1 }}/{{ else }}/page/{{ $n }}/{{ end }}"><strong>{{ . }}</strong> <span>{{ $c }} {{ cond (eq $c 1) "post" "posts" }}</span></a>
+  {{- end }}
+  </p>
+</section>
+{{- end }}
 {{ end }}
