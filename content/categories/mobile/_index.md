@@ -1,5 +1,5 @@
 ---
 title: "Mobile"
 slug: "mobile"
-description: "Mundo móvel celular"
+description: "Celulares, smartphones, aplicativos e operadoras: novidades, análises e golpes que chegam pelo celular, SMS e WhatsApp."
 ---

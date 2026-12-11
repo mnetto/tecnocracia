@@ -1,5 +1,5 @@
 ---
 title: "Fun"
 slug: "fun"
-description: "Lazer, entretenimento, ócio criativo"
+description: "Lazer, entretenimento e curiosidades de tecnologia: games, filmes, vídeos e invenções que fogem do sério."
 ---
