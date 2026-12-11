@@ -1,7 +1,18 @@
 # Gera o site com Hugo + Pagefind e publica por rsync na hospedagem.
 #
-# Destinos (cada um com sua própria chave SSH, presa à pasta do destino por rrsync):
-#   homologacao: todo push na main, de hora em hora (posts agendados) e manual.
+# Quando publica:
+#   push na main:   sempre que o commit mexe no site (README, tools/ e afins não disparam).
+#   de hora em hora: só se algum post agendado entrou no ar desde a última publicação. A conta é feita
+#                    com a lista de conteúdos publicados ("hugo list published"): a lista de cada
+#                    publicação fica guardada no cache do Actions; se a lista de agora é a mesma, nada
+#                    a fazer, e o job termina em segundos, sem tocar no servidor.
+#   manual:          Actions → Deploy → Run workflow (sempre publica no destino escolhido).
+#
+# O que envia: só os arquivos alterados (rsync). A mídia antiga (wp-content/, ~190 MB) não muda de
+# conteúdo sem mudar de nome, então é comparada só pelo tamanho; o resto, pelo conteúdo (checksum).
+#
+# Destinos (cada um com sua própria chave SSH, presa à pasta do destino por rrsync -wo):
+#   homologacao: sempre.
 #   producao:    só depois da virada; ligar com a variável de repositório DEPLOY_PRODUCAO = "true".
 #
 # Secrets (nenhum dado do servidor fica no repositório):
@@ -14,6 +25,10 @@ name: Deploy
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - "README.md"
+      - "tools/**"
+      - ".gitignore"
   schedule:
     - cron: "7 * * * *"
   workflow_dispatch:
@@ -23,6 +38,10 @@ on:
         type: choice
         options: [homologacao, producao]
         default: homologacao
+      so_se_novo:
+        description: Publicar só se houver conteúdo novo no ar (como o agendamento faz)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -57,9 +76,7 @@ jobs:
           run=false
           if [ "$EVENTO" = "workflow_dispatch" ]; then
             [ "$ESCOLHIDO" = "$DESTINO" ] && run=true
-          elif [ "$DESTINO" = "homologacao" ]; then
-            run=true
-          elif [ "$PROD_ON" = "true" ]; then
+          else
             run=true
           fi
           if [ "$DESTINO" = "producao" ] && [ "$PROD_ON" != "true" ]; then run=false; fi
@@ -82,8 +99,39 @@ jobs:
           sudo install hugo /usr/local/bin/hugo
           hugo version
 
-      - name: Gerar o site
+      - name: Impressão digital do que está publicado
         if: steps.gate.outputs.run == 'true'
+        id: fp
+        run: |
+          mkdir -p "$RUNNER_TEMP/estado"
+          hugo list published --environment production | cut -d, -f1 | sort > "$RUNNER_TEMP/estado/publicados.txt"
+          echo "hash=$(sha256sum "$RUNNER_TEMP/estado/publicados.txt" | cut -c1-16)" >> "$GITHUB_OUTPUT"
+          echo "Conteúdos publicados: $(($(wc -l < "$RUNNER_TEMP/estado/publicados.txt") - 1))"
+
+      - name: Já publicado? (só no agendamento)
+        if: steps.gate.outputs.run == 'true' && (github.event_name == 'schedule' || inputs.so_se_novo)
+        id: visto
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ runner.temp }}/estado
+          key: publicados-${{ matrix.destino }}-${{ steps.fp.outputs.hash }}
+          lookup-only: true
+
+      - name: Decidir se publica
+        if: steps.gate.outputs.run == 'true'
+        id: pub
+        env:
+          VISTO: ${{ steps.visto.outputs.cache-hit }}
+        run: |
+          if [ "$VISTO" = "true" ]; then
+            echo "go=false" >> "$GITHUB_OUTPUT"
+            echo "Nada novo para publicar."
+          else
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Gerar o site
+        if: steps.pub.outputs.go == 'true'
         env:
           DESTINO: ${{ matrix.destino }}
           URL_HML: ${{ secrets.DEPLOY_URL_HML }}
@@ -93,15 +141,15 @@ jobs:
           else
             hugo --gc --minify --environment homologacao --baseURL "$URL_HML"
             # Homologação: nunca indexar, mesmo que alguém ache o endereço.
-            printf '%s\n\n' '<IfModule mod_headers.c>' '  Header always set X-Robots-Tag "noindex, nofollow"' '</IfModule>' \
-              | cat - public/.htaccess > public/.htaccess.new && mv public/.htaccess.new public/.htaccess
+            { printf '%s\n' '<IfModule mod_headers.c>' '  Header always set X-Robots-Tag "noindex, nofollow"' '</IfModule>' ''; cat public/.htaccess; } > public/.htaccess.new
+            mv public/.htaccess.new public/.htaccess
           fi
           npx --yes "pagefind@${PAGEFIND_VERSION}" --site public
           test -f public/index.html && test -f public/.htaccess && test -d public/pagefind
           echo "Arquivos: $(find public -type f | wc -l)"
 
-      - name: Publicar por rsync
-        if: steps.gate.outputs.run == 'true'
+      - name: Publicar por rsync (só o que mudou)
+        if: steps.pub.outputs.go == 'true'
         env:
           DESTINO: ${{ matrix.destino }}
           HOST: ${{ secrets.DEPLOY_HOST }}
@@ -110,22 +158,35 @@ jobs:
           KEY_HML: ${{ secrets.DEPLOY_KEY_HML }}
           KEY_PROD: ${{ secrets.DEPLOY_KEY_PROD }}
         run: |
+          set -o pipefail
           install -d -m 700 ~/.ssh
           printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
           if [ "$DESTINO" = "producao" ]; then key="$KEY_PROD"; else key="$KEY_HML"; fi
           [ -n "$key" ] || { echo "Chave de $DESTINO não configurada"; exit 1; }
           printf '%s\n' "$key" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
-          # O destino real (a pasta) é fixado no servidor pelo rrsync da chave; aqui é sempre "./".
+          SSH="ssh -i $HOME/.ssh/deploy -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes"
+          # O destino real (a pasta) é fixado no servidor pelo rrsync da chave; aqui é sempre relativo.
           # Protegidos do --delete: arquivos que a DreamHost mantém na pasta do site
           # (validação do certificado Let's Encrypt e diagnóstico do painel).
-          rsync -rlz --delete --checksum --stats \
-            --filter='P /.well-known/' --filter='P /.dh-diag' \
-            -e "ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes" \
-            public/ "$USER_@$HOST:./" | tail -n 15
+          echo "== Mídia antiga (comparada pelo tamanho)"
+          rsync -rlz --delete --size-only --stats -e "$SSH" \
+            public/wp-content/ "$USER_@$HOST:wp-content/" | grep -E "transferred:|deleted"
+          echo "== Restante (comparado pelo conteúdo)"
+          rsync -rlz --delete --checksum --stats -e "$SSH" \
+            --exclude=/wp-content/ --filter='P /.well-known/' --filter='P /.dh-diag' \
+            public/ "$USER_@$HOST:./" | grep -E "transferred:|deleted|Total transferred"
           rm -f ~/.ssh/deploy
 
+      - name: Guardar a impressão digital publicada
+        if: steps.pub.outputs.go == 'true'
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        continue-on-error: true   # já existir a mesma chave não é erro
+        with:
+          path: ${{ runner.temp }}/estado
+          key: publicados-${{ matrix.destino }}-${{ steps.fp.outputs.hash }}
+
       - name: Purgar cache do Cloudflare
-        if: steps.gate.outputs.run == 'true' && matrix.destino == 'producao'
+        if: steps.pub.outputs.go == 'true' && matrix.destino == 'producao'
         env:
           ZONE: ${{ secrets.CLOUDFLARE_ZONE_ID }}
           TOKEN: ${{ secrets.CLOUDFLARE_TOKEN }}

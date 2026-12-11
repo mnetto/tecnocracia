@@ -46,7 +46,11 @@ hugo server                   # pré-visualização (sem Analytics/AdSense)
 
 ## Deploy
 
-`.github/workflows/deploy.yml` gera o site (Hugo + Pagefind) e publica por rsync: a cada push na `main`, de hora em hora (para os posts agendados entrarem no ar) e manualmente em *Actions → Deploy → Run workflow*.
+`.github/workflows/deploy.yml` gera o site (Hugo + Pagefind) e publica por rsync, enviando só os arquivos alterados:
+
+- **push na `main`** que mexa no site (mudanças só em `README.md` ou `tools/` não disparam);
+- **de hora em hora**, mas só quando um post agendado entrou no ar desde a última publicação (compara a lista de conteúdos publicados com a guardada no cache do Actions; sem novidade, o job termina sem tocar no servidor);
+- **manualmente** em *Actions → Deploy → Run workflow*.
 
 - **Homologação** (`hml.tecnocracia.com.br`): sempre. Sai com `noindex`, `robots.txt` bloqueando tudo e sem Analytics/AdSense.
 - **Produção**: só quando a variável de repositório `DEPLOY_PRODUCAO` for `true` (na virada).
