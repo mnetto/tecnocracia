@@ -243,7 +243,7 @@ figure.post-media { margin: 0 0 24px; }
   .site-title { font-size: 48px; }
   .site-description { margin-top: 10px; }
   /* No celular o título do post já aparece logo abaixo: o breadcrumb mostra só o caminho. */
-  .breadcrumb li[aria-current] { display: none; }
+  .single-post .breadcrumb li[aria-current] { display: none; }
   .breadcrumb ol { margin-bottom: 8px; }
   /* Menu rola na horizontal: um esmaecido à direita indica que há mais itens. */
   #main-menu { -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
