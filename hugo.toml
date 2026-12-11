@@ -71,7 +71,7 @@ enableRobotsTXT = true
   # Tags com menos posts que isto recebem noindex,follow e saem do sitemap.
   tagIndexMin = 2
   # Giscus só em posts com comments: true E data igual ou posterior a esta (dia da virada).
-  commentsSince = "2099-01-01"
+  commentsSince = "2026-12-11"
 
   [params.author]
     name = "Manoel Netto"
